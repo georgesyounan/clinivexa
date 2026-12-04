@@ -1,0 +1,394 @@
+{
+  "Find a page": {
+    "es": "Buscar una página",
+    "fr": "Trouver une page",
+    "it": "Trova una pagina",
+    "el": "Εύρεση σελίδας",
+    "ar": "البحث عن صفحة",
+    "pt": "Encontrar uma página"
+  },
+  "Search your workspace navigation.": {
+    "es": "Encuentra una sección de tu espacio de trabajo.",
+    "fr": "Trouvez une section de votre espace de travail.",
+    "it": "Trova una sezione del tuo spazio di lavoro.",
+    "el": "Βρείτε μια ενότητα του χώρου εργασίας σας.",
+    "ar": "اعثر على قسم في مساحة عملك.",
+    "pt": "Encontre uma seção do seu espaço de trabalho."
+  },
+  "Search pages": {
+    "es": "Buscar páginas",
+    "fr": "Rechercher des pages",
+    "it": "Cerca pagine",
+    "el": "Αναζήτηση σελίδων",
+    "ar": "البحث في الصفحات",
+    "pt": "Buscar páginas"
+  },
+  "Appointments, patients, settings…": {
+    "es": "Citas, pacientes, configuración…",
+    "fr": "Rendez-vous, patients, paramètres…",
+    "it": "Appuntamenti, pazienti, impostazioni…",
+    "el": "Ραντεβού, ασθενείς, ρυθμίσεις…",
+    "ar": "المواعيد، المرضى، الإعدادات…",
+    "pt": "Consultas, pacientes, configurações…"
+  },
+  "No matching pages. Try another word.": {
+    "es": "No se encontraron páginas. Prueba otra palabra.",
+    "fr": "Aucune page trouvée. Essayez un autre mot.",
+    "it": "Nessuna pagina trovata. Prova un’altra parola.",
+    "el": "Δεν βρέθηκαν σελίδες. Δοκιμάστε άλλη λέξη.",
+    "ar": "لم يتم العثور على صفحات. جرّب كلمة أخرى.",
+    "pt": "Nenhuma página encontrada. Tente outra palavra."
+  },
+  "Clinic & team": {
+    "es": "Clínica y equipo",
+    "fr": "Clinique et équipe",
+    "it": "Clinica e team",
+    "el": "Κλινική και ομάδα",
+    "ar": "العيادة والفريق",
+    "pt": "Clínica e equipe"
+  },
+  "Workspace": {
+    "es": "Espacio de trabajo",
+    "fr": "Espace de travail",
+    "it": "Spazio di lavoro",
+    "el": "Χώρος εργασίας",
+    "ar": "مساحة العمل",
+    "pt": "Espaço de trabalho"
+  },
+  "Workspace navigation": {
+    "es": "Navegación del espacio de trabajo",
+    "fr": "Navigation de l’espace de travail",
+    "it": "Navigazione dello spazio di lavoro",
+    "el": "Πλοήγηση χώρου εργασίας",
+    "ar": "التنقل في مساحة العمل",
+    "pt": "Navegação do espaço de trabalho"
+  },
+  "Main navigation": {
+    "es": "Menú principal",
+    "fr": "Navigation principale",
+    "it": "Navigazione principale",
+    "el": "Κύρια πλοήγηση",
+    "ar": "القائمة الرئيسية",
+    "pt": "Navegação principal"
+  },
+  "Search results": {
+    "es": "Resultados de búsqueda",
+    "fr": "Résultats de recherche",
+    "it": "Risultati di ricerca",
+    "el": "Αποτελέσματα αναζήτησης",
+    "ar": "نتائج البحث",
+    "pt": "Resultados da busca"
+  },
+  "Navigate": {
+    "es": "Navegar",
+    "fr": "Naviguer",
+    "it": "Naviga",
+    "el": "Πλοήγηση",
+    "ar": "تنقل",
+    "pt": "Navegar"
+  },
+  "Open": {
+    "es": "Abrir",
+    "fr": "Ouvrir",
+    "it": "Apri",
+    "el": "Άνοιγμα",
+    "ar": "فتح",
+    "pt": "Abrir"
+  },
+  "Close": {
+    "es": "Cerrar",
+    "fr": "Fermer",
+    "it": "Chiudi",
+    "el": "Κλείσιμο",
+    "ar": "إغلاق",
+    "pt": "Fechar"
+  },
+  "Open navigation": {
+    "es": "Abrir navegación",
+    "fr": "Ouvrir la navigation",
+    "it": "Apri navigazione",
+    "el": "Άνοιγμα πλοήγησης",
+    "ar": "فتح قائمة التنقل",
+    "pt": "Abrir navegação"
+  },
+  "Close navigation": {
+    "es": "Cerrar navegación",
+    "fr": "Fermer la navigation",
+    "it": "Chiudi navigazione",
+    "el": "Κλείσιμο πλοήγησης",
+    "ar": "إغلاق قائمة التنقل",
+    "pt": "Fechar navegação"
+  },
+  "Open menu": {
+    "es": "Abrir menú",
+    "fr": "Ouvrir le menu",
+    "it": "Apri menu",
+    "el": "Άνοιγμα μενού",
+    "ar": "فتح القائمة",
+    "pt": "Abrir menu"
+  },
+  "Close menu": {
+    "es": "Cerrar menú",
+    "fr": "Fermer le menu",
+    "it": "Chiudi menu",
+    "el": "Κλείσιμο μενού",
+    "ar": "إغلاق القائمة",
+    "pt": "Fechar menu"
+  },
+  "Show": {
+    "es": "Mostrar",
+    "fr": "Afficher",
+    "it": "Mostra",
+    "el": "Εμφάνιση",
+    "ar": "إظهار",
+    "pt": "Mostrar"
+  },
+  "Hide": {
+    "es": "Ocultar",
+    "fr": "Masquer",
+    "it": "Nascondi",
+    "el": "Απόκρυψη",
+    "ar": "إخفاء",
+    "pt": "Ocultar"
+  },
+  "Show password": {
+    "es": "Mostrar contraseña",
+    "fr": "Afficher le mot de passe",
+    "it": "Mostra password",
+    "el": "Εμφάνιση κωδικού",
+    "ar": "إظهار كلمة المرور",
+    "pt": "Mostrar senha"
+  },
+  "Hide password": {
+    "es": "Ocultar contraseña",
+    "fr": "Masquer le mot de passe",
+    "it": "Nascondi password",
+    "el": "Απόκρυψη κωδικού",
+    "ar": "إخفاء كلمة المرور",
+    "pt": "Ocultar senha"
+  },
+  "Dismiss message": {
+    "es": "Cerrar mensaje",
+    "fr": "Fermer le message",
+    "it": "Chiudi messaggio",
+    "el": "Κλείσιμο μηνύματος",
+    "ar": "إغلاق الرسالة",
+    "pt": "Fechar mensagem"
+  },
+  "Skip to content": {
+    "es": "Ir al contenido",
+    "fr": "Aller au contenu",
+    "it": "Vai al contenuto",
+    "el": "Μετάβαση στο περιεχόμενο",
+    "ar": "الانتقال إلى المحتوى",
+    "pt": "Ir para o conteúdo"
+  },
+  "Product preview": {
+    "es": "Vista previa del producto",
+    "fr": "Aperçu du produit",
+    "it": "Anteprima del prodotto",
+    "el": "Προεπισκόπηση προϊόντος",
+    "ar": "معاينة المنتج",
+    "pt": "Prévia do produto"
+  },
+  "Product preview · Sample data": {
+    "es": "Vista previa del producto · Datos de ejemplo",
+    "fr": "Aperçu du produit · Données d’exemple",
+    "it": "Anteprima del prodotto · Dati di esempio",
+    "el": "Προεπισκόπηση προϊόντος · Ενδεικτικά δεδομένα",
+    "ar": "معاينة المنتج · بيانات توضيحية",
+    "pt": "Prévia do produto · Dados de exemplo"
+  },
+  "Sample data": {
+    "es": "Datos de ejemplo",
+    "fr": "Données d’exemple",
+    "it": "Dati di esempio",
+    "el": "Ενδεικτικά δεδομένα",
+    "ar": "بيانات توضيحية",
+    "pt": "Dados de exemplo"
+  },
+  "TODAY’S OVERVIEW": {
+    "es": "RESUMEN DE HOY",
+    "fr": "APERÇU DU JOUR",
+    "it": "PANORAMICA DI OGGI",
+    "el": "ΣΗΜΕΡΙΝΗ ΕΠΙΣΚΟΠΗΣΗ",
+    "ar": "نظرة عامة على اليوم",
+    "pt": "VISÃO GERAL DE HOJE"
+  },
+  "Week view": {
+    "es": "Vista semanal",
+    "fr": "Vue de la semaine",
+    "it": "Vista settimanale",
+    "el": "Εβδομαδιαία προβολή",
+    "ar": "عرض الأسبوع",
+    "pt": "Visão semanal"
+  },
+  "Clinic setup": {
+    "es": "Configuración de la clínica",
+    "fr": "Configuration de la clinique",
+    "it": "Configurazione della clinica",
+    "el": "Ρύθμιση κλινικής",
+    "ar": "إعداد العيادة",
+    "pt": "Configuração da clínica"
+  },
+  "Complete the essentials for your first booking.": {
+    "es": "Completa lo necesario para tu primera reserva.",
+    "fr": "Préparez l’essentiel pour votre première réservation.",
+    "it": "Completa l’essenziale per la prima prenotazione.",
+    "el": "Ολοκληρώστε τα απαραίτητα για την πρώτη κράτηση.",
+    "ar": "أكمل الإعدادات الأساسية لحجزك الأول.",
+    "pt": "Complete o essencial para sua primeira reserva."
+  },
+  "Setup progress": {
+    "es": "Avance de configuración",
+    "fr": "Progression de la configuration",
+    "it": "Avanzamento configurazione",
+    "el": "Πρόοδος ρύθμισης",
+    "ar": "تقدم الإعداد",
+    "pt": "Progresso da configuração"
+  },
+  "Booking essentials are ready. Review your availability before sharing your link.": {
+    "es": "La configuración básica está lista. Revisa tu disponibilidad antes de compartir el enlace.",
+    "fr": "L’essentiel est prêt. Vérifiez vos disponibilités avant de partager votre lien.",
+    "it": "La configurazione di base è pronta. Verifica la disponibilità prima di condividere il link.",
+    "el": "Οι βασικές ρυθμίσεις είναι έτοιμες. Ελέγξτε τη διαθεσιμότητα πριν κοινοποιήσετε τον σύνδεσμο.",
+    "ar": "الإعدادات الأساسية جاهزة. راجع أوقاتك المتاحة قبل مشاركة الرابط.",
+    "pt": "O essencial está pronto. Confira a disponibilidade antes de compartilhar seu link."
+  },
+  "Results": {
+    "es": "Resultados",
+    "fr": "Résultats",
+    "it": "Risultati",
+    "el": "Αποτελέσματα",
+    "ar": "النتائج",
+    "pt": "Resultados"
+  },
+  "Previous": {
+    "es": "Anterior",
+    "fr": "Précédent",
+    "it": "Precedente",
+    "el": "Προηγούμενο",
+    "ar": "السابق",
+    "pt": "Anterior"
+  },
+  "Next": {
+    "es": "Siguiente",
+    "fr": "Suivant",
+    "it": "Successivo",
+    "el": "Επόμενο",
+    "ar": "التالي",
+    "pt": "Próximo"
+  },
+  "Page": {
+    "es": "Página",
+    "fr": "Page",
+    "it": "Pagina",
+    "el": "Σελίδα",
+    "ar": "صفحة",
+    "pt": "Página"
+  },
+  "Patient pages": {
+    "es": "Páginas de pacientes",
+    "fr": "Pages de patients",
+    "it": "Pagine pazienti",
+    "el": "Σελίδες ασθενών",
+    "ar": "صفحات المرضى",
+    "pt": "Páginas de pacientes"
+  },
+  "Patient directory": {
+    "es": "Directorio de pacientes",
+    "fr": "Répertoire des patients",
+    "it": "Elenco pazienti",
+    "el": "Κατάλογος ασθενών",
+    "ar": "دليل المرضى",
+    "pt": "Diretório de pacientes"
+  },
+  "Actions": {
+    "es": "Acciones",
+    "fr": "Actions",
+    "it": "Azioni",
+    "el": "Ενέργειες",
+    "ar": "الإجراءات",
+    "pt": "Ações"
+  },
+  "Try a different name, email or phone number.": {
+    "es": "Prueba con otro nombre, correo o teléfono.",
+    "fr": "Essayez un autre nom, courriel ou numéro de téléphone.",
+    "it": "Prova un altro nome, indirizzo email o numero di telefono.",
+    "el": "Δοκιμάστε άλλο όνομα, email ή τηλέφωνο.",
+    "ar": "جرّب اسماً أو بريداً إلكترونياً أو رقم هاتف آخر.",
+    "pt": "Tente outro nome, email ou telefone."
+  },
+  "Add your first patient to get started.": {
+    "es": "Agrega tu primer paciente para comenzar.",
+    "fr": "Ajoutez votre premier patient pour commencer.",
+    "it": "Aggiungi il primo paziente per iniziare.",
+    "el": "Προσθέστε τον πρώτο ασθενή για να ξεκινήσετε.",
+    "ar": "أضف مريضك الأول للبدء.",
+    "pt": "Adicione seu primeiro paciente para começar."
+  },
+  "Clear search": {
+    "es": "Limpiar búsqueda",
+    "fr": "Effacer la recherche",
+    "it": "Cancella ricerca",
+    "el": "Εκκαθάριση αναζήτησης",
+    "ar": "مسح البحث",
+    "pt": "Limpar busca"
+  },
+  "Back to patients": {
+    "es": "Volver a pacientes",
+    "fr": "Retour aux patients",
+    "it": "Torna ai pazienti",
+    "el": "Επιστροφή στους ασθενείς",
+    "ar": "العودة إلى المرضى",
+    "pt": "Voltar aos pacientes"
+  },
+  "Personal details": {
+    "es": "Datos personales",
+    "fr": "Renseignements personnels",
+    "it": "Dati personali",
+    "el": "Προσωπικά στοιχεία",
+    "ar": "المعلومات الشخصية",
+    "pt": "Dados pessoais"
+  },
+  "Start with the patient’s name and contact information.": {
+    "es": "Comienza con el nombre y los datos de contacto del paciente.",
+    "fr": "Commencez par le nom et les coordonnées du patient.",
+    "it": "Inizia con il nome e i recapiti del paziente.",
+    "el": "Ξεκινήστε με το όνομα και τα στοιχεία επικοινωνίας του ασθενούς.",
+    "ar": "ابدأ باسم المريض ومعلومات الاتصال به.",
+    "pt": "Comece com o nome e os dados de contato do paciente."
+  },
+  "Care information": {
+    "es": "Información para la atención",
+    "fr": "Renseignements cliniques",
+    "it": "Informazioni cliniche",
+    "el": "Πληροφορίες φροντίδας",
+    "ar": "معلومات الرعاية",
+    "pt": "Informações de atendimento"
+  },
+  "Keep allergies and important alerts visible to your care team.": {
+    "es": "Mantén las alergias y alertas importantes visibles para tu equipo de atención.",
+    "fr": "Gardez les allergies et les alertes importantes visibles pour votre équipe de soins.",
+    "it": "Mantieni allergie e avvisi importanti visibili al team di cura.",
+    "el": "Κρατήστε ορατές τις αλλεργίες και τις σημαντικές ειδοποιήσεις για την ομάδα φροντίδας.",
+    "ar": "أبقِ الحساسية والتنبيهات المهمة ظاهرة لفريق الرعاية.",
+    "pt": "Mantenha alergias e alertas importantes visíveis para a equipe de atendimento."
+  },
+  "Appointment date": {
+    "es": "Fecha de la cita",
+    "fr": "Date du rendez-vous",
+    "it": "Data appuntamento",
+    "el": "Ημερομηνία ραντεβού",
+    "ar": "تاريخ الموعد",
+    "pt": "Data da consulta"
+  },
+  "Appointment status": {
+    "es": "Estado de la cita",
+    "fr": "Statut du rendez-vous",
+    "it": "Stato appuntamento",
+    "el": "Κατάσταση ραντεβού",
+    "ar": "حالة الموعد",
+    "pt": "Status da consulta"
+  }
+}

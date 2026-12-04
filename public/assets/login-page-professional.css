@@ -1,0 +1,40 @@
+/* Focused professional refresh for the Clinivexa sign-in screen. */
+body.login-body.login-page-v11{min-height:100vh;background:#f5f6fb;color:#20243b}
+body.login-body.login-page-v11 .login-page-shell{box-sizing:border-box;display:grid;grid-template-columns:minmax(360px,.88fr) minmax(0,1.12fr);width:min(100%,1680px);min-height:100vh;margin:0 auto;background:#fff;box-shadow:0 20px 70px #1820440b}
+body.login-body.login-page-v11 .login-showcase{box-sizing:border-box;position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:52px;min-width:0;min-height:100vh;padding:clamp(32px,5vw,76px);overflow:hidden;background:radial-gradient(ellipse at 12% 88%,#b544d86b 0,transparent 48%),linear-gradient(145deg,#251537 0%,#34204a 52%,#452956 100%);color:#fff}
+body.login-body.login-page-v11 .login-home-brand{display:inline-flex;align-self:flex-start;max-width:100%;padding:9px 13px;border:1px solid #ffffff28;border-radius:12px;background:#fff;color:#20243b}
+body.login-body.login-page-v11 .login-brand-logo{display:block;width:min(210px,100%);max-width:100%;height:auto;max-height:62px;object-fit:contain}
+body.login-body.login-page-v11 .login-showcase-copy{width:min(100%,570px);margin:auto 0}
+body.login-body.login-page-v11 .login-showcase-copy .marketing-eyebrow{display:inline-block;margin-bottom:18px;color:#d2c4ff;font-size:11px;font-weight:750;letter-spacing:.14em}
+body.login-body.login-page-v11 .login-showcase-copy h1{max-width:570px;margin:0 0 18px;color:#fff;font-size:clamp(39px,4.1vw,59px);font-weight:720;line-height:1.08;letter-spacing:-.055em;text-wrap:balance}
+body.login-body.login-page-v11 .login-showcase-copy>p{max-width:500px;margin:0;color:#e1d9ed;font-size:16px;line-height:1.75}
+body.login-body.login-page-v11 .login-benefits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:27px}
+body.login-body.login-page-v11 .login-benefits>span{box-sizing:border-box;display:flex;align-items:center;min-width:0;min-height:48px;padding:11px 13px;border:1px solid #ffffff26;border-radius:10px;background:#ffffff0b;color:#f4eff9;font-size:13px;line-height:1.4;overflow-wrap:anywhere}
+body.login-body.login-page-v11 .login-showcase-footer{display:flex;align-items:center;gap:10px;color:#c8bad6;font-size:11px}
+body.login-body.login-page-v11 .login-showcase-footer i{width:4px;height:4px;border-radius:50%;background:#b19bff}
+body.login-body.login-page-v11 .login-form-side{box-sizing:border-box;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:0;min-height:100vh;padding:clamp(92px,11vh,136px) clamp(24px,6vw,94px) 48px;background:#fff}
+body.login-body.login-page-v11 .login-top-links{box-sizing:border-box;position:absolute;inset:26px 30px auto;display:flex;align-items:center;justify-content:space-between;gap:16px;min-width:0}
+body.login-body.login-page-v11 .login-back-links{display:flex;align-items:center;flex-wrap:wrap;gap:22px;min-width:0}
+body.login-body.login-page-v11 .login-back-links a{color:#4e5268;font-size:13px;font-weight:650;text-decoration:none}
+body.login-body.login-page-v11 .login-back-links a:hover{color:#5636d8}
+body.login-body.login-page-v11 .login-top-links .public-language-picker{flex:0 0 auto}
+body.login-body.login-page-v11 .login-top-links .public-language-picker select{box-sizing:border-box;min-height:44px;border:1px solid #dedbea;border-radius:10px;background:#fff;color:#34364b}
+body.login-body.login-page-v11 .login-card-v11{box-sizing:border-box;width:min(100%,470px);margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+body.login-body.login-page-v11 .login-card-heading{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+body.login-body.login-page-v11 .login-mini-brand-icon{flex:0 0 48px;width:48px;height:48px;object-fit:contain}
+body.login-body.login-page-v11 .login-card-heading h2{margin:0 0 5px;color:#27223c;font-size:30px;font-weight:740;letter-spacing:-.04em}
+body.login-body.login-page-v11 .login-card-heading p{margin:0;color:#74768a;font-size:14px;line-height:1.55}
+body.login-body.login-page-v11 .login-card-v11>label{display:block;margin:0 0 18px;color:#363249;font-size:13px;font-weight:650}
+body.login-body.login-page-v11 .login-card-v11 input{box-sizing:border-box;width:100%;min-height:52px;margin-top:8px;padding:13px 14px;border:1px solid #ddd9e9;border-radius:10px;background:#fff;color:#25243b;font-size:15px;outline:none;transition:border-color .15s,box-shadow .15s}
+body.login-body.login-page-v11 .login-card-v11 input:focus{border-color:#7452ed;box-shadow:0 0 0 4px #7452ed1c}
+body.login-body.login-page-v11 .login-forgot{margin:-8px 0 20px;text-align:right}
+body.login-body.login-page-v11 .login-forgot a,body.login-body.login-page-v11 .login-register-note a{color:#5738d7;font-weight:700;text-decoration:none}
+body.login-body.login-page-v11 .login-forgot a:hover,body.login-body.login-page-v11 .login-register-note a:hover{text-decoration:underline}
+body.login-body.login-page-v11 .login-card-v11 .login-submit{min-height:52px;border:0;border-radius:10px;background:#5938d7;color:#fff;font-size:15px;font-weight:720;box-shadow:0 8px 20px #5938d729}
+body.login-body.login-page-v11 .login-help{margin:18px 0 0;color:#666b7d;font-size:12px;line-height:1.65;text-align:center}
+body.login-body.login-page-v11 .login-register-note{margin:15px 0 0;color:#666b7d;font-size:13px;line-height:1.6;text-align:center}
+body.login-body.login-page-v11 .login-card-v11 .alert{margin:0 0 18px}
+@media(max-width:900px){body.login-body.login-page-v11 .login-page-shell{grid-template-columns:minmax(0,1fr)}body.login-body.login-page-v11 .login-showcase{min-height:0;gap:28px;padding:32px clamp(22px,6vw,54px)}body.login-body.login-page-v11 .login-showcase-copy h1{font-size:clamp(35px,6vw,48px)}body.login-body.login-page-v11 .login-showcase-copy>p{font-size:14px}body.login-body.login-page-v11 .login-benefits{margin-top:18px}body.login-body.login-page-v11 .login-showcase-footer{display:none}body.login-body.login-page-v11 .login-form-side{min-height:620px;padding:104px 24px 54px}body.login-body.login-page-v11 .login-top-links{inset:20px 22px auto}}
+@media(max-width:560px){body.login-body.login-page-v11 .login-showcase{padding:24px 20px}body.login-body.login-page-v11 .login-brand-logo{width:180px}body.login-body.login-page-v11 .login-showcase-copy h1{font-size:36px}body.login-body.login-page-v11 .login-benefits{grid-template-columns:1fr 1fr;gap:7px}body.login-body.login-page-v11 .login-benefits>span{min-height:44px;padding:9px;font-size:11px}body.login-body.login-page-v11 .login-form-side{min-height:590px;padding:100px 20px 40px}body.login-body.login-page-v11 .login-top-links{inset:16px 16px auto;gap:9px}body.login-body.login-page-v11 .login-back-links{gap:12px}body.login-body.login-page-v11 .login-back-links a{font-size:12px}body.login-body.login-page-v11 .login-top-links .public-language-picker select{min-height:40px;max-width:108px;font-size:12px}body.login-body.login-page-v11 .login-card-heading h2{font-size:26px}}
+html[dir="rtl"] body.login-body.login-page-v11 .login-forgot{text-align:left}
+html[dir="rtl"] body.login-body.login-page-v11 .login-benefits>span{text-align:right}

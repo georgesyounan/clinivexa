@@ -1,0 +1,22 @@
+CREATE TABLE IF NOT EXISTS email_queue (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    clinic_id INT UNSIGNED NULL,
+    user_id INT UNSIGNED NULL,
+    dedupe_key VARCHAR(190) NULL UNIQUE,
+    recipient VARCHAR(190) NOT NULL,
+    subject VARCHAR(255) NOT NULL,
+    html_body LONGTEXT NOT NULL,
+    text_body LONGTEXT NULL,
+    status VARCHAR(20) NOT NULL DEFAULT 'pending',
+    attempts INT NOT NULL DEFAULT 0,
+    next_attempt_at DATETIME NOT NULL,
+    last_error VARCHAR(500) NULL,
+    sent_at DATETIME NULL,
+    created_at DATETIME NOT NULL,
+    updated_at DATETIME NOT NULL,
+    INDEX idx_email_queue_due(status,next_attempt_at),
+    INDEX idx_email_queue_clinic(clinic_id),
+    INDEX idx_email_queue_user(user_id),
+    CONSTRAINT fk_email_queue_clinic FOREIGN KEY(clinic_id) REFERENCES clinics(id) ON DELETE CASCADE,
+    CONSTRAINT fk_email_queue_user FOREIGN KEY(user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

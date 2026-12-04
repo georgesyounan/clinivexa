@@ -1,0 +1,62 @@
+/* Clinivexa homepage art direction: photographic, tactile, product-led. */
+body.marketing-body{--wow-ink:#171d32;--wow-muted:#566076;--wow-paper:#f6f5f0;--wow-white:#fff;--wow-blue:#5038e8;--wow-line:#e4e5ec;background:#fff;color:var(--wow-ink);font-family:Inter,"Aptos",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body.marketing-body .marketing-nav{min-height:78px;padding-inline:clamp(18px,5vw,76px);background:rgba(255,255,255,.94);border-bottom:1px solid #e9eaf0;backdrop-filter:blur(18px)}
+body.marketing-body .marketing-nav .marketing-links a{transition:color .2s ease}
+body.marketing-body .marketing-nav .marketing-actions .marketing-register{background:var(--wow-blue);border-color:var(--wow-blue);border-radius:9px;box-shadow:0 8px 20px #5038e822}
+.wow-hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(54px,7vw,98px) 0 clamp(62px,8vw,106px);background:radial-gradient(ellipse at 72% 38%,#f0efff 0%,transparent 44%),linear-gradient(125deg,#faf9f6 0%,#f4f4f1 58%,#eeeff8 100%)}
+.wow-hero:before{position:absolute;z-index:-1;top:0;left:0;width:100%;height:1px;background:linear-gradient(90deg,transparent,#d8d7f2,transparent);content:""}
+.wow-hero-grid{display:grid;grid-template-columns:minmax(310px,.77fr) minmax(500px,1.23fr);align-items:center;gap:clamp(35px,6vw,90px)}
+.wow-copy{position:relative;z-index:2;padding:6px 0 10px;animation:wow-rise .8s cubic-bezier(.2,.75,.25,1) both}
+.wow-eyebrow{display:flex;align-items:center;gap:10px;color:#5641d8;font-size:10px;font-weight:780;letter-spacing:.15em;text-transform:uppercase}
+.wow-eyebrow i{width:8px;height:8px;border-radius:50%;background:#4e39e2;box-shadow:0 0 0 5px #5038e817}
+.wow-copy h1{max-width:630px;margin:24px 0 20px;color:var(--wow-ink);font-family:Georgia,"Times New Roman",serif;font-size:clamp(56px,6.1vw,86px);font-weight:400;line-height:.99;letter-spacing:-.065em}
+.wow-copy h1 em{color:var(--wow-blue);font-weight:400}
+.wow-copy>p{max-width:490px;margin:0;color:#525d71;font-size:17px;line-height:1.8}
+.wow-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-top:29px}
+.wow-btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:52px;padding:0 20px;border:1px solid transparent;border-radius:9px;font-size:13px;font-weight:700;text-decoration:none;transition:transform .22s ease,box-shadow .22s ease,background .22s ease}
+.wow-btn:hover{transform:translateY(-3px)}
+.wow-btn-primary{background:var(--wow-blue);color:#fff;box-shadow:0 12px 28px #5038e82e}
+.wow-btn-primary:hover{background:#3825bd;color:#fff;box-shadow:0 15px 32px #5038e83a}
+.wow-btn-primary span{font-size:17px}
+.wow-text-link{color:#343b51;font-size:12px;font-weight:680;text-decoration:none}
+.wow-text-link span{padding-left:4px;color:var(--wow-blue);font-size:16px;transition:padding .2s ease}
+.wow-text-link:hover span{padding-left:9px}
+.wow-proof{display:flex;align-items:center;gap:12px;margin-top:36px;color:#677084;font-size:11px;line-height:1.65}
+.wow-proof-mark{display:grid;width:34px;height:34px;place-items:center;border:1px solid #dcdaf2;border-radius:50%;background:#fff;color:var(--wow-blue);font-size:16px}
+.wow-proof b{color:#283149;font-weight:700}
+.wow-scene{position:relative;min-height:510px;animation:wow-rise .95s .1s cubic-bezier(.2,.75,.25,1) both}
+.wow-photo{position:absolute;inset:0;width:100%;height:100%;border-radius:18px;object-fit:cover;object-position:center;box-shadow:0 28px 70px #1d23402b}
+.wow-photo-shade{position:absolute;inset:0;border-radius:18px;background:linear-gradient(90deg,#18213c0a 20%,#18213c00 65%,#18213c16);pointer-events:none}
+.wow-product-card{position:absolute;top:50%;left:-43px;width:min(390px,58%);padding:16px 18px 12px;transform:translateY(-43%);border:1px solid #ececf4;border-radius:14px;background:rgba(255,255,255,.97);box-shadow:0 24px 65px #18213c30;animation:wow-card-in .8s .4s cubic-bezier(.2,.75,.25,1) both}
+.wow-card-head{display:flex;align-items:center;gap:9px;padding-bottom:13px;border-bottom:1px solid #ececf2}
+.wow-brand-dot{display:grid;width:27px;height:27px;place-items:center;border-radius:9px;background:#eeeaff;color:var(--wow-blue);font-size:14px;font-weight:850}
+.wow-card-head>div b,.wow-card-head>div small{display:block}.wow-card-head>div b{font-size:10px}.wow-card-head>div small{margin-top:2px;color:#8b92a4;font-size:8px}
+.wow-live{display:flex;align-items:center;gap:5px;margin-left:auto;color:#697187;font-size:8px;font-weight:750;letter-spacing:.08em}
+.wow-live i,.wow-card-foot i{width:6px;height:6px;border-radius:50%;background:#43b78d}
+.wow-card-title{display:flex;align-items:center;justify-content:space-between;padding:16px 0 11px}
+.wow-card-title small{color:#9097a7;font-size:7px;font-weight:750;letter-spacing:.09em}
+.wow-card-title h2{margin:5px 0 0;color:#202943;font-size:17px;letter-spacing:-.04em}
+.wow-date{display:grid;width:37px;height:38px;align-content:center;justify-items:center;border:1px solid #eeedf6;border-radius:9px;color:#352a81;font-size:14px;font-weight:760;line-height:1}
+.wow-date small{margin-top:3px;color:#7e8494;font-size:7px;letter-spacing:.08em}
+.wow-appointment{display:grid;grid-template-columns:39px 8px 1fr auto;align-items:center;gap:8px;padding:11px 0;border-top:1px solid #f0f0f5}
+.wow-appointment time{color:#727b90;font-size:9px;font-weight:700}
+.wow-appt-dot{width:7px;height:30px;border-radius:5px;background:#7661ee}.wow-appt-dot.sage{background:#56b59a}.wow-appt-dot.amber{background:#efa85b}
+.wow-appointment div b,.wow-appointment div small{display:block}.wow-appointment div b{color:#283149;font-size:9px}.wow-appointment div small{margin-top:3px;color:#858b9a;font-size:8px}
+.wow-appointment>span{padding:5px 7px;border-radius:20px;background:#f1f0ff;color:#5e4bdd;font-size:7px;font-weight:720;white-space:nowrap}.wow-appointment:nth-of-type(4)>span{background:#eaf7f2;color:#31836a}.wow-appointment:nth-of-type(5)>span{background:#fff4e8;color:#a16a29}
+.wow-card-foot{display:flex;justify-content:space-between;gap:8px;margin-top:4px;padding-top:11px;border-top:1px solid #ececf2;color:#8b91a1;font-size:7px}.wow-card-foot span:first-child{display:flex;align-items:center;gap:5px;color:#566176}
+.wow-float-note{position:absolute;right:-20px;bottom:35px;display:flex;align-items:center;gap:10px;padding:12px 16px;border:1px solid #ffffffb8;border-radius:11px;background:#fff;box-shadow:0 14px 38px #17213a26;animation:wow-float-in .6s 1s both,wow-float 5s 2s ease-in-out infinite}
+.wow-float-note>span{display:grid;width:27px;height:27px;place-items:center;border-radius:8px;background:#e9f8f2;color:#28966e;font-size:15px;font-weight:800}.wow-float-note b,.wow-float-note small{display:block}.wow-float-note b{color:#283149;font-size:9px}.wow-float-note small{margin-top:3px;color:#868d9d;font-size:8px}
+.wow-scene-caption{position:absolute;right:1px;bottom:-24px;color:#737b8c;font-size:9px;letter-spacing:.03em}
+.v5-capability-strip{border-block:1px solid #ececf0;background:#fff}.v5-capability-strip>.v5-wrap{min-height:64px;color:#424c63;font-size:10px;letter-spacing:.09em}.v5-capability-strip i{background:#7663ef}
+.v5-section{padding:clamp(74px,8vw,112px) 0}.v5-intro h2,.v5-region-grid h2,.v5-faq-grid h2,.v5-close h2{color:var(--wow-ink)}.v5-label{color:var(--wow-blue)}.v5-intro h2,.v5-region-grid h2{font-size:clamp(42px,5vw,68px)}.v5-intro h2 em,.v5-region-grid h2 em{color:var(--wow-blue)}
+.v5-tour-shell{border:1px solid #e3e5ed;border-radius:17px;background:#fff;box-shadow:0 24px 70px #1923440c;overflow:hidden}.v5-tour-tabs{border-bottom:1px solid #ececf2}.v5-tour-tabs button{transition:background .2s,color .2s}.v5-tour-tabs button.active{background:#f0efff;color:#4834d8}.v5-tour-content{padding:clamp(28px,5vw,62px)}.v5-tour-copy h3{color:#1c2540}.v5-tour-copy>a{color:#5038e8}.v5-feature-list article{border-color:#e9eaf0}.v5-feature-list article>span{background:#f0efff;color:#5038e8}
+.v5-people{background:#f6f6fa}.v5-people-grid{border-color:#e1e3eb}.v5-people-grid article{border-color:#e1e3eb}.v5-people-grid article>a{color:#5038e8}
+.v5-regions{background:#fff}.v5-region-cards article{border:1px solid #e5e6ed;border-radius:14px;background:#fafaff;transition:transform .25s ease,box-shadow .25s ease}.v5-region-cards article:hover{transform:translateY(-4px);box-shadow:0 18px 44px #24264b12}
+.v5-pricing{background:#f2f1f8}.v5-pricing .ce-plan{position:relative;border:1px solid #e1e2ec;border-radius:15px;box-shadow:0 12px 34px #20213d08;transition:transform .25s ease,box-shadow .25s ease}.v5-pricing .ce-plan:hover{transform:translateY(-5px);box-shadow:0 22px 48px #20213d14}.v5-pricing .ce-plan.featured{border:1px solid #8a7bf4;box-shadow:inset 0 3px #6550e9,0 16px 36px #5542c514}.v5-popular{color:#5038e8}.v5-pricing .ce-plan>small:first-child{color:#5038e8}.v5-pricing .ce-plan .v5-btn{border-radius:8px}.v5-plan-demo{color:#696f82}
+.v5-faq-list details{border-color:#e4e5ec}.v5-faq-list summary{padding-block:20px}.v5-faq-grid>div>p a{color:#5038e8}.v5-close{background:#211e43;color:#fff;border:0}.v5-close h2{color:#fff}.v5-close .v5-label{color:#b8adff}.v5-btn-light{border-radius:9px;background:#fff;color:#201d3b}.v5-btn-light:hover{background:#eeeaff}
+@keyframes wow-rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes wow-card-in{from{opacity:0;transform:translate(-12px,-39%)}to{opacity:1;transform:translate(0,-43%)}}@keyframes wow-float-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@keyframes wow-float{0%,100%{translate:0 0}50%{translate:0 -6px}}
+@media(max-width:1000px){.wow-hero-grid{grid-template-columns:minmax(290px,.8fr) minmax(420px,1.2fr);gap:35px}.wow-scene{min-height:440px}.wow-product-card{left:-24px;width:min(365px,68%)}.wow-float-note{right:-8px}.wow-copy h1{font-size:clamp(51px,6.5vw,70px)}}
+@media(max-width:820px){.wow-hero{padding:54px 0 69px}.wow-hero-grid{grid-template-columns:1fr;gap:40px}.wow-copy h1{max-width:580px;font-size:clamp(56px,10vw,78px)}.wow-copy>p{max-width:560px}.wow-scene{min-height:clamp(390px,70vw,540px);margin-left:22px}.wow-product-card{left:-22px;width:min(390px,58%)}.wow-float-note{right:-10px}.v5-section{padding:76px 0}}
+@media(max-width:560px){.wow-hero{padding:42px 0 57px}.wow-hero-grid{gap:32px}.wow-copy h1{margin-top:20px;font-size:clamp(48px,13vw,66px)}.wow-copy>p{font-size:15px;line-height:1.7}.wow-actions{align-items:flex-start;gap:16px;margin-top:22px}.wow-btn{min-height:47px;padding-inline:14px;font-size:11px}.wow-proof{margin-top:26px}.wow-scene{min-height:350px;margin-left:10px}.wow-photo{border-radius:14px;object-position:57% center}.wow-product-card{top:auto;bottom:-22px;left:-10px;width:min(330px,86%);padding:13px 13px 10px;transform:none;border-radius:12px;animation:wow-card-in-mobile .75s .4s both}.wow-card-title{padding:12px 0 8px}.wow-appointment{grid-template-columns:34px 7px 1fr auto;gap:6px;padding:9px 0}.wow-appointment>span{padding:4px 5px;font-size:6px}.wow-appointment div b{font-size:8px}.wow-appointment div small{font-size:7px}.wow-float-note{right:-8px;bottom:27px;padding:9px 11px}.wow-float-note>span{width:24px;height:24px}.wow-float-note b{font-size:8px}.wow-float-note small{font-size:7px}.wow-scene-caption{right:0;bottom:-40px;font-size:8px}.v5-capability-strip>.v5-wrap{gap:14px}.v5-intro h2,.v5-region-grid h2{font-size:41px}}
+@keyframes wow-card-in-mobile{from{opacity:0;translate:-8px 10px}to{opacity:1;translate:0 0}}
+@media(prefers-reduced-motion:reduce){.wow-copy,.wow-scene,.wow-product-card,.wow-float-note{animation:none!important;opacity:1;transform:none;translate:none}.wow-btn,.v5-region-cards article,.v5-pricing .ce-plan{transition:none}.wow-btn:hover,.v5-region-cards article:hover,.v5-pricing .ce-plan:hover{transform:none}}

@@ -1,0 +1,131 @@
+/* Clinivexa brand assets — added 2026-08-30 */
+.brand-image-link {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    min-width: 0;
+}
+
+.brand-logo-full {
+    display: block;
+    width: auto;
+    height: 62px;
+    max-width: min(320px, 48vw);
+    object-fit: contain;
+}
+
+.marketing-nav .brand-logo-full {
+    height: 58px;
+}
+
+.footer-brand-logo {
+    height: 76px;
+    max-width: 300px;
+    box-sizing: border-box;
+    background: rgba(255,255,255,.98);
+    border-radius: 14px;
+    padding: 7px 11px;
+}
+
+.login-home-brand.brand-image-link {
+    width: fit-content;
+    max-width: 100%;
+    padding: 8px 12px;
+    border-radius: 16px;
+    background: rgba(255,255,255,.97);
+    box-shadow: 0 14px 40px rgba(0,0,0,.12);
+}
+
+.login-brand-logo {
+    height: 64px;
+    max-width: min(330px, 72vw);
+}
+
+.brand-logo-icon {
+    display: block;
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    flex: 0 0 auto;
+}
+
+.dashboard-brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.dashboard-brand-icon {
+    width: 50px;
+    height: 50px;
+    filter: drop-shadow(0 7px 16px rgba(61,67,241,.18));
+}
+
+.login-mini-brand-icon {
+    display: block;
+    width: 46px;
+    height: 46px;
+    object-fit: contain;
+    flex: 0 0 auto;
+}
+
+.public-brand-icon {
+    width: 44px;
+    height: 44px;
+}
+
+.public-brand,
+.public-booking-brand {
+    align-items: center;
+}
+
+.mini-logo img {
+    display: block;
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.mobile-dashboard-logo {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
+}
+
+.mobile-dashboard-logo img {
+    display: block;
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+@media (max-width: 900px) {
+    .marketing-nav .brand-logo-full {
+        height: 50px;
+        max-width: 220px;
+    }
+    .login-brand-logo {
+        height: 54px;
+    }
+    .mobile-dashboard-logo {
+        display: inline-flex;
+    }
+}
+
+@media (max-width: 560px) {
+    .marketing-nav .brand-logo-full {
+        height: 44px;
+        max-width: 190px;
+    }
+    .footer-brand-logo {
+        height: 66px;
+        max-width: 240px;
+    }
+    .dashboard-brand-icon {
+        width: 46px;
+        height: 46px;
+    }
+}

@@ -1,0 +1,2810 @@
+{
+  "Multi-factor authentication": {
+    "es": "Autenticación multifactor",
+    "fr": "Authentification multifacteur",
+    "it": "Autenticazione a più fattori",
+    "el": "Έλεγχος ταυτότητας πολλαπλών παραγόντων",
+    "ar": "المصادقة متعددة العوامل",
+    "pt": "Autenticação multifator"
+  },
+  "Enabled. Sign-ins require an authenticator code or recovery code.": {
+    "es": "Está activada. Para iniciar sesión, se requiere un código de autenticación o de recuperación.",
+    "fr": "Activée. La connexion nécessite un code d’authentification ou de récupération.",
+    "it": "Attiva. Per accedere è necessario un codice di autenticazione o di recupero.",
+    "el": "Ενεργό. Για τη σύνδεση απαιτείται κωδικός επαλήθευσης ή ανάκτησης.",
+    "ar": "مفعّلة. يتطلب تسجيل الدخول رمز مصادقة أو رمز استرداد.",
+    "pt": "Ativada. O início de sessão requer um código de autenticação ou de recuperação."
+  },
+  "Add an authenticator app as a second sign-in step.": {
+    "es": "Añade una aplicación de autenticación como segundo paso para iniciar sesión.",
+    "fr": "Ajoutez une application d’authentification comme deuxième étape de connexion.",
+    "it": "Aggiungi un’app di autenticazione come secondo passaggio di accesso.",
+    "el": "Προσθέστε μια εφαρμογή επαλήθευσης ως δεύτερο βήμα σύνδεσης.",
+    "ar": "أضف تطبيق مصادقة كخطوة ثانية لتسجيل الدخول.",
+    "pt": "Adicione uma aplicação autenticadora como segundo passo de início de sessão."
+  },
+  "Not enabled": {
+    "es": "No activada",
+    "fr": "Désactivée",
+    "it": "Non attiva",
+    "el": "Δεν είναι ενεργό",
+    "ar": "غير مفعّلة",
+    "pt": "Desativada"
+  },
+  "Save these recovery codes now.": {
+    "es": "Guarda ahora estos códigos de recuperación.",
+    "fr": "Enregistrez ces codes de récupération maintenant.",
+    "it": "Salva ora questi codici di recupero.",
+    "el": "Αποθηκεύστε τώρα αυτούς τους κωδικούς ανάκτησης.",
+    "ar": "احفظ رموز الاسترداد هذه الآن.",
+    "pt": "Guarde estes códigos de recuperação agora."
+  },
+  "Each code works once. They will not be shown again.": {
+    "es": "Cada código solo se puede usar una vez. No volverán a mostrarse.",
+    "fr": "Chaque code ne peut être utilisé qu’une fois. Ils ne seront plus affichés.",
+    "it": "Ogni codice può essere usato una sola volta. Non verranno mostrati di nuovo.",
+    "el": "Κάθε κωδικός χρησιμοποιείται μία φορά. Δεν θα εμφανιστούν ξανά.",
+    "ar": "يُستخدم كل رمز مرة واحدة فقط. لن تُعرض مرة أخرى.",
+    "pt": "Cada código só pode ser usado uma vez. Não serão apresentados novamente."
+  },
+  "Current password": {
+    "es": "Contraseña actual",
+    "fr": "Mot de passe actuel",
+    "it": "Password attuale",
+    "el": "Τρέχων κωδικός πρόσβασης",
+    "ar": "كلمة المرور الحالية",
+    "pt": "Palavra-passe atual"
+  },
+  "Authenticator or recovery code": {
+    "es": "Código de autenticación o recuperación",
+    "fr": "Code d’authentification ou de récupération",
+    "it": "Codice di autenticazione o recupero",
+    "el": "Κωδικός επαλήθευσης ή ανάκτησης",
+    "ar": "رمز المصادقة أو الاسترداد",
+    "pt": "Código de autenticação ou recuperação"
+  },
+  "Generate new recovery codes": {
+    "es": "Generar nuevos códigos de recuperación",
+    "fr": "Générer de nouveaux codes de récupération",
+    "it": "Genera nuovi codici di recupero",
+    "el": "Δημιουργία νέων κωδικών ανάκτησης",
+    "ar": "إنشاء رموز استرداد جديدة",
+    "pt": "Gerar novos códigos de recuperação"
+  },
+  "Turn off MFA": {
+    "es": "Desactivar la autenticación multifactor",
+    "fr": "Désactiver l’authentification multifacteur",
+    "it": "Disattiva l’autenticazione a più fattori",
+    "el": "Απενεργοποίηση ελέγχου ταυτότητας πολλαπλών παραγόντων",
+    "ar": "إيقاف المصادقة متعددة العوامل",
+    "pt": "Desativar a autenticação multifator"
+  },
+  "Authenticator setup expires in 10 minutes.": {
+    "es": "La configuración de la aplicación de autenticación caduca en 10 minutos.",
+    "fr": "La configuration de l’application d’authentification expire dans 10 minutes.",
+    "it": "La configurazione dell’app di autenticazione scade tra 10 minuti.",
+    "el": "Η ρύθμιση της εφαρμογής επαλήθευσης λήγει σε 10 λεπτά.",
+    "ar": "تنتهي صلاحية إعداد تطبيق المصادقة خلال 10 دقائق.",
+    "pt": "A configuração da aplicação autenticadora expira em 10 minutos."
+  },
+  "Add this key manually in your authenticator app:": {
+    "es": "Añade manualmente esta clave en tu aplicación de autenticación:",
+    "fr": "Ajoutez cette clé manuellement dans votre application d’authentification :",
+    "it": "Aggiungi manualmente questa chiave nell’app di autenticazione:",
+    "el": "Προσθέστε αυτό το κλειδί χειροκίνητα στην εφαρμογή επαλήθευσης:",
+    "ar": "أضف هذا المفتاح يدويًا في تطبيق المصادقة:",
+    "pt": "Adicione esta chave manualmente na sua aplicação autenticadora:"
+  },
+  "Open authenticator app": {
+    "es": "Abrir aplicación de autenticación",
+    "fr": "Ouvrir l’application d’authentification",
+    "it": "Apri app di autenticazione",
+    "el": "Άνοιγμα εφαρμογής επαλήθευσης",
+    "ar": "فتح تطبيق المصادقة",
+    "pt": "Abrir aplicação autenticadora"
+  },
+  "6-digit authenticator code": {
+    "es": "Código de 6 dígitos de la aplicación",
+    "fr": "Code à 6 chiffres de l’application",
+    "it": "Codice a 6 cifre dell’app",
+    "el": "Εξαψήφιος κωδικός εφαρμογής",
+    "ar": "رمز التطبيق المكوّن من 6 أرقام",
+    "pt": "Código de 6 dígitos da aplicação"
+  },
+  "Confirm and enable MFA": {
+    "es": "Confirmar y activar MFA",
+    "fr": "Confirmer et activer la MFA",
+    "it": "Conferma e attiva MFA",
+    "el": "Επιβεβαίωση και ενεργοποίηση MFA",
+    "ar": "تأكيد وتفعيل المصادقة متعددة العوامل",
+    "pt": "Confirmar e ativar MFA"
+  },
+  "Set up MFA": {
+    "es": "Configurar MFA",
+    "fr": "Configurer la MFA",
+    "it": "Configura MFA",
+    "el": "Ρύθμιση MFA",
+    "ar": "إعداد المصادقة متعددة العوامل",
+    "pt": "Configurar MFA"
+  },
+  "Verify your sign-in": {
+    "es": "Verifica tu inicio de sesión",
+    "fr": "Vérifiez votre connexion",
+    "it": "Verifica il tuo accesso",
+    "el": "Επαληθεύστε τη σύνδεσή σας",
+    "ar": "تحقق من تسجيل الدخول",
+    "pt": "Verifique o seu início de sessão"
+  },
+  "Enter the 6-digit code from your authenticator app, or use one recovery code.": {
+    "es": "Introduce el código de 6 dígitos de tu aplicación de autenticación o utiliza un código de recuperación.",
+    "fr": "Saisissez le code à 6 chiffres de votre application d’authentification ou utilisez un code de récupération.",
+    "it": "Inserisci il codice a 6 cifre dell’app di autenticazione oppure usa un codice di recupero.",
+    "el": "Εισαγάγετε τον εξαψήφιο κωδικό από την εφαρμογή επαλήθευσης ή χρησιμοποιήστε έναν κωδικό ανάκτησης.",
+    "ar": "أدخل الرمز المكوّن من 6 أرقام من تطبيق المصادقة أو استخدم رمز استرداد.",
+    "pt": "Introduza o código de 6 dígitos da aplicação autenticadora ou use um código de recuperação."
+  },
+  "Verify and continue": {
+    "es": "Verificar y continuar",
+    "fr": "Vérifier et continuer",
+    "it": "Verifica e continua",
+    "el": "Επαλήθευση και συνέχεια",
+    "ar": "تحقق وتابع",
+    "pt": "Verificar e continuar"
+  },
+  "Cancel and return to sign in": {
+    "es": "Cancelar y volver al inicio de sesión",
+    "fr": "Annuler et revenir à la connexion",
+    "it": "Annulla e torna all’accesso",
+    "el": "Ακύρωση και επιστροφή στη σύνδεση",
+    "ar": "إلغاء والعودة لتسجيل الدخول",
+    "pt": "Cancelar e voltar ao início de sessão"
+  },
+  "Scan this code with your authenticator app.": {
+    "es": "Escanea este código con tu aplicación de autenticación.",
+    "fr": "Scannez ce code avec votre application d’authentification.",
+    "it": "Scansiona questo codice con la tua app di autenticazione.",
+    "el": "Σαρώστε αυτόν τον κωδικό με την εφαρμογή επαλήθευσης.",
+    "ar": "امسح هذا الرمز باستخدام تطبيق المصادقة.",
+    "pt": "Leia este código com a sua aplicação autenticadora."
+  },
+  "If you cannot scan it, use this setup key:": {
+    "es": "Si no puedes escanearlo, utiliza esta clave de configuración:",
+    "fr": "Si vous ne pouvez pas le scanner, utilisez cette clé de configuration :",
+    "it": "Se non riesci a scansionarlo, usa questa chiave di configurazione:",
+    "el": "Αν δεν μπορείτε να τον σαρώσετε, χρησιμοποιήστε αυτό το κλειδί ρύθμισης:",
+    "ar": "إذا تعذر مسحه، فاستخدم مفتاح الإعداد هذا:",
+    "pt": "Se não conseguir ler o código, use esta chave de configuração:"
+  },
+  "Multi-factor authentication is enabled.": {
+    "es": "La autenticación multifactor está activada.",
+    "fr": "L’authentification multifacteur est activée.",
+    "it": "L’autenticazione a più fattori è attiva.",
+    "el": "Ο έλεγχος ταυτότητας πολλαπλών παραγόντων είναι ενεργός.",
+    "ar": "تم تفعيل المصادقة متعددة العوامل.",
+    "pt": "A autenticação multifator está ativada."
+  },
+  "Recovery codes": {
+    "es": "Códigos de recuperación",
+    "fr": "Codes de récupération",
+    "it": "Codici di recupero",
+    "el": "Κωδικοί ανάκτησης",
+    "ar": "رموز الاسترداد",
+    "pt": "Códigos de recuperação"
+  },
+  "Store them somewhere private and never share a screenshot.": {
+    "es": "Guárdalos en un lugar privado y no compartas capturas de pantalla.",
+    "fr": "Conservez-les dans un endroit privé et ne partagez jamais de capture d’écran.",
+    "it": "Conservali in un luogo privato e non condividere mai screenshot.",
+    "el": "Αποθηκεύστε τους σε ιδιωτικό μέρος και μην κοινοποιείτε ποτέ στιγμιότυπο οθόνης.",
+    "ar": "احفظها في مكان خاص ولا تشارك لقطة شاشة مطلقًا.",
+    "pt": "Guarde-os num local privado e nunca partilhe uma captura de ecrã."
+  },
+  "Creating a new set invalidates all previous recovery codes.": {
+    "es": "Al crear un nuevo conjunto, se invalidan todos los códigos de recuperación anteriores.",
+    "fr": "La création d’un nouvel ensemble invalide tous les anciens codes de récupération.",
+    "it": "La creazione di un nuovo set invalida tutti i codici di recupero precedenti.",
+    "el": "Η δημιουργία νέου συνόλου ακυρώνει όλους τους προηγούμενους κωδικούς ανάκτησης.",
+    "ar": "يؤدي إنشاء مجموعة جديدة إلى إبطال جميع رموز الاسترداد السابقة.",
+    "pt": "A criação de um novo conjunto invalida todos os códigos de recuperação anteriores."
+  },
+  "Future sign-ins will no longer ask for an authenticator or recovery code.": {
+    "es": "En los próximos inicios de sesión ya no se solicitará un código de autenticación ni de recuperación.",
+    "fr": "Les prochaines connexions ne demanderont plus de code d’authentification ni de récupération.",
+    "it": "Nei prossimi accessi non verrà più richiesto un codice di autenticazione o di recupero.",
+    "el": "Στις επόμενες συνδέσεις δεν θα ζητείται πλέον κωδικός επαλήθευσης ή ανάκτησης.",
+    "ar": "لن يُطلب في عمليات تسجيل الدخول القادمة رمز مصادقة أو استرداد.",
+    "pt": "Nos próximos inícios de sessão, deixará de ser pedido um código de autenticação ou de recuperação."
+  },
+  "Your current password is incorrect.": {
+    "es": "La contraseña actual es incorrecta.",
+    "fr": "Le mot de passe actuel est incorrect.",
+    "it": "La password attuale non è corretta.",
+    "el": "Ο τρέχων κωδικός πρόσβασης είναι λανθασμένος.",
+    "ar": "كلمة المرور الحالية غير صحيحة.",
+    "pt": "A palavra-passe atual está incorreta."
+  },
+  "Authenticator setup started. Enter the current code from your authenticator app to finish.": {
+    "es": "Se inició la configuración de la autenticación. Introduce el código actual de tu aplicación para terminar.",
+    "fr": "La configuration de l’authentification a commencé. Saisissez le code actuel de votre application pour terminer.",
+    "it": "La configurazione dell’autenticazione è iniziata. Inserisci il codice attuale dell’app per completarla.",
+    "el": "Η ρύθμιση της επαλήθευσης ξεκίνησε. Εισαγάγετε τον τρέχοντα κωδικό της εφαρμογής για να ολοκληρωθεί.",
+    "ar": "بدأ إعداد المصادقة. أدخل الرمز الحالي من التطبيق لإكمال الإعداد.",
+    "pt": "A configuração da autenticação foi iniciada. Introduza o código atual da aplicação para a concluir."
+  },
+  "MFA could not be started. Ask your administrator to configure the MFA encryption key.": {
+    "es": "No se pudo iniciar la configuración de MFA. Pide al administrador que configure la clave de cifrado de MFA.",
+    "fr": "Impossible de démarrer la configuration de la MFA. Demandez à l’administrateur de configurer la clé de chiffrement MFA.",
+    "it": "Impossibile avviare la configurazione MFA. Chiedi all’amministratore di configurare la chiave di crittografia MFA.",
+    "el": "Δεν ήταν δυνατή η έναρξη της ρύθμισης MFA. Ζητήστε από τον διαχειριστή να ρυθμίσει το κλειδί κρυπτογράφησης MFA.",
+    "ar": "تعذر بدء إعداد المصادقة متعددة العوامل. اطلب من المسؤول إعداد مفتاح التشفير الخاص بها.",
+    "pt": "Não foi possível iniciar a configuração da MFA. Peça ao administrador que configure a chave de encriptação da MFA."
+  },
+  "The authenticator code or current password is invalid, or setup expired. Start setup again.": {
+    "es": "El código de autenticación o la contraseña actual no son válidos, o la configuración ha caducado. Vuelve a empezar.",
+    "fr": "Le code d’authentification ou le mot de passe actuel est invalide, ou la configuration a expiré. Recommencez.",
+    "it": "Il codice di autenticazione o la password attuale non sono validi, oppure la configurazione è scaduta. Ricomincia.",
+    "el": "Ο κωδικός επαλήθευσης ή ο τρέχων κωδικός πρόσβασης δεν είναι έγκυρος ή η ρύθμιση έληξε. Ξεκινήστε ξανά.",
+    "ar": "رمز المصادقة أو كلمة المرور الحالية غير صالح، أو انتهت صلاحية الإعداد. ابدأ الإعداد من جديد.",
+    "pt": "O código de autenticação ou a palavra-passe atual é inválido, ou a configuração expirou. Comece novamente."
+  },
+  "MFA could not be confirmed. Please retry or contact support.": {
+    "es": "No se pudo confirmar MFA. Inténtalo de nuevo o contacta con soporte.",
+    "fr": "Impossible de confirmer la MFA. Réessayez ou contactez l’assistance.",
+    "it": "Impossibile confermare MFA. Riprova o contatta l’assistenza.",
+    "el": "Δεν ήταν δυνατή η επιβεβαίωση του MFA. Δοκιμάστε ξανά ή επικοινωνήστε με την υποστήριξη.",
+    "ar": "تعذر تأكيد المصادقة متعددة العوامل. حاول مرة أخرى أو اتصل بالدعم.",
+    "pt": "Não foi possível confirmar a MFA. Tente novamente ou contacte o suporte."
+  },
+  "Password or authenticator/recovery code is incorrect.": {
+    "es": "La contraseña o el código de autenticación o recuperación es incorrecto.",
+    "fr": "Le mot de passe ou le code d’authentification/de récupération est incorrect.",
+    "it": "La password o il codice di autenticazione/recupero non è corretto.",
+    "el": "Ο κωδικός πρόσβασης ή ο κωδικός επαλήθευσης/ανάκτησης είναι λανθασμένος.",
+    "ar": "كلمة المرور أو رمز المصادقة/الاسترداد غير صحيح.",
+    "pt": "A palavra-passe ou o código de autenticação/recuperação está incorreto."
+  },
+  "Multi-factor authentication is disabled.": {
+    "es": "La autenticación multifactor está desactivada.",
+    "fr": "L’authentification multifacteur est désactivée.",
+    "it": "L’autenticazione a più fattori è disattivata.",
+    "el": "Ο έλεγχος ταυτότητας πολλαπλών παραγόντων είναι απενεργοποιημένος.",
+    "ar": "تم إيقاف المصادقة متعددة العوامل.",
+    "pt": "A autenticação multifator está desativada."
+  },
+  "New recovery codes created. Save them now; they will only be shown once.": {
+    "es": "Se han creado nuevos códigos de recuperación. Guárdalos ahora; solo se mostrarán una vez.",
+    "fr": "De nouveaux codes de récupération ont été créés. Enregistrez-les maintenant ; ils ne seront affichés qu’une seule fois.",
+    "it": "Sono stati creati nuovi codici di recupero. Salvali subito: verranno mostrati una sola volta.",
+    "el": "Δημιουργήθηκαν νέοι κωδικοί ανάκτησης. Αποθηκεύστε τους τώρα· θα εμφανιστούν μόνο μία φορά.",
+    "ar": "تم إنشاء رموز استرداد جديدة. احفظها الآن؛ ستظهر مرة واحدة فقط.",
+    "pt": "Foram criados novos códigos de recuperação. Guarde-os agora; só serão apresentados uma vez."
+  },
+  "The MFA account action could not be completed.": {
+    "es": "No se pudo completar esta acción de MFA.",
+    "fr": "Cette action de MFA n’a pas pu être effectuée.",
+    "it": "Impossibile completare questa operazione MFA.",
+    "el": "Δεν ήταν δυνατή η ολοκλήρωση αυτής της ενέργειας MFA.",
+    "ar": "تعذر إكمال إجراء المصادقة متعددة العوامل.",
+    "pt": "Não foi possível concluir esta ação de MFA."
+  },
+  "Clinic operations software": {
+    "es": "Software de gestión para clínicas",
+    "fr": "Logiciel de gestion pour cliniques",
+    "it": "Software gestionale per cliniche",
+    "el": "Λογισμικό λειτουργίας κλινικών",
+    "ar": "برنامج إدارة العيادات",
+    "pt": "Software de gestão para clínicas"
+  },
+  "Make the work": {
+    "es": "Haz que el trabajo",
+    "fr": "Fluidifiez le travail",
+    "it": "Fai scorrere il lavoro",
+    "el": "Κάντε την εργασία",
+    "ar": "اجعل عمل الرعاية",
+    "pt": "Faça o trabalho"
+  },
+  "of care": {
+    "es": "de atención",
+    "fr": "des soins",
+    "it": "della cura",
+    "el": "της φροντίδας",
+    "ar": "في الرعاية",
+    "pt": "do cuidado"
+  },
+  "flow.": {
+    "es": "fluya.",
+    "fr": "au quotidien.",
+    "it": "con più fluidità.",
+    "el": "να κυλά ομαλά.",
+    "ar": "أكثر سلاسة.",
+    "pt": "fluir melhor."
+  },
+  "Appointments, patient records, forms, team schedules and billing—kept in one workspace built around how a clinic actually runs.": {
+    "es": "Citas, expedientes de pacientes, formularios, horarios del equipo y facturación en un solo espacio, pensado para el funcionamiento real de una clínica.",
+    "fr": "Rendez-vous, dossiers patients, formulaires, plannings d’équipe et facturation réunis dans un espace conçu pour le fonctionnement réel d’une clinique.",
+    "it": "Appuntamenti, cartelle dei pazienti, moduli, turni del team e fatturazione in un unico spazio progettato per il lavoro quotidiano di una clinica.",
+    "el": "Ραντεβού, φάκελοι ασθενών, φόρμες, προγράμματα ομάδας και χρεώσεις σε έναν χώρο σχεδιασμένο για την πραγματική λειτουργία μιας κλινικής.",
+    "ar": "المواعيد وسجلات المرضى والنماذج وجداول الفريق والفوترة في مساحة عمل واحدة مصممة لطريقة عمل العيادات فعلياً.",
+    "pt": "Agendamentos, prontuários, formulários, horários da equipe e faturamento em um só espaço, pensado para a rotina real de uma clínica."
+  },
+  "See Clinivexa in a demo": {
+    "es": "Conoce Clinivexa en una demostración",
+    "fr": "Découvrez Clinivexa en démonstration",
+    "it": "Scopri Clinivexa con una dimostrazione",
+    "el": "Δείτε το Clinivexa σε επίδειξη",
+    "ar": "تعرّف على Clinivexa في عرض توضيحي",
+    "pt": "Conheça o Clinivexa em uma demonstração"
+  },
+  "Book a product walkthrough": {
+    "es": "Agenda una demostración del producto",
+    "fr": "Réserver une démonstration du produit",
+    "it": "Prenota una demo del prodotto",
+    "el": "Κλείστε παρουσίαση του προϊόντος",
+    "ar": "احجز عرضًا توضيحيًا للمنتج",
+    "pt": "Agende uma demonstração do produto"
+  },
+  "Explore the 30-day trial": {
+    "es": "Explora la prueba de 30 días",
+    "fr": "Découvrez l’essai de 30 jours",
+    "it": "Prova la versione di 30 giorni",
+    "el": "Δοκιμάστε τη δωρεάν περίοδο 30 ημερών",
+    "ar": "جرّب الفترة التجريبية لمدة 30 يوماً",
+    "pt": "Conheça o teste grátis de 30 dias"
+  },
+  "The trial begins after account setup and requires a payment method. The selected plan renews automatically unless cancelled before the trial ends.": {
+    "es": "La prueba comienza después de configurar la cuenta y requiere un método de pago. El plan elegido se renueva automáticamente, salvo que lo canceles antes de que termine la prueba.",
+    "fr": "L’essai commence après la configuration du compte et nécessite un moyen de paiement. Le forfait choisi est renouvelé automatiquement, sauf résiliation avant la fin de l’essai.",
+    "it": "La prova inizia dopo la configurazione dell’account e richiede un metodo di pagamento. Il piano scelto si rinnova automaticamente, salvo disdetta prima della fine della prova.",
+    "el": "Η δοκιμή ξεκινά μετά τη ρύθμιση του λογαριασμού και απαιτεί τρόπο πληρωμής. Το επιλεγμένο πρόγραμμα ανανεώνεται αυτόματα, εκτός αν ακυρωθεί πριν από τη λήξη της δοκιμής.",
+    "ar": "تبدأ الفترة التجريبية بعد إعداد الحساب وتتطلب وسيلة دفع. تتجدد الخطة المختارة تلقائياً ما لم تُلغَ قبل انتهاء الفترة التجريبية.",
+    "pt": "O teste começa após a configuração da conta e exige uma forma de pagamento. O plano escolhido é renovado automaticamente, a menos que seja cancelado antes do fim do período de teste."
+  },
+  "Booking comes in": {
+    "es": "Llega una solicitud de cita",
+    "fr": "Une demande de rendez-vous arrive",
+    "it": "Arriva una richiesta di appuntamento",
+    "el": "Φτάνει αίτημα ραντεβού",
+    "ar": "يصل طلب موعد",
+    "pt": "Chega uma solicitação de agendamento"
+  },
+  "Online request or staff-created appointment": {
+    "es": "Solicitud en línea o cita creada por el equipo",
+    "fr": "Demande en ligne ou rendez-vous créé par l’équipe",
+    "it": "Richiesta online o appuntamento inserito dal team",
+    "el": "Online αίτημα ή ραντεβού που καταχώρισε η ομάδα",
+    "ar": "طلب عبر الإنترنت أو موعد يسجله الفريق",
+    "pt": "Solicitação online ou agendamento criado pela equipe"
+  },
+  "Patient is prepared": {
+    "es": "El paciente llega preparado",
+    "fr": "Le patient est prêt pour sa visite",
+    "it": "Il paziente arriva preparato",
+    "el": "Ο ασθενής είναι έτοιμος",
+    "ar": "يصل المريض مستعداً",
+    "pt": "O paciente chega preparado"
+  },
+  "Forms, consent and record in context": {
+    "es": "Formularios, consentimiento y expediente en contexto",
+    "fr": "Formulaires, consentement et dossier au même endroit",
+    "it": "Moduli, consensi e cartella nel giusto contesto",
+    "el": "Φόρμες, συγκατάθεση και φάκελος σε κοινό πλαίσιο",
+    "ar": "النماذج والموافقة والسجل في سياق واحد",
+    "pt": "Formulários, consentimento e prontuário no contexto"
+  },
+  "Team sees what is next": {
+    "es": "El equipo sabe qué sigue",
+    "fr": "L’équipe sait quelle est la prochaine étape",
+    "it": "Il team sa cosa fare dopo",
+    "el": "Η ομάδα γνωρίζει το επόμενο βήμα",
+    "ar": "يعرف الفريق ما الخطوة التالية",
+    "pt": "A equipe sabe qual é o próximo passo"
+  },
+  "People, rooms and schedules together": {
+    "es": "Personas, salas y horarios coordinados",
+    "fr": "Équipe, salles et plannings coordonnés",
+    "it": "Persone, stanze e turni coordinati",
+    "el": "Άτομα, αίθουσες και προγράμματα μαζί",
+    "ar": "الفريق والغرف والجداول في مكان واحد",
+    "pt": "Pessoas, salas e horários coordenados"
+  },
+  "Visit is closed out": {
+    "es": "La visita queda cerrada",
+    "fr": "La visite est finalisée",
+    "it": "La visita viene completata",
+    "el": "Η επίσκεψη ολοκληρώνεται",
+    "ar": "تُستكمل الزيارة",
+    "pt": "A consulta é finalizada"
+  },
+  "Invoice, payment and follow-up": {
+    "es": "Factura, pago y seguimiento",
+    "fr": "Facture, paiement et suivi",
+    "it": "Fattura, pagamento e follow-up",
+    "el": "Τιμολόγιο, πληρωμή και παρακολούθηση",
+    "ar": "الفاتورة والدفع والمتابعة",
+    "pt": "Fatura, pagamento e acompanhamento"
+  },
+  "ONE CLINIC WORKSPACE": {
+    "es": "UN SOLO ESPACIO PARA LA CLÍNICA",
+    "fr": "UN ESPACE DE TRAVAIL POUR LA CLINIQUE",
+    "it": "UN UNICO SPAZIO PER LA CLINICA",
+    "el": "ΕΝΑΣ ΧΩΡΟΣ ΕΡΓΑΣΙΑΣ ΓΙΑ ΤΗΝ ΚΛΙΝΙΚΗ",
+    "ar": "مساحة عمل واحدة للعيادة",
+    "pt": "UM ÚNICO ESPAÇO PARA A CLÍNICA"
+  },
+  "Operations": {
+    "es": "Operaciones",
+    "fr": "Opérations",
+    "it": "Operazioni",
+    "el": "Λειτουργίες",
+    "ar": "العمليات",
+    "pt": "Operações"
+  },
+  "Connected workflow": {
+    "es": "Flujo de trabajo conectado",
+    "fr": "Flux de travail connecté",
+    "it": "Flusso di lavoro collegato",
+    "el": "Συνδεδεμένη ροή εργασίας",
+    "ar": "سير عمل مترابط",
+    "pt": "Fluxo de trabalho conectado"
+  },
+  "Europe": {
+    "es": "Europa",
+    "fr": "Europe",
+    "it": "Europa",
+    "el": "Ευρώπη",
+    "ar": "أوروبا",
+    "pt": "Europa"
+  },
+  "See the real workflow": {
+    "es": "Conoce el flujo de trabajo real",
+    "fr": "Découvrez le flux de travail réel",
+    "it": "Scopri il flusso di lavoro reale",
+    "el": "Δείτε την πραγματική ροή εργασίας",
+    "ar": "تعرّف على سير العمل الفعلي",
+    "pt": "Conheça o fluxo de trabalho real"
+  },
+  "BUILT FOR DAILY USE": {
+    "es": "PENSADO PARA EL TRABAJO DIARIO",
+    "fr": "CONÇU POUR LE QUOTIDIEN",
+    "it": "PENSATO PER L'USO QUOTIDIANO",
+    "el": "ΣΧΕΔΙΑΣΜΕΝΟ ΓΙΑ ΚΑΘΗΜΕΡΙΝΗ ΧΡΗΣΗ",
+    "ar": "مصمم للاستخدام اليومي",
+    "pt": "FEITO PARA A ROTINA DIÁRIA"
+  },
+  "The everyday work": {
+    "es": "El trabajo de cada día",
+    "fr": "Le quotidien de la clinique",
+    "it": "Il lavoro di ogni giorno",
+    "el": "Η καθημερινή εργασία",
+    "ar": "العمل اليومي",
+    "pt": "A rotina de todos os dias"
+  },
+  "Scheduling": {
+    "es": "Agenda",
+    "fr": "Agenda",
+    "it": "Agenda",
+    "el": "Προγραμματισμός",
+    "ar": "الجدولة",
+    "pt": "Agenda"
+  },
+  "Patient records": {
+    "es": "Expedientes de pacientes",
+    "fr": "Dossiers patients",
+    "it": "Cartelle pazienti",
+    "el": "Φάκελοι ασθενών",
+    "ar": "سجلات المرضى",
+    "pt": "Prontuários"
+  },
+  "Forms & consent": {
+    "es": "Formularios y consentimientos",
+    "fr": "Formulaires et consentements",
+    "it": "Moduli e consensi",
+    "el": "Φόρμες και συγκαταθέσεις",
+    "ar": "النماذج والموافقات",
+    "pt": "Formulários e consentimentos"
+  },
+  "Team workflows": {
+    "es": "Flujos de trabajo del equipo",
+    "fr": "Flux de travail de l’équipe",
+    "it": "Flussi di lavoro del team",
+    "el": "Ροές εργασίας ομάδας",
+    "ar": "سير عمل الفريق",
+    "pt": "Fluxos de trabalho da equipe"
+  },
+  "01 / Schedule": {
+    "es": "01 / Agenda",
+    "fr": "01 / Planning",
+    "it": "01 / Agenda",
+    "el": "01 / Πρόγραμμα",
+    "ar": "01 / الجدول",
+    "pt": "01 / Agenda"
+  },
+  "02 / Patient": {
+    "es": "02 / Paciente",
+    "fr": "02 / Patient",
+    "it": "02 / Paziente",
+    "el": "02 / Ασθενής",
+    "ar": "02 / المريض",
+    "pt": "02 / Paciente"
+  },
+  "03 / Clinic": {
+    "es": "03 / Clínica",
+    "fr": "03 / Clinique",
+    "it": "03 / Clinica",
+    "el": "03 / Κλινική",
+    "ar": "03 / العيادة",
+    "pt": "03 / Clínica"
+  },
+  "Less switching between systems. A clearer view of the clinic.": {
+    "es": "Menos cambios entre sistemas. Una visión más clara de la clínica.",
+    "fr": "Moins d’allers-retours entre les outils. Une vision plus claire de la clinique.",
+    "it": "Meno passaggi tra sistemi. Una visione più chiara della clinica.",
+    "el": "Λιγότερες εναλλαγές μεταξύ συστημάτων. Καλύτερη εικόνα της κλινικής.",
+    "ar": "تنقّل أقل بين الأنظمة ورؤية أوضح للعيادة.",
+    "pt": "Menos trocas entre sistemas. Uma visão mais clara da clínica."
+  },
+  "Bring the front desk, care team and business tasks into one practical flow. Keep each role focused on the work they need to do.": {
+    "es": "Conecta recepción, equipo de atención y tareas administrativas en un flujo práctico. Cada persona se enfoca en el trabajo que le corresponde.",
+    "fr": "Réunissez l’accueil, l’équipe soignante et les tâches de gestion dans un flux cohérent. Chacun se concentre sur son rôle.",
+    "it": "Collega reception, team clinico e attività amministrative in un flusso pratico, mantenendo ogni ruolo concentrato sulle proprie attività.",
+    "el": "Συνδέστε τη γραμματεία, την ομάδα φροντίδας και τις διοικητικές εργασίες σε μια πρακτική ροή, με σαφείς ρόλους.",
+    "ar": "اجمع الاستقبال وفريق الرعاية والمهام الإدارية في سير عمل عملي، مع تركيز كل دور على مسؤولياته.",
+    "pt": "Conecte recepção, equipe de atendimento e tarefas administrativas em um fluxo prático, mantendo cada função focada no que precisa fazer."
+  },
+  "Build a day that holds together.": {
+    "es": "Organiza una jornada que fluya.",
+    "fr": "Organisez une journée sans rupture.",
+    "it": "Organizza una giornata che fila liscia.",
+    "el": "Οργανώστε μια συνεκτική ημέρα εργασίας.",
+    "ar": "نظّم يوماً عملياً متماسكاً.",
+    "pt": "Organize um dia que funcione em conjunto."
+  },
+  "Coordinate appointments, availability, rooms, locations and booking links from the same calendar.": {
+    "es": "Coordina citas, disponibilidad, salas, sedes y enlaces de reserva desde el mismo calendario.",
+    "fr": "Coordonnez rendez-vous, disponibilités, salles, sites et liens de réservation dans un même agenda.",
+    "it": "Coordina appuntamenti, disponibilità, stanze, sedi e link di prenotazione dallo stesso calendario.",
+    "el": "Συντονίστε ραντεβού, διαθεσιμότητα, αίθουσες, τοποθεσίες και συνδέσμους κρατήσεων από το ίδιο ημερολόγιο.",
+    "ar": "نسّق المواعيد والتوافر والغرف والمواقع وروابط الحجز من التقويم نفسه.",
+    "pt": "Coordene agendamentos, disponibilidade, salas, unidades e links de reserva no mesmo calendário."
+  },
+  "Keep the visit connected.": {
+    "es": "Mantén toda la visita conectada.",
+    "fr": "Gardez chaque étape de la visite reliée.",
+    "it": "Tieni collegati tutti i momenti della visita.",
+    "el": "Κρατήστε συνδεδεμένα τα στοιχεία της επίσκεψης.",
+    "ar": "اربط مراحل الزيارة ببعضها.",
+    "pt": "Mantenha todas as etapas da consulta conectadas."
+  },
+  "Link patient details, clinical notes, forms, consent documents and follow-up to the care workflow.": {
+    "es": "Vincula datos del paciente, notas clínicas, formularios, consentimientos y seguimiento al proceso de atención.",
+    "fr": "Reliez les informations patient, notes cliniques, formulaires, consentements et suivi au parcours de soins.",
+    "it": "Collega dati del paziente, note cliniche, moduli, consensi e follow-up al percorso di cura.",
+    "el": "Συνδέστε στοιχεία ασθενών, κλινικές σημειώσεις, φόρμες, συγκαταθέσεις και παρακολούθηση με τη ροή φροντίδας.",
+    "ar": "اربط بيانات المريض والملاحظات السريرية والنماذج والموافقات والمتابعة بسير الرعاية.",
+    "pt": "Vincule dados do paciente, anotações clínicas, formulários, consentimentos e acompanhamento ao fluxo de atendimento."
+  },
+  "See the operational picture.": {
+    "es": "Ten una visión operativa clara.",
+    "fr": "Gardez une vue d’ensemble opérationnelle.",
+    "it": "Ottieni una visione operativa completa.",
+    "el": "Δείτε τη συνολική λειτουργική εικόνα.",
+    "ar": "احصل على صورة تشغيلية واضحة.",
+    "pt": "Tenha uma visão operacional mais clara."
+  },
+  "Manage users, services, invoices, payments and clinic settings in one place, with role-based access.": {
+    "es": "Gestiona usuarios, servicios, facturas, pagos y configuración de la clínica en un solo lugar, con acceso según el rol.",
+    "fr": "Gérez utilisateurs, services, factures, paiements et paramètres de la clinique au même endroit, avec des accès selon les rôles.",
+    "it": "Gestisci utenti, servizi, fatture, pagamenti e impostazioni della clinica in un unico posto, con accessi basati sui ruoli.",
+    "el": "Διαχειριστείτε χρήστες, υπηρεσίες, τιμολόγια, πληρωμές και ρυθμίσεις κλινικής σε ένα σημείο, με πρόσβαση βάσει ρόλου.",
+    "ar": "أدر المستخدمين والخدمات والفواتير والمدفوعات وإعدادات العيادة في مكان واحد، مع صلاحيات حسب الدور.",
+    "pt": "Gerencie usuários, serviços, faturas, pagamentos e configurações da clínica em um só lugar, com acesso baseado em funções."
+  },
+  "A working system, not a pile of tools": {
+    "es": "Un flujo de trabajo, no un montón de herramientas",
+    "fr": "Un flux de travail cohérent, pas une pile d’outils",
+    "it": "Un sistema di lavoro, non un insieme di strumenti",
+    "el": "Ένα λειτουργικό σύστημα, όχι μια συλλογή εργαλείων",
+    "ar": "نظام عمل متكامل، لا مجموعة أدوات",
+    "pt": "Um fluxo de trabalho, não um amontoado de ferramentas"
+  },
+  "Each handoff has a place.": {
+    "es": "Cada paso tiene su lugar.",
+    "fr": "Chaque relais a sa place.",
+    "it": "Ogni passaggio ha il suo posto.",
+    "el": "Κάθε μετάβαση έχει τη θέση της.",
+    "ar": "لكل خطوة مكانها.",
+    "pt": "Cada etapa tem seu lugar."
+  },
+  "Clinivexa connects the operational steps around a visit. Your clinic configures its own roles, services, locations and patient communications.": {
+    "es": "Clinivexa conecta las tareas operativas de una visita. Cada clínica configura sus roles, servicios, sedes y comunicaciones con pacientes.",
+    "fr": "Clinivexa relie les étapes opérationnelles d’une visite. Chaque clinique configure ses rôles, services, sites et communications avec les patients.",
+    "it": "Clinivexa collega le attività operative di una visita. Ogni clinica configura ruoli, servizi, sedi e comunicazioni con i pazienti.",
+    "el": "Το Clinivexa συνδέει τα λειτουργικά βήματα μιας επίσκεψης. Κάθε κλινική ρυθμίζει τους ρόλους, τις υπηρεσίες, τις τοποθεσίες και την επικοινωνία με τους ασθενείς.",
+    "ar": "يربط Clinivexa الخطوات التشغيلية للزيارة. وتضبط كل عيادة الأدوار والخدمات والمواقع والتواصل مع المرضى.",
+    "pt": "O Clinivexa conecta as etapas operacionais de uma consulta. Cada clínica configura suas funções, serviços, unidades e comunicações com pacientes."
+  },
+  "From request to follow-up": {
+    "es": "De la solicitud al seguimiento",
+    "fr": "De la demande au suivi",
+    "it": "Dalla richiesta al follow-up",
+    "el": "Από το αίτημα έως την παρακολούθηση",
+    "ar": "من الطلب إلى المتابعة",
+    "pt": "Da solicitação ao acompanhamento"
+  },
+  "Patient context": {
+    "es": "Contexto del paciente",
+    "fr": "Contexte patient",
+    "it": "Contesto del paziente",
+    "el": "Πλαίσιο ασθενούς",
+    "ar": "سياق المريض",
+    "pt": "Contexto do paciente"
+  },
+  "Care team": {
+    "es": "Equipo de atención",
+    "fr": "Équipe soignante",
+    "it": "Team di cura",
+    "el": "Ομάδα φροντίδας",
+    "ar": "فريق الرعاية",
+    "pt": "Equipe de atendimento"
+  },
+  "Clinic follow-through": {
+    "es": "Seguimiento de la clínica",
+    "fr": "Suivi de la clinique",
+    "it": "Attività successive della clinica",
+    "el": "Επόμενες ενέργειες κλινικής",
+    "ar": "متابعة العيادة",
+    "pt": "Continuidade na clínica"
+  },
+  "Markets and operations": {
+    "es": "Mercados y operaciones",
+    "fr": "Marchés et opérations",
+    "it": "Mercati e operatività",
+    "el": "Αγορές και λειτουργία",
+    "ar": "الأسواق والعمليات",
+    "pt": "Mercados e operações"
+  },
+  "Local settings. Clear limits.": {
+    "es": "Configuración local. Límites claros.",
+    "fr": "Paramètres locaux. Limites claires.",
+    "it": "Impostazioni locali. Limiti chiari.",
+    "el": "Τοπικές ρυθμίσεις. Σαφή όρια.",
+    "ar": "إعدادات محلية وحدود واضحة.",
+    "pt": "Configurações locais. Limites claros."
+  },
+  "Clinivexa supports country, currency, language, date and timezone settings. Those settings help teams work locally; they do not replace legal, tax or clinical compliance.": {
+    "es": "Clinivexa permite configurar país, moneda, idioma, fecha y zona horaria. Estas opciones ayudan al trabajo local, pero no sustituyen el cumplimiento legal, fiscal o clínico.",
+    "fr": "Clinivexa permet de régler le pays, la devise, la langue, les dates et le fuseau horaire. Ces paramètres facilitent le travail local, mais ne remplacent pas la conformité juridique, fiscale ou clinique.",
+    "it": "Clinivexa consente di impostare paese, valuta, lingua, date e fuso orario. Queste impostazioni facilitano il lavoro locale, ma non sostituiscono la conformità legale, fiscale o clinica.",
+    "el": "Το Clinivexa υποστηρίζει ρυθμίσεις χώρας, νομίσματος, γλώσσας, ημερομηνίας και ζώνης ώρας. Δεν υποκαθιστούν τη νομική, φορολογική ή κλινική συμμόρφωση.",
+    "ar": "يتيح Clinivexa إعداد البلد والعملة واللغة والتاريخ والمنطقة الزمنية. تساعد هذه الإعدادات الفرق محلياً، لكنها لا تحل محل الامتثال القانوني أو الضريبي أو السريري.",
+    "pt": "O Clinivexa permite configurar país, moeda, idioma, data e fuso horário. Essas opções ajudam no trabalho local, mas não substituem a conformidade legal, fiscal ou clínica."
+  },
+  "Configured for your clinic’s region.": {
+    "es": "Configurado para la región de tu clínica.",
+    "fr": "Adapté à la région de votre clinique.",
+    "it": "Configurato per la regione della clinica.",
+    "el": "Ρυθμισμένο για την περιοχή της κλινικής σας.",
+    "ar": "مهيأ لمنطقة عيادتك.",
+    "pt": "Configurado para a região da sua clínica."
+  },
+  "Use supported languages, currencies, dates, timezones and country profiles. Clinics remain responsible for their lawful basis, notices, records and retention decisions.": {
+    "es": "Usa los idiomas, monedas, fechas, zonas horarias y perfiles de país disponibles. Cada clínica sigue siendo responsable de su base jurídica, avisos, expedientes y plazos de conservación.",
+    "fr": "Utilisez les langues, devises, formats de date, fuseaux horaires et profils de pays disponibles. Chaque clinique reste responsable de sa base juridique, de ses avis, de ses dossiers et de leur conservation.",
+    "it": "Usa le lingue, le valute, le date, i fusi orari e i profili paese disponibili. Ogni clinica resta responsabile della base giuridica, delle informative, delle cartelle e dei tempi di conservazione.",
+    "el": "Χρησιμοποιήστε τις διαθέσιμες γλώσσες, νομίσματα, ημερομηνίες, ζώνες ώρας και προφίλ χωρών. Κάθε κλινική παραμένει υπεύθυνη για τη νόμιμη βάση, τις ενημερώσεις, τους φακέλους και τη διατήρησή τους.",
+    "ar": "استخدم اللغات والعملات والتواريخ والمناطق الزمنية وملفات البلدان المدعومة. تظل كل عيادة مسؤولة عن الأساس القانوني والإشعارات والسجلات وقرارات الاحتفاظ بها.",
+    "pt": "Use os idiomas, moedas, datas, fusos horários e perfis de país disponíveis. Cada clínica continua responsável pela base legal, avisos, prontuários e decisões de retenção."
+  },
+  "GDPR, national health-record rules, EHDS obligations and fiscal requirements need jurisdiction-specific review. Clinivexa’s fiscal tools currently prepare local records; they do not submit or certify them with authorities.": {
+    "es": "El RGPD, las normas nacionales sobre expedientes de salud, las obligaciones del EHDS y los requisitos fiscales requieren una revisión por jurisdicción. Las herramientas fiscales de Clinivexa preparan registros locales, pero no los presentan ni certifican ante las autoridades.",
+    "fr": "Le RGPD, les règles nationales relatives aux dossiers de santé, les obligations de l’EHDS et les exigences fiscales doivent être examinés selon chaque juridiction. Les outils fiscaux de Clinivexa préparent des documents locaux, sans les transmettre ni les certifier auprès des autorités.",
+    "it": "Il GDPR, le norme nazionali sulle cartelle sanitarie, gli obblighi EHDS e i requisiti fiscali richiedono una verifica specifica per giurisdizione. Gli strumenti fiscali di Clinivexa preparano documenti locali, ma non li inviano né li certificano presso le autorità.",
+    "el": "Ο GDPR, οι εθνικοί κανόνες για ιατρικούς φακέλους, οι υποχρεώσεις EHDS και οι φορολογικές απαιτήσεις χρειάζονται έλεγχο ανά δικαιοδοσία. Τα φορολογικά εργαλεία του Clinivexa προετοιμάζουν τοπικά αρχεία, αλλά δεν τα υποβάλλουν ούτε τα πιστοποιούν στις αρχές.",
+    "ar": "تتطلب اللائحة العامة لحماية البيانات والقواعد الوطنية للسجلات الصحية والتزامات EHDS والمتطلبات الضريبية مراجعة خاصة بكل نطاق قانوني. تجهز أدوات Clinivexa الضريبية السجلات المحلية حالياً، لكنها لا تقدمها إلى السلطات ولا تصادق عليها.",
+    "pt": "O GDPR, as regras nacionais sobre prontuários, as obrigações do EHDS e os requisitos fiscais exigem análise específica por jurisdição. As ferramentas fiscais do Clinivexa preparam registros locais, mas não os enviam nem os certificam junto às autoridades."
+  },
+  "Built for regional workflows.": {
+    "es": "Pensado para los flujos de trabajo locales.",
+    "fr": "Pensé pour les pratiques locales.",
+    "it": "Pensato per i flussi di lavoro locali.",
+    "el": "Σχεδιασμένο για τοπικές ροές εργασίας.",
+    "ar": "مصمم لسير العمل المحلي.",
+    "pt": "Pensado para fluxos de trabalho locais."
+  },
+  "Set clinic-specific operating details and patient communication preferences for U.S. and Mexican teams.": {
+    "es": "Configura los datos operativos y las preferencias de comunicación con pacientes para equipos de Estados Unidos y México.",
+    "fr": "Configurez les informations opérationnelles et les préférences de communication patient pour les équipes aux États-Unis et au Mexique.",
+    "it": "Configura i dettagli operativi e le preferenze di comunicazione con i pazienti per i team negli Stati Uniti e in Messico.",
+    "el": "Ορίστε λειτουργικές λεπτομέρειες και προτιμήσεις επικοινωνίας ασθενών για ομάδες στις ΗΠΑ και το Μεξικό.",
+    "ar": "اضبط تفاصيل التشغيل وتفضيلات التواصل مع المرضى لفرق الولايات المتحدة والمكسيك.",
+    "pt": "Configure detalhes operacionais e preferências de comunicação com pacientes para equipes dos Estados Unidos e do México."
+  },
+  "HIPAA applicability, state privacy laws, LFPDPPP, medical-record retention, tax and electronic-invoicing obligations depend on the clinic and require local review. Do not treat country settings as a compliance certification.": {
+    "es": "La aplicación de HIPAA, las leyes estatales de privacidad, la LFPDPPP, la conservación de expedientes médicos, los impuestos y la facturación electrónica dependen de cada clínica y requieren revisión local. La configuración del país no constituye una certificación de cumplimiento.",
+    "fr": "L’applicabilité de HIPAA, les lois des États sur la vie privée, la LFPDPPP, la conservation des dossiers médicaux, la fiscalité et la facturation électronique dépendent de la clinique et nécessitent une vérification locale. Les paramètres de pays ne constituent pas une certification de conformité.",
+    "it": "L’applicabilità di HIPAA, le leggi statali sulla privacy, la LFPDPPP, la conservazione delle cartelle cliniche, le imposte e la fatturazione elettronica dipendono dalla clinica e richiedono una verifica locale. Le impostazioni del paese non certificano la conformità.",
+    "el": "Η εφαρμογή του HIPAA, οι πολιτειακοί νόμοι απορρήτου, το LFPDPPP, η διατήρηση ιατρικών φακέλων, οι φόροι και η ηλεκτρονική τιμολόγηση εξαρτώνται από την κλινική και απαιτούν τοπικό έλεγχο. Οι ρυθμίσεις χώρας δεν αποτελούν πιστοποίηση συμμόρφωσης.",
+    "ar": "يعتمد انطباق HIPAA وقوانين الخصوصية بالولايات وLFPDPPP والاحتفاظ بالسجلات الطبية والضرائب والفوترة الإلكترونية على العيادة ويتطلب مراجعة محلية. لا تُعد إعدادات البلد شهادة امتثال.",
+    "pt": "A aplicabilidade da HIPAA, as leis estaduais de privacidade, a LFPDPPP, a retenção de prontuários, os impostos e a emissão de notas eletrônicas dependem da clínica e exigem análise local. As configurações de país não são uma certificação de conformidade."
+  },
+  "Plans": {
+    "es": "Planes",
+    "fr": "Offres",
+    "it": "Piani",
+    "el": "Προγράμματα",
+    "ar": "الخطط",
+    "pt": "Planos"
+  },
+  "Choose the size that fits today.": {
+    "es": "Elige el plan que necesitas hoy.",
+    "fr": "Choisissez l’offre adaptée à vos besoins actuels.",
+    "it": "Scegli il piano adatto alle esigenze di oggi.",
+    "el": "Επιλέξτε το πρόγραμμα που ταιριάζει στις σημερινές σας ανάγκες.",
+    "ar": "اختر الخطة المناسبة لاحتياجاتك اليوم.",
+    "pt": "Escolha o plano que atende às necessidades de hoje."
+  },
+  "Start with a 30-day trial, then select monthly or annual billing. Subscription prices are shown in USD.": {
+    "es": "Comienza con una prueba de 30 días y después elige la facturación mensual o anual. Los precios de suscripción se muestran en USD.",
+    "fr": "Commencez par un essai de 30 jours, puis choisissez une facturation mensuelle ou annuelle. Les tarifs d’abonnement sont affichés en USD.",
+    "it": "Inizia con una prova di 30 giorni, poi scegli la fatturazione mensile o annuale. I prezzi dell’abbonamento sono espressi in USD.",
+    "el": "Ξεκινήστε με δοκιμή 30 ημερών και επιλέξτε μηνιαία ή ετήσια χρέωση. Οι τιμές συνδρομής εμφανίζονται σε USD.",
+    "ar": "ابدأ بفترة تجريبية لمدة 30 يوماً، ثم اختر الفوترة الشهرية أو السنوية. تُعرض أسعار الاشتراك بالدولار الأمريكي.",
+    "pt": "Comece com um teste de 30 dias e depois escolha a cobrança mensal ou anual. Os preços da assinatura são exibidos em USD."
+  },
+  "Billed monthly after the trial": {
+    "es": "Facturación mensual después de la prueba",
+    "fr": "Facturation mensuelle après l’essai",
+    "it": "Fatturazione mensile al termine della prova",
+    "el": "Μηνιαία χρέωση μετά τη δοκιμή",
+    "ar": "تُستحق الفوترة الشهرية بعد الفترة التجريبية",
+    "pt": "Cobrança mensal após o período de teste"
+  },
+  "Billed once per year after the trial": {
+    "es": "Facturación anual después de la prueba",
+    "fr": "Facturation annuelle après l’essai",
+    "it": "Fatturazione annuale al termine della prova",
+    "el": "Ετήσια χρέωση μετά τη δοκιμή",
+    "ar": "تُستحق الفوترة السنوية بعد الفترة التجريبية",
+    "pt": "Cobrança anual após o período de teste"
+  },
+  "Annual billing is not available for this plan.": {
+    "es": "Este plan no está disponible con facturación anual.",
+    "fr": "La facturation annuelle n’est pas proposée pour cette offre.",
+    "it": "La fatturazione annuale non è disponibile per questo piano.",
+    "el": "Η ετήσια χρέωση δεν είναι διαθέσιμη για αυτό το πρόγραμμα.",
+    "ar": "الفوترة السنوية غير متاحة لهذه الخطة.",
+    "pt": "A cobrança anual não está disponível para este plano."
+  },
+  "Choose monthly billing": {
+    "es": "Elige la facturación mensual",
+    "fr": "Choisir la facturation mensuelle",
+    "it": "Scegli la fatturazione mensile",
+    "el": "Επιλέξτε μηνιαία χρέωση",
+    "ar": "اختر الفوترة الشهرية",
+    "pt": "Escolha a cobrança mensal"
+  },
+  "Start the trial": {
+    "es": "Iniciar la prueba",
+    "fr": "Démarrer l’essai",
+    "it": "Avvia la prova",
+    "el": "Έναρξη δοκιμής",
+    "ar": "ابدأ الفترة التجريبية",
+    "pt": "Começar o teste"
+  },
+  "Plans unavailable": {
+    "es": "Planes no disponibles",
+    "fr": "Offres indisponibles",
+    "it": "Piani non disponibili",
+    "el": "Τα προγράμματα δεν είναι διαθέσιμα",
+    "ar": "الخطط غير متاحة",
+    "pt": "Planos indisponíveis"
+  },
+  "Contact Clinivexa for current plan information.": {
+    "es": "Contacta con Clinivexa para consultar los planes vigentes.",
+    "fr": "Contactez Clinivexa pour connaître les offres actuelles.",
+    "it": "Contatta Clinivexa per informazioni sui piani attuali.",
+    "el": "Επικοινωνήστε με το Clinivexa για τις τρέχουσες πληροφορίες προγραμμάτων.",
+    "ar": "تواصل مع Clinivexa لمعرفة معلومات الخطط الحالية.",
+    "pt": "Entre em contato com o Clinivexa para consultar os planos atuais."
+  },
+  "For small clinics getting started": {
+    "es": "Para clínicas pequeñas que comienzan",
+    "fr": "Pour les petites cliniques qui démarrent",
+    "it": "Per le piccole cliniche che iniziano",
+    "el": "Για μικρές κλινικές που ξεκινούν",
+    "ar": "للعيادات الصغيرة في بداية مسيرتها",
+    "pt": "Para clínicas pequenas que estão começando"
+  },
+  "For growing clinics and teams": {
+    "es": "Para clínicas y equipos en crecimiento",
+    "fr": "Pour les cliniques et équipes en croissance",
+    "it": "Per cliniche e team in crescita",
+    "el": "Για κλινικές και ομάδες που αναπτύσσονται",
+    "ar": "للعيادات والفرق النامية",
+    "pt": "Para clínicas e equipes em crescimento"
+  },
+  "For multi-location clinic groups": {
+    "es": "Para grupos de clínicas con varias sucursales",
+    "fr": "Pour les groupes de cliniques multisites",
+    "it": "Per gruppi di cliniche con più sedi",
+    "el": "Για ομίλους κλινικών με πολλές τοποθεσίες",
+    "ar": "لمجموعات العيادات متعددة الفروع",
+    "pt": "Para grupos de clínicas com várias unidades"
+  },
+  "Bring your clinic’s day to the conversation.": {
+    "es": "Hablemos del día a día de tu clínica.",
+    "fr": "Parlons du quotidien de votre clinique.",
+    "it": "Parliamo della giornata tipo della tua clinica.",
+    "el": "Ας συζητήσουμε την καθημερινότητα της κλινικής σας.",
+    "ar": "لنتحدث عن يوم العمل في عيادتك.",
+    "pt": "Vamos conversar sobre a rotina da sua clínica."
+  },
+  "We’ll walk through the parts that matter to your team.": {
+    "es": "Revisaremos lo que realmente importa para tu equipo.",
+    "fr": "Nous passerons en revue les sujets qui comptent pour votre équipe.",
+    "it": "Esamineremo gli aspetti più importanti per il tuo team.",
+    "el": "Θα δούμε μαζί όσα έχουν σημασία για την ομάδα σας.",
+    "ar": "سنستعرض معاً ما يهم فريقك.",
+    "pt": "Vamos conhecer os pontos mais importantes para sua equipe."
+  },
+  "Book a product demo": {
+    "es": "Solicita una demostración",
+    "fr": "Réserver une démonstration",
+    "it": "Prenota una dimostrazione",
+    "el": "Κλείστε επίδειξη προϊόντος",
+    "ar": "احجز عرضاً توضيحياً",
+    "pt": "Agende uma demonstração"
+  },
+  "Product": {
+    "es": "Producto",
+    "fr": "Produit",
+    "it": "Prodotto",
+    "el": "Προϊόν",
+    "ar": "المنتج",
+    "pt": "Produto"
+  },
+  "Trust": {
+    "es": "Confianza",
+    "fr": "Confiance",
+    "it": "Affidabilità",
+    "el": "Εμπιστοσύνη",
+    "ar": "الثقة",
+    "pt": "Confiança"
+  },
+  "How it works": {
+    "es": "Cómo funciona",
+    "fr": "Comment ça marche",
+    "it": "Come funziona",
+    "el": "Πώς λειτουργεί",
+    "ar": "كيف يعمل",
+    "pt": "Como funciona"
+  },
+  "View contact options →": {
+    "es": "Ver opciones de contacto →",
+    "fr": "Voir les options de contact →",
+    "it": "Visualizza le opzioni di contatto →",
+    "el": "Δείτε τις επιλογές επικοινωνίας →",
+    "ar": "عرض خيارات التواصل →",
+    "pt": "Ver opções de contato →"
+  },
+  "Regional phone lines are for sales and support and do not represent physical office locations.": {
+    "es": "Las líneas telefónicas regionales son para ventas y soporte; no indican la ubicación de oficinas físicas.",
+    "fr": "Les lignes téléphoniques régionales sont destinées aux ventes et à l’assistance et ne correspondent pas à des bureaux physiques.",
+    "it": "Le linee telefoniche regionali sono dedicate a vendite e assistenza e non indicano sedi fisiche.",
+    "el": "Οι περιφερειακές τηλεφωνικές γραμμές εξυπηρετούν πωλήσεις και υποστήριξη και δεν υποδηλώνουν φυσικές τοποθεσίες γραφείων.",
+    "ar": "أرقام الهاتف الإقليمية للمبيعات والدعم ولا تمثل مواقع مكاتب فعلية.",
+    "pt": "As linhas telefônicas regionais atendem vendas e suporte e não representam endereços de escritórios físicos."
+  },
+  "United States & Mexico": {
+    "es": "Estados Unidos y México",
+    "fr": "États-Unis et Mexique",
+    "it": "Stati Uniti e Messico",
+    "el": "Ηνωμένες Πολιτείες και Μεξικό",
+    "ar": "الولايات المتحدة والمكسيك",
+    "pt": "Estados Unidos e México"
+  },
+  "United States": {
+    "es": "Estados Unidos",
+    "fr": "États-Unis",
+    "it": "Stati Uniti",
+    "el": "Ηνωμένες Πολιτείες",
+    "ar": "الولايات المتحدة",
+    "pt": "Estados Unidos"
+  },
+  "active users": {
+    "es": "usuarios activos",
+    "fr": "utilisateurs actifs",
+    "it": "utenti attivi",
+    "el": "ενεργοί χρήστες",
+    "ar": "مستخدمين نشطين",
+    "pt": "usuários ativos"
+  },
+  "location": {
+    "es": "sede",
+    "fr": "site",
+    "it": "sede",
+    "el": "τοποθεσία",
+    "ar": "موقع",
+    "pt": "unidade"
+  },
+  "locations": {
+    "es": "sucursales",
+    "fr": "sites",
+    "it": "sedi",
+    "el": "τοποθεσίες",
+    "ar": "فروع",
+    "pt": "unidades"
+  },
+  "Your clinic,": {
+    "es": "Tu clínica,",
+    "fr": "Votre clinique,",
+    "it": "La tua clinica,",
+    "el": "Η κλινική σας,",
+    "ar": "عيادتك،",
+    "pt": "Sua clínica,"
+  },
+  "running in sync.": {
+    "es": "en sintonía.",
+    "fr": "en harmonie.",
+    "it": "in sintonia.",
+    "el": "σε πλήρη συντονισμό.",
+    "ar": "تعمل بتناغم.",
+    "pt": "em sintonia."
+  },
+  "Appointments, patient care and the business of your clinic—together in one workspace.": {
+    "es": "Citas, atención al paciente y gestión de tu clínica, todo en un mismo espacio de trabajo.",
+    "fr": "Rendez-vous, soins aux patients et gestion de votre clinique, réunis dans un même espace de travail.",
+    "it": "Appuntamenti, assistenza ai pazienti e gestione della clinica, tutto in un unico spazio di lavoro.",
+    "el": "Ραντεβού, φροντίδα ασθενών και λειτουργία της κλινικής σας, όλα σε έναν ενιαίο χώρο εργασίας.",
+    "ar": "المواعيد ورعاية المرضى وإدارة العيادة، كلها في مساحة عمل واحدة.",
+    "pt": "Agendamentos, atendimento aos pacientes e gestão da clínica, tudo em um só espaço de trabalho."
+  },
+  "See the product": {
+    "es": "Conoce el producto",
+    "fr": "Découvrir le produit",
+    "it": "Scopri il prodotto",
+    "el": "Δείτε το προϊόν",
+    "ar": "تعرّف على المنتج",
+    "pt": "Conheça o produto"
+  },
+  "Start a 30-day trial": {
+    "es": "Empieza una prueba de 30 días",
+    "fr": "Commencer un essai de 30 jours",
+    "it": "Inizia la prova di 30 giorni",
+    "el": "Ξεκινήστε δοκιμή 30 ημερών",
+    "ar": "ابدأ فترة تجريبية لمدة 30 يومًا",
+    "pt": "Comece um teste de 30 dias"
+  },
+  "A payment method is required at setup. Your plan renews after the trial unless cancelled.": {
+    "es": "Se requiere un método de pago al configurar la cuenta. El plan se renueva al terminar la prueba, salvo que lo canceles.",
+    "fr": "Un moyen de paiement est requis lors de la configuration. Votre forfait est renouvelé à la fin de l’essai, sauf résiliation.",
+    "it": "È necessario un metodo di pagamento durante la configurazione. Il piano si rinnova al termine della prova, salvo disdetta.",
+    "el": "Απαιτείται τρόπος πληρωμής κατά τη ρύθμιση. Το πρόγραμμα ανανεώνεται μετά τη δοκιμή, εκτός αν ακυρωθεί.",
+    "ar": "يلزم توفير وسيلة دفع عند الإعداد. تتجدد خطتك بعد انتهاء الفترة التجريبية ما لم تُلغَ.",
+    "pt": "É necessário informar uma forma de pagamento na configuração. O plano será renovado após o teste, a menos que seja cancelado."
+  },
+  "Interactive preview · sample data": {
+    "es": "Vista interactiva · datos de ejemplo",
+    "fr": "Aperçu interactif · données fictives",
+    "it": "Anteprima interattiva · dati di esempio",
+    "el": "Διαδραστική προεπισκόπηση · δοκιμαστικά δεδομένα",
+    "ar": "معاينة تفاعلية · بيانات تجريبية",
+    "pt": "Prévia interativa · dados de exemplo"
+  },
+  "A clear view of today": {
+    "es": "Una vista clara del día",
+    "fr": "Une vue claire de la journée",
+    "it": "Una visione chiara della giornata",
+    "el": "Μια ξεκάθαρη εικόνα της ημέρας",
+    "ar": "رؤية واضحة لليوم",
+    "pt": "Uma visão clara do dia"
+  },
+  "See the work.": {
+    "es": "Mira el trabajo.",
+    "fr": "Voyez le travail.",
+    "it": "Guarda il lavoro.",
+    "el": "Δείτε τη δουλειά.",
+    "ar": "شاهد سير العمل.",
+    "pt": "Veja o trabalho."
+  },
+  "See what’s next.": {
+    "es": "Y lo que sigue.",
+    "fr": "Et la suite.",
+    "it": "E cosa viene dopo.",
+    "el": "Και τι ακολουθεί.",
+    "ar": "وما الخطوة التالية.",
+    "pt": "E o que vem a seguir."
+  },
+  "Move from the appointment book to the patient record and the invoice without losing the thread.": {
+    "es": "Pasa de la agenda a la ficha del paciente y a la factura sin perder el contexto.",
+    "fr": "Passez du planning au dossier patient, puis à la facture sans perdre le fil.",
+    "it": "Passa dall’agenda alla cartella del paziente e alla fattura senza perdere il contesto.",
+    "el": "Μεταβείτε από το πρόγραμμα στο αρχείο ασθενούς και στο τιμολόγιο χωρίς να χάνετε τη συνέχεια.",
+    "ar": "انتقل من جدول المواعيد إلى ملف المريض ثم الفاتورة دون أن تفقد سياق العمل.",
+    "pt": "Passe da agenda ao prontuário do paciente e à fatura sem perder o contexto."
+  },
+  "Less chasing.": {
+    "es": "Menos tareas pendientes.",
+    "fr": "Moins de relances.",
+    "it": "Meno rincorse.",
+    "el": "Λιγότερες εκκρεμότητες.",
+    "ar": "متابعة أقل.",
+    "pt": "Menos tarefas por perseguir."
+  },
+  "More clarity.": {
+    "es": "Más claridad.",
+    "fr": "Plus de clarté.",
+    "it": "Più chiarezza.",
+    "el": "Περισσότερη σαφήνεια.",
+    "ar": "وضوح أكبر.",
+    "pt": "Mais clareza."
+  },
+  "When the schedule, records and follow-through sit together, each person can focus on their part of the day.": {
+    "es": "Cuando la agenda, los expedientes y el seguimiento están conectados, cada persona puede centrarse en su parte del día.",
+    "fr": "Quand le planning, les dossiers et le suivi sont réunis, chacun peut se concentrer sur sa journée.",
+    "it": "Quando agenda, cartelle e attività successive sono collegate, ognuno può concentrarsi sul proprio lavoro.",
+    "el": "Όταν το πρόγραμμα, τα αρχεία και οι ενέργειες παρακολούθησης συνδέονται, κάθε μέλος της ομάδας μπορεί να επικεντρωθεί στη δουλειά του.",
+    "ar": "عندما يجتمع الجدول والسجلات والمتابعة، يستطيع كل شخص التركيز على مهامه اليومية.",
+    "pt": "Com agenda, prontuários e acompanhamento conectados, cada pessoa pode focar na sua parte do dia."
+  },
+  "Start with 30 days": {
+    "es": "Empieza con 30 días",
+    "fr": "Commencez par 30 jours",
+    "it": "Inizia con 30 giorni",
+    "el": "Ξεκινήστε με 30 ημέρες",
+    "ar": "ابدأ بـ30 يومًا",
+    "pt": "Comece com 30 dias"
+  },
+  "to see the fit.": {
+    "es": "para ver si encaja.",
+    "fr": "pour voir si cela vous convient.",
+    "it": "per capire se fa per te.",
+    "el": "για να δείτε αν σας ταιριάζει.",
+    "ar": "لتعرف إن كان يناسبك.",
+    "pt": "para ver se combina com você."
+  },
+  "Choose monthly or annual billing. Local currency amounts are estimates; Stripe Checkout confirms the final price.": {
+    "es": "Elige facturación mensual o anual. Los importes en moneda local son estimados; Stripe Checkout confirma el precio final.",
+    "fr": "Choisissez une facturation mensuelle ou annuelle. Les montants en devise locale sont estimatifs ; Stripe Checkout confirme le prix final.",
+    "it": "Scegli la fatturazione mensile o annuale. Gli importi in valuta locale sono stime; Stripe Checkout conferma il prezzo finale.",
+    "el": "Επιλέξτε μηνιαία ή ετήσια χρέωση. Τα ποσά σε τοπικό νόμισμα είναι ενδεικτικά· το Stripe Checkout επιβεβαιώνει την τελική τιμή.",
+    "ar": "اختر الفوترة الشهرية أو السنوية. المبالغ بالعملة المحلية تقديرية؛ ويؤكد Stripe Checkout السعر النهائي.",
+    "pt": "Escolha a cobrança mensal ou anual. Os valores em moeda local são estimativas; o Stripe Checkout confirma o preço final."
+  },
+  "See how your clinic could run.": {
+    "es": "Descubre cómo puede funcionar tu clínica.",
+    "fr": "Découvrez comment votre clinique pourrait fonctionner.",
+    "it": "Scopri come potrebbe funzionare la tua clinica.",
+    "el": "Δείτε πώς μπορεί να λειτουργεί η κλινική σας.",
+    "ar": "اكتشف كيف يمكن أن تسير عيادتك.",
+    "pt": "Veja como sua clínica pode funcionar."
+  },
+  "Bring your real workflow. We’ll walk through it together.": {
+    "es": "Trae tu flujo de trabajo real. Lo revisaremos juntos.",
+    "fr": "Présentez votre flux de travail. Nous le parcourrons ensemble.",
+    "it": "Porta il tuo flusso di lavoro: lo analizzeremo insieme.",
+    "el": "Φέρτε τη δική σας ροή εργασίας και θα την εξετάσουμε μαζί.",
+    "ar": "أحضر سير العمل الفعلي لعيادتك وسنراجعه معًا.",
+    "pt": "Traga seu fluxo de trabalho real. Vamos analisá-lo juntos."
+  },
+  "New booking request": {
+    "es": "Nueva solicitud de cita",
+    "fr": "Nouvelle demande de rendez-vous",
+    "it": "Nuova richiesta di appuntamento",
+    "el": "Νέο αίτημα ραντεβού",
+    "ar": "طلب موعد جديد",
+    "pt": "Nova solicitação de agendamento"
+  },
+  "Maya Chen · Consultation · Sample data": {
+    "es": "Maya Chen · Consulta · Datos de ejemplo",
+    "fr": "Maya Chen · Consultation · Données fictives",
+    "it": "Maya Chen · Consulenza · Dati di esempio",
+    "el": "Maya Chen · Συμβουλευτική · Δοκιμαστικά δεδομένα",
+    "ar": "Maya Chen · استشارة · بيانات تجريبية",
+    "pt": "Maya Chen · Consulta · Dados de exemplo"
+  },
+  "Prices are shown in USD, the subscription billing currency. Stripe Checkout confirms the final charge.": {
+    "es": "Los precios se muestran en USD, la moneda de facturación de la suscripción. Stripe Checkout confirma el cargo final.",
+    "fr": "Les prix sont affichés en USD, la devise de facturation de l’abonnement. Stripe Checkout confirme le montant final.",
+    "it": "I prezzi sono mostrati in USD, la valuta di fatturazione dell’abbonamento. Stripe Checkout conferma l’addebito finale.",
+    "el": "Οι τιμές εμφανίζονται σε USD, το νόμισμα χρέωσης της συνδρομής. Το Stripe Checkout επιβεβαιώνει την τελική χρέωση.",
+    "ar": "تُعرض الأسعار بالدولار الأمريكي، عملة فوترة الاشتراك. يؤكد Stripe Checkout المبلغ النهائي.",
+    "pt": "Os preços são exibidos em USD, a moeda de cobrança da assinatura. O Stripe Checkout confirma o valor final."
+  },
+  "Approximate conversion from USD": {
+    "es": "Conversión aproximada desde USD",
+    "fr": "Conversion approximative depuis l’USD",
+    "it": "Conversione approssimativa da USD",
+    "el": "Κατά προσέγγιση μετατροπή από USD",
+    "ar": "تحويل تقريبي من الدولار الأمريكي",
+    "pt": "Conversão aproximada de USD"
+  },
+  ". Stripe Checkout confirms the final currency and amount; USD is used if local-currency pricing is unavailable.": {
+    "es": ". Stripe Checkout confirma la moneda y el importe finales; se usa USD si no hay precios disponibles en moneda local.",
+    "fr": ". Stripe Checkout confirme la devise et le montant finaux ; l’USD est utilisé si le tarif en devise locale n’est pas disponible.",
+    "it": ". Stripe Checkout conferma la valuta e l’importo finali; se il prezzo in valuta locale non è disponibile, viene usato USD.",
+    "el": ". Το Stripe Checkout επιβεβαιώνει το τελικό νόμισμα και ποσό· χρησιμοποιείται USD αν δεν διατίθεται τιμολόγηση σε τοπικό νόμισμα.",
+    "ar": ". يؤكد Stripe Checkout العملة والمبلغ النهائيين؛ ويُستخدم الدولار الأمريكي إذا لم تتوفر الأسعار بالعملة المحلية.",
+    "pt": ". O Stripe Checkout confirma a moeda e o valor finais; USD será usado se o preço em moeda local não estiver disponível."
+  },
+  "Local conversion is temporarily unavailable. Prices are shown in USD. Stripe Checkout will confirm the final amount and currency.": {
+    "es": "La conversión local no está disponible temporalmente. Los precios se muestran en USD. Stripe Checkout confirmará el importe y la moneda finales.",
+    "fr": "La conversion locale est temporairement indisponible. Les prix sont affichés en USD. Stripe Checkout confirmera le montant final et la devise.",
+    "it": "La conversione locale non è momentaneamente disponibile. I prezzi sono mostrati in USD. Stripe Checkout confermerà l’importo e la valuta finali.",
+    "el": "Η τοπική μετατροπή δεν είναι προσωρινά διαθέσιμη. Οι τιμές εμφανίζονται σε USD. Το Stripe Checkout θα επιβεβαιώσει το τελικό ποσό και νόμισμα.",
+    "ar": "التحويل إلى العملة المحلية غير متاح مؤقتًا. تُعرض الأسعار بالدولار الأمريكي. سيؤكد Stripe Checkout المبلغ والعملة النهائيين.",
+    "pt": "A conversão local está temporariamente indisponível. Os preços são exibidos em USD. O Stripe Checkout confirmará o valor e a moeda finais."
+  },
+  " (reference rate date: ": {
+    "es": " (fecha del tipo de cambio de referencia: ",
+    "fr": " (date du taux de référence : ",
+    "it": " (data del tasso di riferimento: ",
+    "el": " (ημερομηνία ενδεικτικής ισοτιμίας: ",
+    "ar": " (تاريخ سعر الصرف المرجعي: ",
+    "pt": " (data da taxa de referência: "
+  },
+  "United States · USD": {
+    "es": "Estados Unidos · USD",
+    "fr": "États-Unis · USD",
+    "it": "Stati Uniti · USD",
+    "el": "Ηνωμένες Πολιτείες · USD",
+    "ar": "الولايات المتحدة · USD",
+    "pt": "Estados Unidos · USD"
+  },
+  "Mexico · MXN": {
+    "es": "México · MXN",
+    "fr": "Mexique · MXN",
+    "it": "Messico · MXN",
+    "el": "Μεξικό · MXN",
+    "ar": "المكسيك · MXN",
+    "pt": "México · MXN"
+  },
+  "Euro area · EUR": {
+    "es": "Zona euro · EUR",
+    "fr": "Zone euro · EUR",
+    "it": "Area euro · EUR",
+    "el": "Ευρωζώνη · EUR",
+    "ar": "منطقة اليورو · EUR",
+    "pt": "Zona do euro · EUR"
+  },
+  "Other countries · USD": {
+    "es": "Otros países · USD",
+    "fr": "Autres pays · USD",
+    "it": "Altri paesi · USD",
+    "el": "Άλλες χώρες · USD",
+    "ar": "بلدان أخرى · USD",
+    "pt": "Outros países · USD"
+  },
+  "CLINIC MANAGEMENT, BUILT AROUND THE VISIT": {
+    "es": "GESTIÓN DE CLÍNICAS EN TORNO A CADA CONSULTA",
+    "fr": "LA GESTION DE CLINIQUE, AUTOUR DE CHAQUE CONSULTATION",
+    "it": "GESTIONE DELLA CLINICA, INTORNO ALLA VISITA",
+    "el": "ΔΙΑΧΕΙΡΙΣΗ ΚΛΙΝΙΚΗΣ ΓΥΡΩ ΑΠΟ ΚΑΘΕ ΕΠΙΣΚΕΨΗ",
+    "ar": "إدارة العيادة حول كل زيارة",
+    "pt": "GESTÃO DA CLÍNICA EM TORNO DE CADA CONSULTA"
+  },
+  "The work around care,": {
+    "es": "El trabajo que acompaña la atención,",
+    "fr": "Tout le travail autour des soins,",
+    "it": "Il lavoro che accompagna la cura,",
+    "el": "Η δουλειά γύρω από τη φροντίδα,",
+    "ar": "كل العمل المحيط بالرعاية،",
+    "pt": "O trabalho que acompanha o atendimento,"
+  },
+  "finally connected.": {
+    "es": "por fin conectado.",
+    "fr": "enfin connecté.",
+    "it": "finalmente connesso.",
+    "el": "επιτέλους συνδεδεμένη.",
+    "ar": "أصبح مترابطًا أخيرًا.",
+    "pt": "agora conectado."
+  },
+  "A clinic day moves from booking to care to follow-up. Clinivexa gives your team one place to manage the steps in between.": {
+    "es": "El día de una clínica pasa de la cita a la atención y al seguimiento. Clinivexa ofrece al equipo un solo lugar para gestionar cada paso.",
+    "fr": "La journée d’une clinique va de la prise de rendez-vous aux soins, puis au suivi. Clinivexa réunit les étapes intermédiaires dans un même espace.",
+    "it": "La giornata in clinica passa dalla prenotazione all’assistenza e al follow-up. Clinivexa offre al team un unico spazio per gestire ogni passaggio.",
+    "el": "Η ημέρα μιας κλινικής περνά από το ραντεβού στη φροντίδα και στην παρακολούθηση. Το Clinivexa συγκεντρώνει τα ενδιάμεσα βήματα σε έναν χώρο.",
+    "ar": "يمتد يوم العيادة من حجز الموعد إلى الرعاية ثم المتابعة. يجمع Clinivexa الخطوات بين هذه المراحل في مساحة واحدة للفريق.",
+    "pt": "O dia de uma clínica passa do agendamento ao atendimento e ao acompanhamento. O Clinivexa reúne as etapas intermediárias em um só lugar para a equipe."
+  },
+  "Walk through Clinivexa": {
+    "es": "Recorre Clinivexa con nosotros",
+    "fr": "Découvrir Clinivexa avec nous",
+    "it": "Scopri Clinivexa con noi",
+    "el": "Δείτε το Clinivexa στην πράξη",
+    "ar": "تعرّف على Clinivexa عمليًا",
+    "pt": "Conheça o Clinivexa na prática"
+  },
+  "ONE VISIT": {
+    "es": "UNA CONSULTA",
+    "fr": "UNE CONSULTATION",
+    "it": "UNA VISITA",
+    "el": "ΜΙΑ ΕΠΙΣΚΕΨΗ",
+    "ar": "زيارة واحدة",
+    "pt": "UMA CONSULTA"
+  },
+  "THREE CONNECTED MOMENTS": {
+    "es": "TRES MOMENTOS CONECTADOS",
+    "fr": "TROIS ÉTAPES LIÉES",
+    "it": "TRE MOMENTI COLLEGATI",
+    "el": "ΤΡΙΑ ΣΥΝΔΕΔΕΜΕΝΑ ΣΤΑΔΙΑ",
+    "ar": "ثلاث مراحل مترابطة",
+    "pt": "TRÊS ETAPAS CONECTADAS"
+  },
+  "Prepare": {
+    "es": "Preparar",
+    "fr": "Préparer",
+    "it": "Preparare",
+    "el": "Προετοιμασία",
+    "ar": "التحضير",
+    "pt": "Preparar"
+  },
+  "Care": {
+    "es": "Atender",
+    "fr": "Soigner",
+    "it": "Assistenza",
+    "el": "Φροντίδα",
+    "ar": "الرعاية",
+    "pt": "Atendimento"
+  },
+  "Follow through": {
+    "es": "Dar seguimiento",
+    "fr": "Assurer le suivi",
+    "it": "Dare seguito",
+    "el": "Παρακολούθηση",
+    "ar": "المتابعة",
+    "pt": "Acompanhar"
+  },
+  "THE PRODUCT / 01": {
+    "es": "EL PRODUCTO / 01",
+    "fr": "LE PRODUIT / 01",
+    "it": "IL PRODOTTO / 01",
+    "el": "ΤΟ ΠΡΟΪΟΝ / 01",
+    "ar": "المنتج / 01",
+    "pt": "O PRODUTO / 01"
+  },
+  "See how the pieces": {
+    "es": "Mira cómo se conectan",
+    "fr": "Voyez comment les éléments",
+    "it": "Scopri come gli elementi",
+    "el": "Δείτε πώς συνδέονται τα μέρη",
+    "ar": "تعرّف على كيفية ترابط",
+    "pt": "Veja como as partes"
+  },
+  "fit together.": {
+    "es": "entre sí.",
+    "fr": "s’articulent.",
+    "it": "si integrano.",
+    "el": "μεταξύ τους.",
+    "ar": "الأجزاء معًا.",
+    "pt": "se conectam."
+  },
+  "Questions, answered.": {
+    "es": "Resolvemos tus dudas.",
+    "fr": "Vos questions, nos réponses.",
+    "it": "Le risposte alle tue domande.",
+    "el": "Απαντήσεις στις ερωτήσεις σας.",
+    "ar": "إجابات عن أسئلتك.",
+    "pt": "Respondemos às suas dúvidas."
+  },
+  "Let’s talk about the way": {
+    "es": "Hablemos de cómo",
+    "fr": "Parlons de la façon dont",
+    "it": "Parliamo di come",
+    "el": "Ας μιλήσουμε για το πώς",
+    "ar": "لنتحدث عن طريقة",
+    "pt": "Vamos conversar sobre como"
+  },
+  "your clinic runs.": {
+    "es": "funciona tu clínica.",
+    "fr": "fonctionne votre clinique.",
+    "it": "funziona la tua clinica.",
+    "el": "λειτουργεί η κλινική σας.",
+    "ar": "تعمل بها عيادتك.",
+    "pt": "sua clínica funciona."
+  },
+  "CLINIC MANAGEMENT SOFTWARE": {
+    "es": "SOFTWARE DE GESTIÓN PARA CLÍNICAS",
+    "fr": "LOGICIEL DE GESTION DE CLINIQUE",
+    "it": "SOFTWARE GESTIONALE PER CLINICHE",
+    "el": "ΛΟΓΙΣΜΙΚΟ ΔΙΑΧΕΙΡΙΣΗΣ ΚΛΙΝΙΚΗΣ",
+    "ar": "برنامج إدارة العيادات",
+    "pt": "SOFTWARE DE GESTÃO PARA CLÍNICAS"
+  },
+  "Run your clinic": {
+    "es": "Administra tu clínica",
+    "fr": "Pilotez votre clinique",
+    "it": "Gestisci la tua clinica",
+    "el": "Οργανώστε την κλινική σας",
+    "ar": "أدِر عيادتك",
+    "pt": "Gerencie sua clínica"
+  },
+  "from": {
+    "es": "desde",
+    "fr": "depuis",
+    "it": "da",
+    "el": "από έναν",
+    "ar": "من",
+    "pt": "em um"
+  },
+  "one clear workspace.": {
+    "es": "un solo espacio de trabajo.",
+    "fr": "un espace de travail clair.",
+    "it": "un unico spazio di lavoro.",
+    "el": "ενιαίο χώρο εργασίας.",
+    "ar": "مساحة عمل واحدة وواضحة.",
+    "pt": "um único espaço de trabalho."
+  },
+  "Appointments, patient records, consent, team schedules and billing—connected around the work your clinic does every day.": {
+    "es": "Citas, expedientes de pacientes, consentimientos, horarios del equipo y facturación, conectados en torno al trabajo diario de tu clínica.",
+    "fr": "Rendez-vous, dossiers patients, consentements, plannings d’équipe et facturation réunis autour du quotidien de votre clinique.",
+    "it": "Appuntamenti, cartelle dei pazienti, consensi, turni del team e fatturazione, collegati alle attività quotidiane della clinica.",
+    "el": "Ραντεβού, φάκελοι ασθενών, συγκαταθέσεις, προγράμματα ομάδας και χρεώσεις, συνδεδεμένα με την καθημερινή λειτουργία της κλινικής σας.",
+    "ar": "المواعيد وسجلات المرضى والموافقات وجداول الفريق والفوترة، مترابطة حول العمل اليومي لعيادتك.",
+    "pt": "Consultas, prontuários, consentimentos, agendas da equipe e faturamento conectados à rotina da sua clínica."
+  },
+  "Start your 30-day trial": {
+    "es": "Inicia tu prueba de 30 días",
+    "fr": "Commencer l’essai de 30 jours",
+    "it": "Inizia la prova di 30 giorni",
+    "el": "Ξεκινήστε τη δοκιμή 30 ημερών",
+    "ar": "ابدأ الفترة التجريبية لمدة 30 يومًا",
+    "pt": "Comece seu teste de 30 dias"
+  },
+  "Book a live product demo": {
+    "es": "Agenda una demostración en vivo",
+    "fr": "Réserver une démonstration en direct",
+    "it": "Prenota una demo dal vivo",
+    "el": "Κλείστε ζωντανή παρουσίαση",
+    "ar": "احجز عرضًا مباشرًا للمنتج",
+    "pt": "Agende uma demonstração ao vivo"
+  },
+  "See the actual workflow before you decide": {
+    "es": "Conoce el flujo de trabajo antes de decidir",
+    "fr": "Découvrez le fonctionnement avant de décider",
+    "it": "Scopri il flusso di lavoro prima di decidere",
+    "el": "Δείτε τη ροή εργασίας πριν αποφασίσετε",
+    "ar": "تعرّف على سير العمل قبل اتخاذ قرارك",
+    "pt": "Conheça o fluxo de trabalho antes de decidir"
+  },
+  "Explore the product or bring your clinic’s process to a guided demo.": {
+    "es": "Explora el producto o conoce una demostración guiada basada en el proceso de tu clínica.",
+    "fr": "Explorez le produit ou découvrez-le lors d’une démonstration adaptée aux pratiques de votre clinique.",
+    "it": "Esplora il prodotto o porta il flusso della tua clinica a una demo guidata.",
+    "el": "Εξερευνήστε το προϊόν ή δείτε μια καθοδηγούμενη παρουσίαση με βάση τη λειτουργία της κλινικής σας.",
+    "ar": "استكشف المنتج أو شارك طريقة عمل عيادتك في عرض توضيحي موجّه.",
+    "pt": "Explore o produto ou veja uma demonstração guiada com base na rotina da sua clínica."
+  },
+  "CLINIVEXA WORKSPACE": {
+    "es": "ESPACIO DE TRABAJO CLINIVEXA",
+    "fr": "ESPACE DE TRAVAIL CLINIVEXA",
+    "it": "SPAZIO DI LAVORO CLINIVEXA",
+    "el": "ΧΩΡΟΣ ΕΡΓΑΣΙΑΣ CLINIVEXA",
+    "ar": "مساحة عمل CLINIVEXA",
+    "pt": "ESPAÇO DE TRABALHO CLINIVEXA"
+  },
+  "PRODUCT PREVIEW · SAMPLE DATA": {
+    "es": "VISTA PREVIA · DATOS DE EJEMPLO",
+    "fr": "APERÇU DU PRODUIT · DONNÉES FICTIVES",
+    "it": "ANTEPRIMA DEL PRODOTTO · DATI DI ESEMPIO",
+    "el": "ΠΡΟΕΠΙΣΚΟΠΗΣΗ · ΕΝΔΕΙΚΤΙΚΑ ΔΕΔΟΜΕΝΑ",
+    "ar": "معاينة المنتج · بيانات تجريبية",
+    "pt": "PRÉVIA DO PRODUTO · DADOS DE EXEMPLO"
+  },
+  "CLINIC WORKSPACE": {
+    "es": "ESPACIO DE LA CLÍNICA",
+    "fr": "ESPACE DE LA CLINIQUE",
+    "it": "SPAZIO DELLA CLINICA",
+    "el": "ΧΩΡΟΣ ΚΛΙΝΙΚΗΣ",
+    "ar": "مساحة العيادة",
+    "pt": "ESPAÇO DA CLÍNICA"
+  },
+  "Calendar": {
+    "es": "Agenda",
+    "fr": "Calendrier",
+    "it": "Calendario",
+    "el": "Ημερολόγιο",
+    "ar": "التقويم",
+    "pt": "Agenda"
+  },
+  "Forms & consents": {
+    "es": "Formularios y consentimientos",
+    "fr": "Formulaires et consentements",
+    "it": "Moduli e consensi",
+    "el": "Φόρμες και συγκαταθέσεις",
+    "ar": "النماذج والموافقات",
+    "pt": "Formulários e consentimentos"
+  },
+  "Workspace": {
+    "es": "Espacio de trabajo",
+    "fr": "Espace de travail",
+    "it": "Spazio di lavoro",
+    "el": "Χώρος εργασίας",
+    "ar": "مساحة العمل",
+    "pt": "Espaço de trabalho"
+  },
+  "WEDNESDAY · CLINIC OVERVIEW": {
+    "es": "MIÉRCOLES · RESUMEN DE LA CLÍNICA",
+    "fr": "MERCREDI · VUE D’ENSEMBLE DE LA CLINIQUE",
+    "it": "MERCOLEDÌ · PANORAMICA DELLA CLINICA",
+    "el": "ΤΕΤΑΡΤΗ · ΕΠΙΣΚΟΠΗΣΗ ΚΛΙΝΙΚΗΣ",
+    "ar": "الأربعاء · نظرة عامة على العيادة",
+    "pt": "QUARTA-FEIRA · VISÃO GERAL DA CLÍNICA"
+  },
+  "June 12": {
+    "es": "12 de junio",
+    "fr": "12 juin",
+    "it": "12 giugno",
+    "el": "12 Ιουνίου",
+    "ar": "12 يونيو",
+    "pt": "12 de junho"
+  },
+  "Day view": {
+    "es": "Vista diaria",
+    "fr": "Vue journalière",
+    "it": "Vista giornaliera",
+    "el": "Ημερήσια προβολή",
+    "ar": "عرض يومي",
+    "pt": "Visualização diária"
+  },
+  "New appointment": {
+    "es": "Nueva cita",
+    "fr": "Nouveau rendez-vous",
+    "it": "Nuovo appuntamento",
+    "el": "Νέο ραντεβού",
+    "ar": "موعد جديد",
+    "pt": "Nova consulta"
+  },
+  "30 min": {
+    "es": "30 min",
+    "fr": "30 min",
+    "it": "30 min",
+    "el": "30 λεπτά",
+    "ar": "30 دقيقة",
+    "pt": "30 min"
+  },
+  "45 min": {
+    "es": "45 min",
+    "fr": "45 min",
+    "it": "45 min",
+    "el": "45 λεπτά",
+    "ar": "45 دقيقة",
+    "pt": "45 min"
+  },
+  "60 min": {
+    "es": "60 min",
+    "fr": "60 min",
+    "it": "60 min",
+    "el": "60 λεπτά",
+    "ar": "60 دقيقة",
+    "pt": "60 min"
+  },
+  "Consultation": {
+    "es": "Consulta",
+    "fr": "Consultation",
+    "it": "Visita",
+    "el": "Εξέταση",
+    "ar": "استشارة",
+    "pt": "Consulta"
+  },
+  "Follow-up": {
+    "es": "Seguimiento",
+    "fr": "Suivi",
+    "it": "Controllo",
+    "el": "Επανεξέταση",
+    "ar": "متابعة",
+    "pt": "Acompanhamento"
+  },
+  "Treatment visit": {
+    "es": "Consulta de tratamiento",
+    "fr": "Rendez-vous de soin",
+    "it": "Seduta di trattamento",
+    "el": "Επίσκεψη θεραπείας",
+    "ar": "زيارة علاجية",
+    "pt": "Consulta de tratamento"
+  },
+  "Sample patient · Dr. Rivera": {
+    "es": "Paciente de ejemplo · Dra. Rivera",
+    "fr": "Patient fictif · Dr Rivera",
+    "it": "Paziente di esempio · Dott.ssa Rivera",
+    "el": "Ενδεικτικός ασθενής · Δρ Rivera",
+    "ar": "مريض تجريبي · د. ريفيرا",
+    "pt": "Paciente de exemplo · Dra. Rivera"
+  },
+  "Sample patient · Dr. Chen": {
+    "es": "Paciente de ejemplo · Dr. Chen",
+    "fr": "Patient fictif · Dr Chen",
+    "it": "Paziente di esempio · Dr Chen",
+    "el": "Ενδεικτικός ασθενής · Δρ Chen",
+    "ar": "مريض تجريبي · د. تشين",
+    "pt": "Paciente de exemplo · Dr. Chen"
+  },
+  "Confirmed": {
+    "es": "Confirmada",
+    "fr": "Confirmé",
+    "it": "Confermato",
+    "el": "Επιβεβαιωμένο",
+    "ar": "مؤكد",
+    "pt": "Confirmada"
+  },
+  "Scheduled": {
+    "es": "Programada",
+    "fr": "Planifié",
+    "it": "Programmato",
+    "el": "Προγραμματισμένο",
+    "ar": "مجدول",
+    "pt": "Agendada"
+  },
+  "Checked in": {
+    "es": "Registrado",
+    "fr": "Arrivé",
+    "it": "Accettato",
+    "el": "Έχει προσέλθει",
+    "ar": "تم تسجيل الوصول",
+    "pt": "Check-in realizado"
+  },
+  "Available time": {
+    "es": "Horario disponible",
+    "fr": "Créneau disponible",
+    "it": "Orario disponibile",
+    "el": "Διαθέσιμη ώρα",
+    "ar": "موعد متاح",
+    "pt": "Horário disponível"
+  },
+  "New patient": {
+    "es": "Paciente nuevo",
+    "fr": "Nouveau patient",
+    "it": "Nuovo paziente",
+    "el": "Νέος ασθενής",
+    "ar": "مريض جديد",
+    "pt": "Novo paciente"
+  },
+  "Intake · Dr. Chen": {
+    "es": "Registro inicial · Dr. Chen",
+    "fr": "Admission · Dr Chen",
+    "it": "Accettazione · Dr Chen",
+    "el": "Λήψη στοιχείων · Δρ Chen",
+    "ar": "استقبال · د. تشين",
+    "pt": "Cadastro inicial · Dr. Chen"
+  },
+  "Forms ready": {
+    "es": "Formularios listos",
+    "fr": "Formulaires prêts",
+    "it": "Moduli pronti",
+    "el": "Οι φόρμες είναι έτοιμες",
+    "ar": "النماذج جاهزة",
+    "pt": "Formulários prontos"
+  },
+  "Schedule · patient records · clinic operations": {
+    "es": "Agenda · expedientes · operaciones de la clínica",
+    "fr": "Agenda · dossiers patients · gestion de la clinique",
+    "it": "Agenda · cartelle pazienti · gestione della clinica",
+    "el": "Πρόγραμμα · φάκελοι ασθενών · λειτουργία κλινικής",
+    "ar": "المواعيد · سجلات المرضى · عمليات العيادة",
+    "pt": "Agenda · prontuários · operações da clínica"
+  },
+  "Illustrative screen": {
+    "es": "Pantalla ilustrativa",
+    "fr": "Écran illustratif",
+    "it": "Schermata illustrativa",
+    "el": "Ενδεικτική οθόνη",
+    "ar": "شاشة توضيحية",
+    "pt": "Tela ilustrativa"
+  },
+  "One connected clinic workflow": {
+    "es": "Un flujo de trabajo conectado para tu clínica",
+    "fr": "Un parcours de soins connecté pour votre clinique",
+    "it": "Un flusso di lavoro integrato per la clinica",
+    "el": "Μια ενιαία ροή εργασίας για την κλινική",
+    "ar": "سير عمل مترابط للعيادة",
+    "pt": "Um fluxo de trabalho conectado para sua clínica"
+  },
+  "From booking through follow-up": {
+    "es": "Desde la reserva hasta el seguimiento",
+    "fr": "De la réservation au suivi",
+    "it": "Dalla prenotazione al follow-up",
+    "el": "Από την κράτηση έως την παρακολούθηση",
+    "ar": "من الحجز إلى المتابعة",
+    "pt": "Da marcação ao acompanhamento"
+  },
+  "Staff & locations": {
+    "es": "Personal y sucursales",
+    "fr": "Équipe et sites",
+    "it": "Personale e sedi",
+    "el": "Προσωπικό και τοποθεσίες",
+    "ar": "الفريق والفروع",
+    "pt": "Equipe e unidades"
+  },
+  "Invoices & payments": {
+    "es": "Facturas y pagos",
+    "fr": "Factures et paiements",
+    "it": "Fatture e pagamenti",
+    "el": "Τιμολόγια και πληρωμές",
+    "ar": "الفواتير والمدفوعات",
+    "pt": "Faturas e pagamentos"
+  },
+  "A WORKING DAY, STEP BY STEP": {
+    "es": "UN DÍA DE TRABAJO, PASO A PASO",
+    "fr": "UNE JOURNÉE DE TRAVAIL, ÉTAPE PAR ÉTAPE",
+    "it": "UNA GIORNATA DI LAVORO, PASSO DOPO PASSO",
+    "el": "ΜΙΑ ΕΡΓΑΣΙΜΗ ΗΜΕΡΑ, ΒΗΜΑ ΠΡΟΣ ΒΗΜΑ",
+    "ar": "يوم عمل، خطوة بخطوة",
+    "pt": "UM DIA DE TRABALHO, PASSO A PASSO"
+  },
+  "Choose a moment in the visit to see the work Clinivexa supports. The examples below describe product capabilities, not a live patient account.": {
+    "es": "Elige una etapa de la consulta para conocer las tareas que Clinivexa ayuda a gestionar. Los ejemplos muestran funciones del producto, no una cuenta real de pacientes.",
+    "fr": "Choisissez une étape du parcours pour découvrir les tâches prises en charge par Clinivexa. Ces exemples illustrent le produit et ne correspondent pas à un compte patient réel.",
+    "it": "Scegli un momento della visita per scoprire le attività supportate da Clinivexa. Gli esempi illustrano le funzionalità del prodotto e non mostrano dati reali dei pazienti.",
+    "el": "Επιλέξτε ένα στάδιο της επίσκεψης για να δείτε τις εργασίες που υποστηρίζει το Clinivexa. Τα παραδείγματα παρουσιάζουν δυνατότητες του προϊόντος και όχι πραγματικό λογαριασμό ασθενούς.",
+    "ar": "اختر مرحلة من الزيارة للتعرّف على المهام التي يدعمها Clinivexa. تعرض الأمثلة إمكانات المنتج ولا تمثل حسابًا حقيقيًا لمريض.",
+    "pt": "Escolha uma etapa da consulta para conhecer as atividades que o Clinivexa apoia. Os exemplos mostram recursos do produto, não uma conta real de paciente."
+  },
+  "Before the visit": {
+    "es": "Antes de la consulta",
+    "fr": "Avant la consultation",
+    "it": "Prima della visita",
+    "el": "Πριν από την επίσκεψη",
+    "ar": "قبل الزيارة",
+    "pt": "Antes da consulta"
+  },
+  "During the visit": {
+    "es": "Durante la consulta",
+    "fr": "Pendant la consultation",
+    "it": "Durante la visita",
+    "el": "Κατά την επίσκεψη",
+    "ar": "أثناء الزيارة",
+    "pt": "Durante a consulta"
+  },
+  "After the visit": {
+    "es": "Después de la consulta",
+    "fr": "Après la consultation",
+    "it": "Dopo la visita",
+    "el": "Μετά την επίσκεψη",
+    "ar": "بعد الزيارة",
+    "pt": "Após a consulta"
+  },
+  "GET THE DAY READY": {
+    "es": "PREPARA EL DÍA",
+    "fr": "PRÉPAREZ LA JOURNÉE",
+    "it": "PREPARA LA GIORNATA",
+    "el": "ΕΤΟΙΜΑΣΤΕ ΤΗΝ ΗΜΕΡΑ",
+    "ar": "استعد ليوم العمل",
+    "pt": "PREPARE O DIA"
+  },
+  "Start with a clear schedule.": {
+    "es": "Empieza con una agenda clara.",
+    "fr": "Commencez par un agenda clair.",
+    "it": "Parti da un’agenda chiara.",
+    "el": "Ξεκινήστε με σαφές πρόγραμμα.",
+    "ar": "ابدأ بجدول واضح.",
+    "pt": "Comece com uma agenda clara."
+  },
+  "Manage appointment requests, availability, professionals and locations. Collect intake details and consent before the visit.": {
+    "es": "Gestiona solicitudes de citas, disponibilidad, profesionales y sucursales. Recopila los datos iniciales y el consentimiento antes de la consulta.",
+    "fr": "Gérez les demandes de rendez-vous, les disponibilités, les professionnels et les sites. Recueillez les informations et le consentement avant la consultation.",
+    "it": "Gestisci richieste di appuntamento, disponibilità, professionisti e sedi. Raccogli i dati iniziali e il consenso prima della visita.",
+    "el": "Διαχειριστείτε αιτήματα ραντεβού, διαθεσιμότητα, επαγγελματίες και τοποθεσίες. Συλλέξτε τα στοιχεία και τη συγκατάθεση πριν από την επίσκεψη.",
+    "ar": "أدِر طلبات المواعيد والتوافر والمهنيين والفروع. اجمع بيانات الاستقبال والموافقة قبل الزيارة.",
+    "pt": "Gerencie solicitações, disponibilidade, profissionais e unidades. Reúna os dados iniciais e o consentimento antes da consulta."
+  },
+  "See scheduling in a walkthrough": {
+    "es": "Conoce la agenda en una demostración",
+    "fr": "Découvrir le planning lors d’une démo",
+    "it": "Scopri l’agenda con una demo guidata",
+    "el": "Δείτε τον προγραμματισμό σε παρουσίαση",
+    "ar": "شاهد جدولة المواعيد في عرض توضيحي",
+    "pt": "Veja a agenda em uma demonstração"
+  },
+  "Online booking": {
+    "es": "Reservas en línea",
+    "fr": "Réservation en ligne",
+    "it": "Prenotazioni online",
+    "el": "Ηλεκτρονικές κρατήσεις",
+    "ar": "الحجز عبر الإنترنت",
+    "pt": "Agendamento on-line"
+  },
+  "Let patients request appointments around your availability.": {
+    "es": "Permite que los pacientes soliciten citas según tu disponibilidad.",
+    "fr": "Permettez aux patients de demander un rendez-vous selon vos disponibilités.",
+    "it": "Consenti ai pazienti di richiedere appuntamenti in base alla tua disponibilità.",
+    "el": "Επιτρέψτε στους ασθενείς να ζητούν ραντεβού ανάλογα με τη διαθεσιμότητά σας.",
+    "ar": "اسمح للمرضى بطلب المواعيد وفقًا لأوقات التفرغ المتاحة.",
+    "pt": "Permita que os pacientes solicitem consultas conforme sua disponibilidade."
+  },
+  "Team calendar": {
+    "es": "Agenda del equipo",
+    "fr": "Agenda de l’équipe",
+    "it": "Agenda del team",
+    "el": "Ημερολόγιο ομάδας",
+    "ar": "جدول الفريق",
+    "pt": "Agenda da equipe"
+  },
+  "Coordinate professionals, services, rooms and locations.": {
+    "es": "Coordina al personal, los servicios, los consultorios y las sucursales.",
+    "fr": "Coordonnez les professionnels, les services, les salles et les sites.",
+    "it": "Coordina professionisti, servizi, stanze e sedi.",
+    "el": "Συντονίστε επαγγελματίες, υπηρεσίες, αίθουσες και τοποθεσίες.",
+    "ar": "نسّق بين المهنيين والخدمات والغرف والفروع.",
+    "pt": "Coordene profissionais, serviços, salas e unidades."
+  },
+  "Keep patient-submitted information with the visit workflow.": {
+    "es": "Mantén la información que envían los pacientes dentro del flujo de la consulta.",
+    "fr": "Conservez les informations transmises par les patients dans le parcours de consultation.",
+    "it": "Mantieni le informazioni fornite dai pazienti nel flusso della visita.",
+    "el": "Διατηρήστε τις πληροφορίες που υποβάλλουν οι ασθενείς στη ροή της επίσκεψης.",
+    "ar": "احتفظ بالمعلومات التي يقدمها المرضى ضمن سير الزيارة.",
+    "pt": "Mantenha as informações enviadas pelos pacientes no fluxo da consulta."
+  },
+  "KEEP THE VISIT IN CONTEXT": {
+    "es": "MANTÉN EL CONTEXTO DE LA CONSULTA",
+    "fr": "GARDEZ LE CONTEXTE DE LA CONSULTATION",
+    "it": "MANTIENI IL CONTESTO DELLA VISITA",
+    "el": "ΚΡΑΤΗΣΤΕ ΤΟ ΠΛΑΙΣΙΟ ΤΗΣ ΕΠΙΣΚΕΨΗΣ",
+    "ar": "حافظ على سياق الزيارة",
+    "pt": "MANTENHA O CONTEXTO DA CONSULTA"
+  },
+  "Put patient information within reach.": {
+    "es": "Ten la información del paciente a la mano.",
+    "fr": "Accédez facilement aux informations du patient.",
+    "it": "Tieni a portata di mano le informazioni del paziente.",
+    "el": "Έχετε εύκολα διαθέσιμες τις πληροφορίες του ασθενούς.",
+    "ar": "اجعل معلومات المريض في متناولك.",
+    "pt": "Tenha as informações do paciente sempre à mão."
+  },
+  "Bring records, clinical notes, forms and consent together so the team can follow the visit without switching between disconnected tools.": {
+    "es": "Reúne expedientes, notas clínicas, formularios y consentimientos para que el equipo dé seguimiento a la consulta sin cambiar entre herramientas desconectadas.",
+    "fr": "Réunissez dossiers, notes cliniques, formulaires et consentements pour que l’équipe suive la consultation sans passer d’un outil à l’autre.",
+    "it": "Riunisci cartelle, note cliniche, moduli e consensi, così il team può seguire la visita senza passare da strumenti separati.",
+    "el": "Συγκεντρώστε φακέλους, κλινικές σημειώσεις, φόρμες και συγκαταθέσεις, ώστε η ομάδα να παρακολουθεί την επίσκεψη χωρίς εναλλαγή μεταξύ ασύνδετων εργαλείων.",
+    "ar": "اجمع السجلات والملاحظات السريرية والنماذج والموافقات كي يتمكن الفريق من متابعة الزيارة دون التنقل بين أدوات منفصلة.",
+    "pt": "Reúna prontuários, anotações clínicas, formulários e consentimentos para que a equipe acompanhe a consulta sem alternar entre ferramentas desconectadas."
+  },
+  "See patient records in a walkthrough": {
+    "es": "Conoce los expedientes en una demostración",
+    "fr": "Découvrir les dossiers patients lors d’une démo",
+    "it": "Scopri le cartelle dei pazienti con una demo guidata",
+    "el": "Δείτε τους φακέλους ασθενών σε παρουσίαση",
+    "ar": "شاهد سجلات المرضى في عرض توضيحي",
+    "pt": "Veja os prontuários em uma demonstração"
+  },
+  "Clinical notes": {
+    "es": "Notas clínicas",
+    "fr": "Notes cliniques",
+    "it": "Note cliniche",
+    "el": "Κλινικές σημειώσεις",
+    "ar": "ملاحظات سريرية",
+    "pt": "Anotações clínicas"
+  },
+  "Keep patient details and visit history organized.": {
+    "es": "Mantén organizados los datos del paciente y su historial de consultas.",
+    "fr": "Organisez les informations du patient et l’historique de ses consultations.",
+    "it": "Organizza i dati del paziente e la cronologia delle visite.",
+    "el": "Οργανώστε τα στοιχεία και το ιστορικό επισκέψεων του ασθενούς.",
+    "ar": "نظّم بيانات المريض وسجل زياراته.",
+    "pt": "Organize os dados do paciente e o histórico de consultas."
+  },
+  "Document care as part of the clinic workflow.": {
+    "es": "Documenta la atención como parte del flujo de trabajo de la clínica.",
+    "fr": "Documentez les soins dans le parcours de travail de la clinique.",
+    "it": "Documenta l’assistenza all’interno del flusso di lavoro della clinica.",
+    "el": "Καταγράψτε τη φροντίδα στο πλαίσιο της ροής εργασίας της κλινικής.",
+    "ar": "وثّق الرعاية ضمن سير العمل في العيادة.",
+    "pt": "Registre o atendimento como parte do fluxo de trabalho da clínica."
+  },
+  "Role-based access": {
+    "es": "Acceso según el rol",
+    "fr": "Accès selon le rôle",
+    "it": "Accesso in base al ruolo",
+    "el": "Πρόσβαση ανά ρόλο",
+    "ar": "صلاحيات حسب الدور",
+    "pt": "Acesso por função"
+  },
+  "Give each team member access suited to their role.": {
+    "es": "Asigna a cada integrante del equipo el acceso adecuado para su función.",
+    "fr": "Attribuez à chaque membre de l’équipe un accès adapté à son rôle.",
+    "it": "Assegna a ogni membro del team un accesso adeguato al proprio ruolo.",
+    "el": "Δώστε σε κάθε μέλος της ομάδας πρόσβαση ανάλογη με τον ρόλο του.",
+    "ar": "امنح كل عضو في الفريق صلاحيات تناسب دوره.",
+    "pt": "Ofereça a cada integrante da equipe um acesso adequado à sua função."
+  },
+  "CLOSE THE LOOP": {
+    "es": "DA SEGUIMIENTO A CADA ETAPA",
+    "fr": "ASSUREZ LE SUIVI",
+    "it": "COMPLETA IL PERCORSO",
+    "el": "ΟΛΟΚΛΗΡΩΣΤΕ ΤΗ ΡΟΗ",
+    "ar": "أكمل مسار المتابعة",
+    "pt": "CONCLUA O CICLO"
+  },
+  "Make the next step visible.": {
+    "es": "Deja claro cuál es el siguiente paso.",
+    "fr": "Rendez visible la prochaine étape.",
+    "it": "Rendi chiaro il passaggio successivo.",
+    "el": "Κάντε ορατό το επόμενο βήμα.",
+    "ar": "اجعل الخطوة التالية واضحة.",
+    "pt": "Deixe claro qual é a próxima etapa."
+  },
+  "Keep services, invoices, payments and follow-up connected to the clinic’s day-to-day operations.": {
+    "es": "Conecta los servicios, las facturas, los pagos y el seguimiento con las operaciones diarias de la clínica.",
+    "fr": "Reliez les services, les factures, les paiements et le suivi aux opérations quotidiennes de la clinique.",
+    "it": "Collega servizi, fatture, pagamenti e follow-up alle attività quotidiane della clinica.",
+    "el": "Συνδέστε υπηρεσίες, τιμολόγια, πληρωμές και παρακολούθηση με την καθημερινή λειτουργία της κλινικής.",
+    "ar": "اربط الخدمات والفواتير والمدفوعات والمتابعة بالعمليات اليومية للعيادة.",
+    "pt": "Conecte serviços, faturas, pagamentos e acompanhamentos às operações diárias da clínica."
+  },
+  "See billing in a walkthrough": {
+    "es": "Conoce la facturación en una demostración",
+    "fr": "Découvrir la facturation lors d’une démo",
+    "it": "Scopri la fatturazione con una demo guidata",
+    "el": "Δείτε τη χρέωση σε παρουσίαση",
+    "ar": "شاهد الفوترة في عرض توضيحي",
+    "pt": "Veja o faturamento em uma demonstração"
+  },
+  "Track the business side of visits in the same workspace.": {
+    "es": "Da seguimiento a los aspectos administrativos de cada consulta en el mismo espacio.",
+    "fr": "Suivez les aspects administratifs de chaque consultation dans le même espace.",
+    "it": "Segui gli aspetti amministrativi delle visite nello stesso spazio di lavoro.",
+    "el": "Παρακολουθήστε τις διοικητικές εργασίες των επισκέψεων στον ίδιο χώρο.",
+    "ar": "تابع الجوانب الإدارية للزيارات في مساحة العمل نفسها.",
+    "pt": "Acompanhe a parte administrativa das consultas no mesmo espaço."
+  },
+  "Services & packages": {
+    "es": "Servicios y paquetes",
+    "fr": "Services et forfaits",
+    "it": "Servizi e pacchetti",
+    "el": "Υπηρεσίες και πακέτα",
+    "ar": "الخدمات والباقات",
+    "pt": "Serviços e pacotes"
+  },
+  "Organize the services your clinic offers.": {
+    "es": "Organiza los servicios que ofrece tu clínica.",
+    "fr": "Organisez les services proposés par votre clinique.",
+    "it": "Organizza i servizi offerti dalla tua clinica.",
+    "el": "Οργανώστε τις υπηρεσίες που προσφέρει η κλινική σας.",
+    "ar": "نظّم الخدمات التي تقدمها عيادتك.",
+    "pt": "Organize os serviços oferecidos pela sua clínica."
+  },
+  "Clinic reports": {
+    "es": "Reportes de la clínica",
+    "fr": "Rapports de la clinique",
+    "it": "Report della clinica",
+    "el": "Αναφορές κλινικής",
+    "ar": "تقارير العيادة",
+    "pt": "Relatórios da clínica"
+  },
+  "Review operational and financial activity.": {
+    "es": "Consulta la actividad operativa y financiera.",
+    "fr": "Consultez l’activité opérationnelle et financière.",
+    "it": "Esamina l’attività operativa e finanziaria.",
+    "el": "Εξετάστε την επιχειρησιακή και οικονομική δραστηριότητα.",
+    "ar": "راجع النشاط التشغيلي والمالي.",
+    "pt": "Consulte a atividade operacional e financeira."
+  },
+  "THE PEOPLE / 02": {
+    "es": "EL EQUIPO / 02",
+    "fr": "L’ÉQUIPE / 02",
+    "it": "IL TEAM / 02",
+    "el": "Η ΟΜΑΔΑ / 02",
+    "ar": "الفريق / 02",
+    "pt": "A EQUIPE / 02"
+  },
+  "ONE CLINIC, DIFFERENT RESPONSIBILITIES": {
+    "es": "UNA CLÍNICA, DISTINTAS RESPONSABILIDADES",
+    "fr": "UNE CLINIQUE, DIFFÉRENTS RÔLES",
+    "it": "UNA CLINICA, RESPONSABILITÀ DIVERSE",
+    "el": "ΜΙΑ ΚΛΙΝΙΚΗ, ΔΙΑΦΟΡΕΤΙΚΟΙ ΡΟΛΟΙ",
+    "ar": "عيادة واحدة، ومسؤوليات مختلفة",
+    "pt": "UMA CLÍNICA, DIFERENTES RESPONSABILIDADES"
+  },
+  "Useful to the people": {
+    "es": "Útil para quienes",
+    "fr": "Utile aux personnes",
+    "it": "Utile a chi",
+    "el": "Χρήσιμο για όσους",
+    "ar": "مفيد للأشخاص",
+    "pt": "Útil para quem"
+  },
+  "doing the work.": {
+    "es": "hacen el trabajo.",
+    "fr": "font le travail.",
+    "it": "svolge il lavoro.",
+    "el": "κάνουν τη δουλειά.",
+    "ar": "يقومون بالعمل.",
+    "pt": "faz o trabalho."
+  },
+  "Give the front desk, care team and clinic owner a shared view of the day, with work organized around their responsibilities.": {
+    "es": "Ofrece al personal de recepción, al equipo de atención y a la dirección una visión compartida del día, con tareas organizadas según sus responsabilidades.",
+    "fr": "Offrez à l’accueil, à l’équipe soignante et à la direction une vue commune de la journée, avec des tâches organisées selon leurs responsabilités.",
+    "it": "Offri a reception, team di assistenza e direzione una visione condivisa della giornata, con attività organizzate in base alle responsabilità.",
+    "el": "Δώστε στη γραμματεία, στην ομάδα φροντίδας και στη διοίκηση κοινή εικόνα της ημέρας, με τις εργασίες οργανωμένες ανάλογα με τις ευθύνες τους.",
+    "ar": "امنح الاستقبال وفريق الرعاية وإدارة العيادة رؤية مشتركة لليوم، مع تنظيم المهام بحسب المسؤوليات.",
+    "pt": "Ofereça à recepção, à equipe de atendimento e à gestão uma visão compartilhada do dia, com tarefas organizadas por responsabilidade."
+  },
+  "01 / FRONT DESK": {
+    "es": "01 / RECEPCIÓN",
+    "fr": "01 / ACCUEIL",
+    "it": "01 / RECEPTION",
+    "el": "01 / ΓΡΑΜΜΑΤΕΙΑ",
+    "ar": "01 / الاستقبال",
+    "pt": "01 / RECEPÇÃO"
+  },
+  "Keep appointments moving.": {
+    "es": "Mantén las citas en marcha.",
+    "fr": "Faites avancer les rendez-vous.",
+    "it": "Fai procedere gli appuntamenti.",
+    "el": "Κρατήστε τα ραντεβού σε ομαλή ροή.",
+    "ar": "حافظ على سير المواعيد بسلاسة.",
+    "pt": "Mantenha as consultas em andamento."
+  },
+  "Handle requests, confirmations, availability and the daily schedule.": {
+    "es": "Gestiona solicitudes, confirmaciones, disponibilidad y agenda diaria.",
+    "fr": "Gérez les demandes, les confirmations, les disponibilités et l’agenda du jour.",
+    "it": "Gestisci richieste, conferme, disponibilità e agenda quotidiana.",
+    "el": "Διαχειριστείτε αιτήματα, επιβεβαιώσεις, διαθεσιμότητα και ημερήσιο πρόγραμμα.",
+    "ar": "أدِر الطلبات والتأكيدات والتوافر وجدول اليوم.",
+    "pt": "Gerencie solicitações, confirmações, disponibilidade e agenda diária."
+  },
+  "Explore the workflow ↗": {
+    "es": "Explora el flujo de trabajo ↗",
+    "fr": "Découvrir le parcours ↗",
+    "it": "Scopri il flusso di lavoro ↗",
+    "el": "Εξερευνήστε τη ροή εργασίας ↗",
+    "ar": "استكشف سير العمل ↗",
+    "pt": "Explore o fluxo de trabalho ↗"
+  },
+  "02 / CARE TEAM": {
+    "es": "02 / EQUIPO DE ATENCIÓN",
+    "fr": "02 / ÉQUIPE SOIGNANTE",
+    "it": "02 / TEAM DI ASSISTENZA",
+    "el": "02 / ΟΜΑΔΑ ΦΡΟΝΤΙΔΑΣ",
+    "ar": "02 / فريق الرعاية",
+    "pt": "02 / EQUIPE DE ATENDIMENTO"
+  },
+  "Keep each visit in context.": {
+    "es": "Mantén el contexto de cada consulta.",
+    "fr": "Gardez chaque consultation dans son contexte.",
+    "it": "Mantieni ogni visita nel suo contesto.",
+    "el": "Διατηρήστε το πλαίσιο κάθε επίσκεψης.",
+    "ar": "احتفظ بسياق كل زيارة.",
+    "pt": "Mantenha cada consulta em contexto."
+  },
+  "Find patient details, records, forms, consent and notes in the care workflow.": {
+    "es": "Consulta los datos, expedientes, formularios, consentimientos y notas del paciente dentro del flujo de atención.",
+    "fr": "Retrouvez les informations, dossiers, formulaires, consentements et notes du patient dans le parcours de soins.",
+    "it": "Trova dati, cartelle, moduli, consensi e note del paziente nel flusso di assistenza.",
+    "el": "Βρείτε στοιχεία ασθενών, φακέλους, φόρμες, συγκαταθέσεις και σημειώσεις στη ροή φροντίδας.",
+    "ar": "اعثر على بيانات المريض وسجلاته ونماذجه وموافقاته وملاحظاته ضمن سير الرعاية.",
+    "pt": "Encontre dados, prontuários, formulários, consentimentos e anotações do paciente no fluxo de atendimento."
+  },
+  "03 / CLINIC OWNER": {
+    "es": "03 / DIRECCIÓN DE LA CLÍNICA",
+    "fr": "03 / DIRECTION DE LA CLINIQUE",
+    "it": "03 / DIREZIONE DELLA CLINICA",
+    "el": "03 / ΔΙΟΙΚΗΣΗ ΚΛΙΝΙΚΗΣ",
+    "ar": "03 / إدارة العيادة",
+    "pt": "03 / GESTÃO DA CLÍNICA"
+  },
+  "Stay close to operations.": {
+    "es": "Mantén el control de las operaciones.",
+    "fr": "Gardez une vue d’ensemble des opérations.",
+    "it": "Tieni sotto controllo le attività.",
+    "el": "Έχετε εικόνα της λειτουργίας.",
+    "ar": "تابع سير العمليات عن قرب.",
+    "pt": "Mantenha as operações sob controle."
+  },
+  "Manage services, team access, locations, invoices and payments.": {
+    "es": "Gestiona servicios, accesos del equipo, sucursales, facturas y pagos.",
+    "fr": "Gérez les services, les accès de l’équipe, les sites, les factures et les paiements.",
+    "it": "Gestisci servizi, accessi del team, sedi, fatture e pagamenti.",
+    "el": "Διαχειριστείτε υπηρεσίες, πρόσβαση ομάδας, τοποθεσίες, τιμολόγια και πληρωμές.",
+    "ar": "أدِر الخدمات وصلاحيات الفريق والفروع والفواتير والمدفوعات.",
+    "pt": "Gerencie serviços, acessos da equipe, unidades, faturas e pagamentos."
+  },
+  "REGIONAL SETUP / 03": {
+    "es": "CONFIGURACIÓN REGIONAL / 03",
+    "fr": "PARAMÈTRES RÉGIONAUX / 03",
+    "it": "IMPOSTAZIONI REGIONALI / 03",
+    "el": "ΠΕΡΙΦΕΡΕΙΑΚΕΣ ΡΥΘΜΙΣΕΙΣ / 03",
+    "ar": "الإعدادات الإقليمية / 03",
+    "pt": "CONFIGURAÇÃO REGIONAL / 03"
+  },
+  "LOCAL SETTINGS, CLEAR LIMITS": {
+    "es": "AJUSTES LOCALES, ALCANCE CLARO",
+    "fr": "PARAMÈTRES LOCAUX, LIMITES CLAIRS",
+    "it": "IMPOSTAZIONI LOCALI, LIMITI CHIARI",
+    "el": "ΤΟΠΙΚΕΣ ΡΥΘΜΙΣΕΙΣ, ΣΑΦΗ ΟΡΙΑ",
+    "ar": "إعدادات محلية وحدود واضحة",
+    "pt": "CONFIGURAÇÕES LOCAIS, LIMITES CLAROS"
+  },
+  "Set up for the way": {
+    "es": "Configura la clínica según",
+    "fr": "Adaptez la configuration à la façon dont",
+    "it": "Configura la clinica secondo il modo in cui",
+    "el": "Ρυθμίστε την κλινική με βάση τον τρόπο που",
+    "ar": "اضبط الإعدادات بما يناسب طريقة",
+    "pt": "Configure a clínica de acordo com a forma como"
+  },
+  "your clinic works.": {
+    "es": "trabaja tu equipo.",
+    "fr": "votre clinique fonctionne.",
+    "it": "lavora la tua clinica.",
+    "el": "λειτουργεί η κλινική σας.",
+    "ar": "تعمل بها عيادتك.",
+    "pt": "sua clínica funciona."
+  },
+  "Choose language, currency, date and time-zone preferences for your clinic. These settings support local operations; they do not certify legal, tax or clinical compliance.": {
+    "es": "Elige el idioma, la moneda, el formato de fecha y la zona horaria de tu clínica. Estos ajustes facilitan la operación local, pero no certifican el cumplimiento legal, fiscal ni clínico.",
+    "fr": "Choisissez la langue, la devise, le format de date et le fuseau horaire de votre clinique. Ces paramètres facilitent la gestion locale, sans certifier la conformité juridique, fiscale ou clinique.",
+    "it": "Scegli lingua, valuta, formato della data e fuso orario della clinica. Queste impostazioni supportano le attività locali, ma non certificano la conformità legale, fiscale o clinica.",
+    "el": "Επιλέξτε γλώσσα, νόμισμα, μορφή ημερομηνίας και ζώνη ώρας για την κλινική σας. Οι ρυθμίσεις υποστηρίζουν τις τοπικές λειτουργίες, αλλά δεν πιστοποιούν νομική, φορολογική ή κλινική συμμόρφωση.",
+    "ar": "اختر اللغة والعملة وتنسيق التاريخ والمنطقة الزمنية لعيادتك. تدعم هذه الإعدادات العمليات المحلية، لكنها لا تثبت الامتثال القانوني أو الضريبي أو السريري.",
+    "pt": "Escolha o idioma, a moeda, o formato de data e o fuso horário da clínica. Essas configurações apoiam a operação local, mas não certificam conformidade legal, fiscal ou clínica."
+  },
+  "EUROPE": {
+    "es": "EUROPA",
+    "fr": "EUROPE",
+    "it": "EUROPA",
+    "el": "ΕΥΡΩΠΗ",
+    "ar": "أوروبا",
+    "pt": "EUROPA"
+  },
+  "Use the settings your team expects.": {
+    "es": "Usa los ajustes que tu equipo necesita.",
+    "fr": "Utilisez les paramètres adaptés à votre équipe.",
+    "it": "Usa le impostazioni adatte al tuo team.",
+    "el": "Χρησιμοποιήστε τις ρυθμίσεις που χρειάζεται η ομάδα σας.",
+    "ar": "استخدم الإعدادات التي يتوقعها فريقك.",
+    "pt": "Use as configurações que sua equipe espera."
+  },
+  "GDPR, national health-record rules, EHDS obligations and fiscal requirements need jurisdiction-specific review.": {
+    "es": "El RGPD, las normas nacionales sobre expedientes médicos, las obligaciones del EHDS y los requisitos fiscales deben revisarse según cada jurisdicción.",
+    "fr": "Le RGPD, les règles nationales relatives aux dossiers de santé, les obligations liées à l’EHDS et les exigences fiscales doivent être examinés selon la juridiction.",
+    "it": "Il GDPR, le norme nazionali sulle cartelle sanitarie, gli obblighi EHDS e i requisiti fiscali richiedono una verifica specifica per giurisdizione.",
+    "el": "Ο GDPR, οι εθνικοί κανόνες για τους φακέλους υγείας, οι υποχρεώσεις EHDS και οι φορολογικές απαιτήσεις χρειάζονται έλεγχο ανά δικαιοδοσία.",
+    "ar": "تتطلب اللائحة العامة لحماية البيانات والقواعد الوطنية للسجلات الصحية والتزامات EHDS والمتطلبات المالية مراجعة بحسب الاختصاص القضائي.",
+    "pt": "O RGPD, as regras nacionais para prontuários, as obrigações do EHDS e os requisitos fiscais devem ser avaliados conforme cada jurisdição."
+  },
+  "UNITED STATES & MEXICO": {
+    "es": "ESTADOS UNIDOS Y MÉXICO",
+    "fr": "ÉTATS-UNIS ET MEXIQUE",
+    "it": "STATI UNITI E MESSICO",
+    "el": "ΗΝΩΜΕΝΕΣ ΠΟΛΙΤΕΙΕΣ ΚΑΙ ΜΕΞΙΚΟ",
+    "ar": "الولايات المتحدة والمكسيك",
+    "pt": "ESTADOS UNIDOS E MÉXICO"
+  },
+  "Make room for local workflows.": {
+    "es": "Adapta el sistema a los procesos locales.",
+    "fr": "Adaptez l’outil aux pratiques locales.",
+    "it": "Adatta il sistema ai flussi di lavoro locali.",
+    "el": "Προσαρμόστε τη λειτουργία στις τοπικές πρακτικές.",
+    "ar": "هيّئ مساحة لسير العمل المحلي.",
+    "pt": "Adapte o sistema aos fluxos de trabalho locais."
+  },
+  "HIPAA applicability, state privacy laws, LFPDPPP, record retention and e-invoicing obligations depend on the clinic and require local review.": {
+    "es": "La aplicabilidad de HIPAA, las leyes estatales de privacidad, la LFPDPPP, la conservación de expedientes y la facturación electrónica dependen de cada clínica y requieren una revisión local.",
+    "fr": "L’applicabilité de HIPAA, les lois étatiques sur la confidentialité, la LFPDPPP, la conservation des dossiers et la facturation électronique dépendent de la clinique et nécessitent une analyse locale.",
+    "it": "L’applicabilità di HIPAA, le leggi statali sulla privacy, la LFPDPPP, la conservazione delle cartelle e la fatturazione elettronica dipendono dalla clinica e richiedono una verifica locale.",
+    "el": "Η εφαρμογή του HIPAA, οι πολιτειακοί νόμοι περί απορρήτου, η LFPDPPP, η τήρηση αρχείων και η ηλεκτρονική τιμολόγηση εξαρτώνται από την κλινική και απαιτούν τοπικό έλεγχο.",
+    "ar": "يعتمد انطباق HIPAA وقوانين الخصوصية على مستوى الولايات وLFPDPPP والاحتفاظ بالسجلات والفوترة الإلكترونية على العيادة، ويتطلب مراجعة محلية.",
+    "pt": "A aplicabilidade da HIPAA, as leis estaduais de privacidade, a LFPDPPP, a retenção de prontuários e a emissão eletrônica de notas dependem da clínica e exigem análise local."
+  },
+  "PLANS / 04": {
+    "es": "PLANES / 04",
+    "fr": "OFFRES / 04",
+    "it": "PIANI / 04",
+    "el": "ΠΡΟΓΡΑΜΜΑΤΑ / 04",
+    "ar": "الخطط / 04",
+    "pt": "PLANOS / 04"
+  },
+  "STRAIGHTFORWARD PRICING": {
+    "es": "PRECIOS CLAROS",
+    "fr": "DES TARIFS SIMPLES",
+    "it": "PREZZI CHIARI",
+    "el": "ΑΠΛΗ ΤΙΜΟΛΟΓΗΣΗ",
+    "ar": "أسعار واضحة",
+    "pt": "PREÇOS TRANSPARENTES"
+  },
+  "Try it with your team.": {
+    "es": "Pruébalo con tu equipo.",
+    "fr": "Essayez-le avec votre équipe.",
+    "it": "Provalo con il tuo team.",
+    "el": "Δοκιμάστε το με την ομάδα σας.",
+    "ar": "جرّبه مع فريقك.",
+    "pt": "Experimente com sua equipe."
+  },
+  "Start with 30 days, then choose monthly or annual billing. Local currency amounts are estimates; Stripe Checkout confirms the final price.": {
+    "es": "Empieza con 30 días y después elige el pago mensual o anual. Los importes en moneda local son estimados; Stripe Checkout confirma el precio final.",
+    "fr": "Commencez par 30 jours, puis choisissez une facturation mensuelle ou annuelle. Les montants en devise locale sont estimatifs ; Stripe Checkout confirme le prix final.",
+    "it": "Inizia con 30 giorni, poi scegli la fatturazione mensile o annuale. Gli importi in valuta locale sono stime; Stripe Checkout conferma il prezzo finale.",
+    "el": "Ξεκινήστε με 30 ημέρες και στη συνέχεια επιλέξτε μηνιαία ή ετήσια χρέωση. Τα ποσά σε τοπικό νόμισμα είναι εκτιμήσεις· το Stripe Checkout επιβεβαιώνει την τελική τιμή.",
+    "ar": "ابدأ بفترة 30 يومًا، ثم اختر الفوترة الشهرية أو السنوية. المبالغ بالعملة المحلية تقديرية، ويؤكد Stripe Checkout السعر النهائي.",
+    "pt": "Comece com 30 dias e depois escolha a cobrança mensal ou anual. Os valores em moeda local são estimativas; o Stripe Checkout confirma o preço final."
+  },
+  "Monthly": {
+    "es": "Mensual",
+    "fr": "Mensuel",
+    "it": "Mensile",
+    "el": "Μηνιαία",
+    "ar": "شهري",
+    "pt": "Mensal"
+  },
+  "Annual": {
+    "es": "Anual",
+    "fr": "Annuel",
+    "it": "Annuale",
+    "el": "Ετήσια",
+    "ar": "سنوي",
+    "pt": "Anual"
+  },
+  "Country / region": {
+    "es": "País o región",
+    "fr": "Pays / région",
+    "it": "Paese / regione",
+    "el": "Χώρα / περιοχή",
+    "ar": "البلد / المنطقة",
+    "pt": "País / região"
+  },
+  "MOST CHOSEN": {
+    "es": "EL MÁS ELEGIDO",
+    "fr": "LE PLUS CHOISI",
+    "it": "IL PIÙ SCELTO",
+    "el": "ΠΙΟ ΔΗΜΟΦΙΛΕΣ",
+    "ar": "الأكثر اختيارًا",
+    "pt": "MAIS ESCOLHIDO"
+  },
+  "Start 30-day trial ↗": {
+    "es": "Inicia la prueba de 30 días ↗",
+    "fr": "Commencer l’essai de 30 jours ↗",
+    "it": "Inizia la prova di 30 giorni ↗",
+    "el": "Ξεκινήστε τη δοκιμή 30 ημερών ↗",
+    "ar": "ابدأ الفترة التجريبية لمدة 30 يومًا ↗",
+    "pt": "Comece o teste de 30 dias ↗"
+  },
+  "Prefer a conversation? Book a demo": {
+    "es": "¿Prefieres hablar con el equipo? Agenda una demo",
+    "fr": "Vous préférez en parler ? Réservez une démo",
+    "it": "Preferisci parlarne? Prenota una demo",
+    "el": "Θέλετε να μιλήσετε μαζί μας; Κλείστε παρουσίαση",
+    "ar": "هل تفضّل التحدث معنا؟ احجز عرضًا توضيحيًا",
+    "pt": "Prefere conversar? Agende uma demonstração"
+  },
+  "The trial starts after account setup and requires a payment method. The selected plan renews automatically after the trial unless cancelled.": {
+    "es": "La prueba comienza después de configurar la cuenta y requiere un método de pago. El plan elegido se renueva automáticamente al terminar la prueba, salvo que lo canceles.",
+    "fr": "L’essai commence après la configuration du compte et nécessite un moyen de paiement. L’offre choisie est renouvelée automatiquement à la fin de l’essai, sauf résiliation.",
+    "it": "La prova inizia dopo la configurazione dell’account e richiede un metodo di pagamento. Il piano selezionato si rinnova automaticamente al termine della prova, salvo disdetta.",
+    "el": "Η δοκιμή ξεκινά μετά τη ρύθμιση του λογαριασμού και απαιτεί μέθοδο πληρωμής. Το επιλεγμένο πρόγραμμα ανανεώνεται αυτόματα μετά τη δοκιμή, εκτός αν ακυρωθεί.",
+    "ar": "تبدأ الفترة التجريبية بعد إعداد الحساب وتتطلب وسيلة دفع. تُجدّد الخطة المحددة تلقائيًا بعد انتهاء الفترة التجريبية ما لم تُلغَ.",
+    "pt": "O período de teste começa após a configuração da conta e exige uma forma de pagamento. O plano escolhido é renovado automaticamente ao fim do teste, a menos que seja cancelado."
+  },
+  "GOOD TO KNOW / 05": {
+    "es": "INFORMACIÓN ÚTIL / 05",
+    "fr": "À SAVOIR / 05",
+    "it": "DA SAPERE / 05",
+    "el": "ΧΡΗΣΙΜΕΣ ΠΛΗΡΟΦΟΡΙΕΣ / 05",
+    "ar": "معلومات مهمة / 05",
+    "pt": "BOM SABER / 05"
+  },
+  "BEFORE YOU START": {
+    "es": "ANTES DE EMPEZAR",
+    "fr": "AVANT DE COMMENCER",
+    "it": "PRIMA DI INIZIARE",
+    "el": "ΠΡΙΝ ΞΕΚΙΝΗΣΕΤΕ",
+    "ar": "قبل أن تبدأ",
+    "pt": "ANTES DE COMEÇAR"
+  },
+  "What happens during the 30-day trial?": {
+    "es": "¿Qué ocurre durante la prueba de 30 días?",
+    "fr": "Que se passe-t-il pendant l’essai de 30 jours ?",
+    "it": "Cosa succede durante la prova di 30 giorni?",
+    "el": "Τι συμβαίνει κατά τη δοκιμή 30 ημερών;",
+    "ar": "ماذا يحدث خلال الفترة التجريبية لمدة 30 يومًا؟",
+    "pt": "O que acontece durante o teste de 30 dias?"
+  },
+  "You can set up your clinic workspace and explore the selected plan. A payment method is required at setup; the plan renews after the trial unless cancelled.": {
+    "es": "Puedes configurar el espacio de trabajo de tu clínica y explorar el plan elegido. Debes registrar un método de pago al configurar la cuenta; el plan se renueva al terminar la prueba, salvo que lo canceles.",
+    "fr": "Vous pouvez configurer l’espace de votre clinique et découvrir l’offre choisie. Un moyen de paiement est requis lors de la configuration ; l’offre est renouvelée après l’essai, sauf résiliation.",
+    "it": "Puoi configurare lo spazio di lavoro della clinica ed esplorare il piano scelto. È necessario indicare un metodo di pagamento durante la configurazione; il piano si rinnova al termine della prova, salvo disdetta.",
+    "el": "Μπορείτε να ρυθμίσετε τον χώρο εργασίας της κλινικής και να εξερευνήσετε το επιλεγμένο πρόγραμμα. Απαιτείται μέθοδος πληρωμής κατά τη ρύθμιση· το πρόγραμμα ανανεώνεται μετά τη δοκιμή, εκτός αν ακυρωθεί.",
+    "ar": "يمكنك إعداد مساحة عمل العيادة واستكشاف الخطة المحددة. يلزم إدخال وسيلة دفع عند الإعداد؛ وتُجدّد الخطة بعد الفترة التجريبية ما لم تُلغَ.",
+    "pt": "Você pode configurar o espaço da clínica e explorar o plano escolhido. É necessário informar uma forma de pagamento na configuração; o plano é renovado após o teste, a menos que seja cancelado."
+  },
+  "Does the local price match the checkout charge?": {
+    "es": "¿El precio local coincide con el cargo del pago?",
+    "fr": "Le prix local correspond-il au montant du paiement ?",
+    "it": "Il prezzo locale corrisponde all’importo dell’addebito?",
+    "el": "Συμφωνεί η τοπική τιμή με την τελική χρέωση;",
+    "ar": "هل يطابق السعر المحلي مبلغ الدفع النهائي؟",
+    "pt": "O preço local corresponde ao valor cobrado no checkout?"
+  },
+  "USD is the base subscription price. EUR and MXN amounts are reference estimates. Stripe Checkout shows the final amount and currency available for your payment.": {
+    "es": "USD es la moneda base de la suscripción. Los importes en EUR y MXN son estimaciones de referencia. Stripe Checkout muestra el importe y la moneda finales disponibles para tu pago.",
+    "fr": "L’USD est la devise de base de l’abonnement. Les montants en EUR et MXN sont des estimations. Stripe Checkout affiche le montant final et la devise disponibles pour votre paiement.",
+    "it": "L’USD è la valuta base dell’abbonamento. Gli importi in EUR e MXN sono stime indicative. Stripe Checkout mostra l’importo e la valuta finali disponibili per il pagamento.",
+    "el": "Το USD είναι το βασικό νόμισμα της συνδρομής. Τα ποσά σε EUR και MXN είναι ενδεικτικές εκτιμήσεις. Το Stripe Checkout εμφανίζει το τελικό ποσό και το διαθέσιμο νόμισμα πληρωμής.",
+    "ar": "الدولار الأمريكي هو العملة الأساسية للاشتراك. والمبالغ باليورو والبيزو المكسيكي تقديرية. يعرض Stripe Checkout المبلغ النهائي وعملة الدفع المتاحة.",
+    "pt": "USD é a moeda base da assinatura. Os valores em EUR e MXN são estimativas de referência. O Stripe Checkout mostra o valor final e a moeda disponível para pagamento."
+  },
+  "Can I get a guided walkthrough?": {
+    "es": "¿Puedo recibir una demostración guiada?",
+    "fr": "Puis-je bénéficier d’une démonstration guidée ?",
+    "it": "Posso ricevere una demo guidata?",
+    "el": "Μπορώ να δω μια καθοδηγούμενη παρουσίαση;",
+    "ar": "هل يمكنني الحصول على عرض توضيحي موجّه؟",
+    "pt": "Posso receber uma demonstração guiada?"
+  },
+  "Yes. We can focus the walkthrough on scheduling, patient records, team workflows and billing for your clinic.": {
+    "es": "Sí. Podemos enfocarnos en la agenda, los expedientes, los flujos del equipo y la facturación de tu clínica.",
+    "fr": "Oui. La démonstration peut porter sur le planning, les dossiers patients, les processus d’équipe et la facturation de votre clinique.",
+    "it": "Sì. Possiamo concentrarci su agenda, cartelle dei pazienti, flussi del team e fatturazione della tua clinica.",
+    "el": "Ναι. Μπορούμε να εστιάσουμε στον προγραμματισμό, στους φακέλους ασθενών, στις ροές της ομάδας και στη χρέωση της κλινικής σας.",
+    "ar": "نعم. يمكننا التركيز على جدولة المواعيد وسجلات المرضى وسير عمل الفريق والفوترة في عيادتك.",
+    "pt": "Sim. Podemos focar na agenda, nos prontuários, nos fluxos da equipe e no faturamento da sua clínica."
+  },
+  "Talk with our team ↗": {
+    "es": "Habla con nuestro equipo ↗",
+    "fr": "Parler avec notre équipe ↗",
+    "it": "Parla con il nostro team ↗",
+    "el": "Μιλήστε με την ομάδα μας ↗",
+    "ar": "تواصل مع فريقنا ↗",
+    "pt": "Fale com nossa equipe ↗"
+  },
+  "BRING YOUR REAL WORKFLOW": {
+    "es": "CUÉNTANOS CÓMO TRABAJA TU CLÍNICA",
+    "fr": "PARLONS DU FONCTIONNEMENT DE VOTRE CLINIQUE",
+    "it": "RACCONTACI COME LAVORA LA TUA CLINICA",
+    "el": "ΜΙΛΗΣΤΕ ΜΑΣ ΓΙΑ ΤΗ ΛΕΙΤΟΥΡΓΙΑ ΤΗΣ ΚΛΙΝΙΚΗΣ ΣΑΣ",
+    "ar": "أخبرنا عن سير العمل في عيادتك",
+    "pt": "CONTE COMO SUA CLÍNICA FUNCIONA"
+  },
+  "Email support": {
+    "es": "Soporte por correo electrónico",
+    "fr": "Assistance par courriel",
+    "it": "Assistenza via email",
+    "el": "Υποστήριξη μέσω email",
+    "ar": "دعم عبر البريد الإلكتروني",
+    "pt": "Suporte por e-mail"
+  },
+  "Everything in Starter": {
+    "es": "Todo lo incluido en Starter",
+    "fr": "Tout ce qui est inclus dans Starter",
+    "it": "Tutto ciò che include Starter",
+    "el": "Όλα όσα περιλαμβάνονται στο Starter",
+    "ar": "كل ما تتضمنه باقة Starter",
+    "pt": "Tudo o que está incluído no Starter"
+  },
+  "Packages": {
+    "es": "Paquetes",
+    "fr": "Forfaits",
+    "it": "Pacchetti",
+    "el": "Πακέτα",
+    "ar": "الباقات",
+    "pt": "Pacotes"
+  },
+  "Financial reports": {
+    "es": "Reportes financieros",
+    "fr": "Rapports financiers",
+    "it": "Report finanziari",
+    "el": "Οικονομικές αναφορές",
+    "ar": "تقارير مالية",
+    "pt": "Relatórios financeiros"
+  },
+  "Priority support": {
+    "es": "Soporte prioritario",
+    "fr": "Assistance prioritaire",
+    "it": "Assistenza prioritaria",
+    "el": "Προτεραιότητα στην υποστήριξη",
+    "ar": "دعم ذو أولوية",
+    "pt": "Suporte prioritário"
+  },
+  "Everything in Professional": {
+    "es": "Todo lo incluido en Professional",
+    "fr": "Tout ce qui est inclus dans Professional",
+    "it": "Tutto ciò che include Professional",
+    "el": "Όλα όσα περιλαμβάνονται στο Professional",
+    "ar": "كل ما تتضمنه باقة Professional",
+    "pt": "Tudo o que está incluído no Professional"
+  },
+  "Advanced limits": {
+    "es": "Límites ampliados",
+    "fr": "Limites étendus",
+    "it": "Limiti avanzati",
+    "el": "Αυξημένα όρια",
+    "ar": "حدود متقدمة",
+    "pt": "Limites avançados"
+  },
+  "Multi-location access": {
+    "es": "Acceso a varias sucursales",
+    "fr": "Accès multi-sites",
+    "it": "Accesso a più sedi",
+    "el": "Πρόσβαση σε πολλές τοποθεσίες",
+    "ar": "الوصول إلى مواقع متعددة",
+    "pt": "Acesso a várias unidades"
+  },
+  "Dedicated onboarding": {
+    "es": "Acompañamiento de incorporación",
+    "fr": "Accompagnement personnalisé à la prise en main",
+    "it": "Onboarding dedicato",
+    "el": "Εξατομικευμένη καθοδήγηση έναρξης",
+    "ar": "تهيئة مخصصة عند بدء الاستخدام",
+    "pt": "Integração assistida"
+  },
+  "Locations": {
+    "es": "Sucursales",
+    "fr": "Sites",
+    "it": "Sedi",
+    "el": "Τοποθεσίες",
+    "ar": "الفروع",
+    "pt": "Unidades"
+  },
+  "Product preview navigation": {
+    "es": "Navegación de la vista previa del producto",
+    "fr": "Navigation de l’aperçu du produit",
+    "it": "Navigazione dell’anteprima del prodotto",
+    "el": "Πλοήγηση προεπισκόπησης προϊόντος",
+    "ar": "التنقل في معاينة المنتج",
+    "pt": "Navegação da prévia do produto"
+  },
+  "Illustrative preview of the Clinivexa clinic management workspace": {
+    "es": "Vista ilustrativa del espacio de gestión clínica de Clinivexa",
+    "fr": "Aperçu illustratif de l’espace de gestion de clinique Clinivexa",
+    "it": "Anteprima illustrativa dello spazio di gestione clinica Clinivexa",
+    "el": "Ενδεικτική προεπισκόπηση του χώρου διαχείρισης κλινικής Clinivexa",
+    "ar": "معاينة توضيحية لمساحة إدارة العيادة في Clinivexa",
+    "pt": "Prévia ilustrativa do espaço de gestão clínica do Clinivexa"
+  },
+  "Previous day": {
+    "es": "Día anterior",
+    "fr": "Jour précédent",
+    "it": "Giorno precedente",
+    "el": "Προηγούμενη ημέρα",
+    "ar": "اليوم السابق",
+    "pt": "Dia anterior"
+  },
+  "Next day": {
+    "es": "Día siguiente",
+    "fr": "Jour suivant",
+    "it": "Giorno successivo",
+    "el": "Επόμενη ημέρα",
+    "ar": "اليوم التالي",
+    "pt": "Próximo dia"
+  },
+  "Clinic team": {
+    "es": "Equipo de la clínica",
+    "fr": "Équipe de la clinique",
+    "it": "Team della clinica",
+    "el": "Ομάδα κλινικής",
+    "ar": "فريق العيادة",
+    "pt": "Equipe da clínica"
+  },
+  "Country or region for price display": {
+    "es": "País o región para mostrar los precios",
+    "fr": "Pays ou région pour l’affichage des prix",
+    "it": "Paese o regione per visualizzare i prezzi",
+    "el": "Χώρα ή περιοχή για την εμφάνιση τιμών",
+    "ar": "البلد أو المنطقة لعرض الأسعار",
+    "pt": "País ou região para exibição dos preços"
+  },
+  "Unavailable": {
+    "es": "No disponible",
+    "fr": "Indisponible",
+    "it": "Non disponibile",
+    "el": "Μη διαθέσιμο",
+    "ar": "غير متاح",
+    "pt": "Indisponível"
+  },
+  "Appointments": {
+    "es": "Citas",
+    "fr": "Rendez-vous",
+    "it": "Appuntamenti",
+    "el": "Ραντεβού",
+    "ar": "المواعيد",
+    "pt": "Consultas"
+  },
+  "Patients": {
+    "es": "Pacientes",
+    "fr": "Patients",
+    "it": "Pazienti",
+    "el": "Ασθενείς",
+    "ar": "المرضى",
+    "pt": "Pacientes"
+  },
+  "Invoices": {
+    "es": "Facturas",
+    "fr": "Factures",
+    "it": "Fatture",
+    "el": "Τιμολόγια",
+    "ar": "الفواتير",
+    "pt": "Faturas"
+  },
+  "Clinic management software": {
+    "es": "Software de gestión para clínicas",
+    "fr": "Logiciel de gestion de clinique",
+    "it": "Software gestionale per cliniche",
+    "el": "Λογισμικό διαχείρισης κλινικής",
+    "ar": "برنامج إدارة العيادات",
+    "pt": "Software de gestão para clínicas"
+  },
+  "Skip to content": {
+    "es": "Ir al contenido",
+    "fr": "Aller au contenu",
+    "it": "Vai al contenuto",
+    "el": "Μετάβαση στο περιεχόμενο",
+    "ar": "انتقل إلى المحتوى",
+    "pt": "Ir para o conteúdo"
+  },
+  "Clinivexa home": {
+    "es": "Inicio de Clinivexa",
+    "fr": "Accueil Clinivexa",
+    "it": "Home Clinivexa",
+    "el": "Αρχική σελίδα Clinivexa",
+    "ar": "الصفحة الرئيسية لـ Clinivexa",
+    "pt": "Página inicial do Clinivexa"
+  },
+  "Clinivexa — Smarter Clinics. Better Care.": {
+    "es": "Clinivexa — Clínicas más inteligentes. Mejor atención.",
+    "fr": "Clinivexa — Des cliniques plus efficaces. De meilleurs soins.",
+    "it": "Clinivexa — Cliniche più efficienti. Cure migliori.",
+    "el": "Clinivexa — Εξυπνότερες κλινικές. Καλύτερη φροντίδα.",
+    "ar": "Clinivexa — عيادات أكثر ذكاءً. رعاية أفضل.",
+    "pt": "Clinivexa — Clínicas mais inteligentes. Melhor atendimento."
+  },
+  "Main navigation": {
+    "es": "Navegación principal",
+    "fr": "Navigation principale",
+    "it": "Navigazione principale",
+    "el": "Κύρια πλοήγηση",
+    "ar": "التنقل الرئيسي",
+    "pt": "Navegação principal"
+  },
+  "Open menu": {
+    "es": "Abrir menú",
+    "fr": "Ouvrir le menu",
+    "it": "Apri il menu",
+    "el": "Άνοιγμα μενού",
+    "ar": "افتح القائمة",
+    "pt": "Abrir menu"
+  },
+  "Features": {
+    "es": "Funciones",
+    "fr": "Fonctionnalités",
+    "it": "Funzionalità",
+    "el": "Λειτουργίες",
+    "ar": "الميزات",
+    "pt": "Recursos"
+  },
+  "Security": {
+    "es": "Seguridad",
+    "fr": "Sécurité",
+    "it": "Sicurezza",
+    "el": "Ασφάλεια",
+    "ar": "الأمان",
+    "pt": "Segurança"
+  },
+  "Pricing": {
+    "es": "Precios",
+    "fr": "Tarifs",
+    "it": "Prezzi",
+    "el": "Τιμές",
+    "ar": "الأسعار",
+    "pt": "Preços"
+  },
+  "International": {
+    "es": "Internacional",
+    "fr": "International",
+    "it": "Internazionale",
+    "el": "Διεθνώς",
+    "ar": "دوليًا",
+    "pt": "Internacional"
+  },
+  "Contact": {
+    "es": "Contacto",
+    "fr": "Contact",
+    "it": "Contatti",
+    "el": "Επικοινωνία",
+    "ar": "اتصل بنا",
+    "pt": "Contato"
+  },
+  "Book a Demo": {
+    "es": "Solicitar una demostración",
+    "fr": "Demander une démo",
+    "it": "Prenota una demo",
+    "el": "Κλείστε επίδειξη",
+    "ar": "احجز عرضًا توضيحيًا",
+    "pt": "Agendar uma demonstração"
+  },
+  "Register": {
+    "es": "Regístrate",
+    "fr": "S’inscrire",
+    "it": "Registrati",
+    "el": "Εγγραφή",
+    "ar": "التسجيل",
+    "pt": "Cadastre-se"
+  },
+  "Log in": {
+    "es": "Iniciar sesión",
+    "fr": "Se connecter",
+    "it": "Accedi",
+    "el": "Σύνδεση",
+    "ar": "تسجيل الدخول",
+    "pt": "Entrar"
+  },
+  "Start Free Trial": {
+    "es": "Iniciar prueba gratis",
+    "fr": "Commencer l’essai gratuit",
+    "it": "Inizia la prova gratuita",
+    "el": "Έναρξη δωρεάν δοκιμής",
+    "ar": "ابدأ الفترة التجريبية المجانية",
+    "pt": "Comece o teste grátis"
+  },
+  "One connected workspace for modern clinics, with regional phone support across key markets.": {
+    "es": "Un espacio de trabajo conectado para clínicas modernas, con atención telefónica regional en mercados clave.",
+    "fr": "Un espace de travail connecté pour les cliniques modernes, avec une assistance téléphonique régionale sur les principaux marchés.",
+    "it": "Un unico spazio di lavoro per le cliniche moderne, con assistenza telefonica regionale nei mercati principali.",
+    "el": "Ένας ενιαίος χώρος εργασίας για σύγχρονες κλινικές, με τηλεφωνική υποστήριξη σε βασικές αγορές.",
+    "ar": "مساحة عمل مترابطة للعيادات الحديثة، مع دعم هاتفي إقليمي في الأسواق الرئيسية.",
+    "pt": "Um espaço de trabalho conectado para clínicas modernas, com suporte telefônico regional nos principais mercados."
+  },
+  "Privacy": {
+    "es": "Privacidad",
+    "fr": "Confidentialité",
+    "it": "Privacy",
+    "el": "Απόρρητο",
+    "ar": "الخصوصية",
+    "pt": "Privacidade"
+  },
+  "Terms": {
+    "es": "Términos",
+    "fr": "Conditions",
+    "it": "Termini",
+    "el": "Όροι",
+    "ar": "الشروط",
+    "pt": "Termos"
+  },
+  "All rights reserved.": {
+    "es": "Todos los derechos reservados.",
+    "fr": "Tous droits réservés.",
+    "it": "Tutti i diritti riservati.",
+    "el": "Με επιφύλαξη παντός δικαιώματος.",
+    "ar": "جميع الحقوق محفوظة.",
+    "pt": "Todos os direitos reservados."
+  },
+  "United States & Canada": {
+    "es": "Estados Unidos y Canadá",
+    "fr": "États-Unis et Canada",
+    "it": "Stati Uniti e Canada",
+    "el": "Ηνωμένες Πολιτείες και Καναδάς",
+    "ar": "الولايات المتحدة وكندا",
+    "pt": "Estados Unidos e Canadá"
+  },
+  "General & Sales": {
+    "es": "Consultas generales y ventas",
+    "fr": "Renseignements et ventes",
+    "it": "Informazioni e vendite",
+    "el": "Γενικές πληροφορίες και πωλήσεις",
+    "ar": "الاستفسارات العامة والمبيعات",
+    "pt": "Informações gerais e vendas"
+  },
+  "Customer Support": {
+    "es": "Atención al cliente",
+    "fr": "Service client",
+    "it": "Assistenza clienti",
+    "el": "Υποστήριξη πελατών",
+    "ar": "دعم العملاء",
+    "pt": "Suporte ao cliente"
+  },
+  "Billing & Subscriptions": {
+    "es": "Facturación y suscripciones",
+    "fr": "Facturation et abonnements",
+    "it": "Fatturazione e abbonamenti",
+    "el": "Χρεώσεις και συνδρομές",
+    "ar": "الفوترة والاشتراكات",
+    "pt": "Faturamento e assinaturas"
+  },
+  "Website": {
+    "es": "Sitio web",
+    "fr": "Site web",
+    "it": "Sito web",
+    "el": "Ιστότοπος",
+    "ar": "الموقع الإلكتروني",
+    "pt": "Site"
+  },
+  "Create account": {
+    "es": "Crear cuenta",
+    "fr": "Créer un compte",
+    "it": "Crea un account",
+    "el": "Δημιουργία λογαριασμού",
+    "ar": "إنشاء حساب",
+    "pt": "Criar conta"
+  },
+  "SECURE WORKSPACE": {
+    "es": "ESPACIO DE TRABAJO SEGURO",
+    "fr": "ESPACE DE TRAVAIL SÉCURISÉ",
+    "it": "AREA DI LAVORO SICURA",
+    "el": "ΑΣΦΑΛΗΣ ΧΩΡΟΣ ΕΡΓΑΣΙΑΣ",
+    "ar": "مساحة عمل آمنة",
+    "pt": "AMBIENTE DE TRABALHO SEGURO"
+  },
+  "A more connected clinic.": {
+    "es": "Una clínica mejor conectada.",
+    "fr": "Une clinique mieux connectée.",
+    "it": "Una clinica più connessa.",
+    "el": "Μια πιο συνδεδεμένη κλινική.",
+    "ar": "عيادة أكثر ترابطًا.",
+    "pt": "Uma clínica mais conectada."
+  },
+  "A calmer working day.": {
+    "es": "Una jornada más tranquila.",
+    "fr": "Une journée de travail plus sereine.",
+    "it": "Una giornata di lavoro più serena.",
+    "el": "Μια πιο ήρεμη εργάσιμη ημέρα.",
+    "ar": "يوم عمل أكثر هدوءًا.",
+    "pt": "Um dia de trabalho mais tranquilo."
+  },
+  "Your schedule, patients and team are ready when you are. Sign in to pick up where you left off.": {
+    "es": "Tu agenda, tus pacientes y tu equipo te esperan. Inicia sesión y continúa donde lo dejaste.",
+    "fr": "Votre agenda, vos patients et votre équipe sont prêts. Connectez-vous pour reprendre là où vous en étiez.",
+    "it": "La tua agenda, i tuoi pazienti e il tuo team sono pronti. Accedi e riprendi da dove avevi lasciato.",
+    "el": "Το πρόγραμμά σας, οι ασθενείς και η ομάδα σας είναι έτοιμα. Συνδεθείτε για να συνεχίσετε από εκεί που σταματήσατε.",
+    "ar": "جدولك ومرضاك وفريقك بانتظارك. سجّل الدخول للمتابعة من حيث توقفت.",
+    "pt": "Sua agenda, seus pacientes e sua equipe estão prontos. Entre para continuar de onde parou."
+  },
+  "Team permissions": {
+    "es": "Permisos del equipo",
+    "fr": "Autorisations de l’équipe",
+    "it": "Permessi del team",
+    "el": "Δικαιώματα ομάδας",
+    "ar": "صلاحيات الفريق",
+    "pt": "Permissões da equipe"
+  },
+  "Private clinic workspace": {
+    "es": "Espacio privado de la clínica",
+    "fr": "Espace privé de la clinique",
+    "it": "Spazio privato della clinica",
+    "el": "Ιδιωτικός χώρος κλινικής",
+    "ar": "مساحة عمل خاصة بالعيادة",
+    "pt": "Espaço privado da clínica"
+  },
+  "International currencies": {
+    "es": "Monedas internacionales",
+    "fr": "Devises internationales",
+    "it": "Valute internazionali",
+    "el": "Διεθνή νομίσματα",
+    "ar": "عملات دولية",
+    "pt": "Moedas internacionais"
+  },
+  "7 interface languages": {
+    "es": "Interfaz en 7 idiomas",
+    "fr": "Interface en 7 langues",
+    "it": "Interfaccia in 7 lingue",
+    "el": "Διεπαφή σε 7 γλώσσες",
+    "ar": "الواجهة متاحة بـ7 لغات",
+    "pt": "Interface em 7 idiomas"
+  },
+  "Desktop": {
+    "es": "Ordenador",
+    "fr": "Ordinateur",
+    "it": "Desktop",
+    "el": "Υπολογιστής",
+    "ar": "كمبيوتر",
+    "pt": "Computador"
+  },
+  "Tablet": {
+    "es": "Tableta",
+    "fr": "Tablette",
+    "it": "Tablet",
+    "el": "Tablet",
+    "ar": "جهاز لوحي",
+    "pt": "Tablet"
+  },
+  "Mobile web": {
+    "es": "Web móvil",
+    "fr": "Web mobile",
+    "it": "Web mobile",
+    "el": "Ιστός για κινητά",
+    "ar": "الويب على الهاتف",
+    "pt": "Web móvel"
+  },
+  "Welcome back": {
+    "es": "Te damos la bienvenida",
+    "fr": "Ravi de vous retrouver",
+    "it": "Bentornato",
+    "el": "Καλώς ήρθατε ξανά",
+    "ar": "مرحبًا بعودتك",
+    "pt": "Boas-vindas de volta"
+  },
+  "Sign in with your personal Clinivexa account.": {
+    "es": "Inicia sesión con tu cuenta personal de Clinivexa.",
+    "fr": "Connectez-vous à votre compte personnel Clinivexa.",
+    "it": "Accedi con il tuo account personale Clinivexa.",
+    "el": "Συνδεθείτε στον προσωπικό σας λογαριασμό Clinivexa.",
+    "ar": "سجّل الدخول إلى حسابك الشخصي في Clinivexa.",
+    "pt": "Entre com sua conta pessoal da Clinivexa."
+  },
+  "Username or email": {
+    "es": "Usuario o correo electrónico",
+    "fr": "Nom d’utilisateur ou adresse e-mail",
+    "it": "Nome utente o email",
+    "el": "Όνομα χρήστη ή email",
+    "ar": "اسم المستخدم أو البريد الإلكتروني",
+    "pt": "Nome de usuário ou e-mail"
+  },
+  "Password": {
+    "es": "Contraseña",
+    "fr": "Mot de passe",
+    "it": "Password",
+    "el": "Κωδικός πρόσβασης",
+    "ar": "كلمة المرور",
+    "pt": "Senha"
+  },
+  "Enter your password": {
+    "es": "Introduce tu contraseña",
+    "fr": "Saisissez votre mot de passe",
+    "it": "Inserisci la password",
+    "el": "Εισαγάγετε τον κωδικό πρόσβασής σας",
+    "ar": "أدخل كلمة المرور",
+    "pt": "Digite sua senha"
+  },
+  "Show": {
+    "es": "Mostrar",
+    "fr": "Afficher",
+    "it": "Mostra",
+    "el": "Εμφάνιση",
+    "ar": "إظهار",
+    "pt": "Mostrar"
+  },
+  "Hide": {
+    "es": "Ocultar",
+    "fr": "Masquer",
+    "it": "Nascondi",
+    "el": "Απόκρυψη",
+    "ar": "إخفاء",
+    "pt": "Ocultar"
+  },
+  "Forgot password?": {
+    "es": "¿Olvidaste tu contraseña?",
+    "fr": "Mot de passe oublié ?",
+    "it": "Password dimenticata?",
+    "el": "Ξεχάσατε τον κωδικό σας;",
+    "ar": "هل نسيت كلمة المرور؟",
+    "pt": "Esqueceu a senha?"
+  },
+  "Log in securely": {
+    "es": "Iniciar sesión de forma segura",
+    "fr": "Se connecter en toute sécurité",
+    "it": "Accedi in sicurezza",
+    "el": "Ασφαλής σύνδεση",
+    "ar": "تسجيل الدخول بأمان",
+    "pt": "Entrar com segurança"
+  },
+  "Clinic owners completing a new subscription must finish payment setup before their first login.": {
+    "es": "Los propietarios que se suscriban deben completar la configuración del pago antes de iniciar sesión por primera vez.",
+    "fr": "Les responsables de clinique qui souscrivent un nouvel abonnement doivent finaliser le paiement avant leur première connexion.",
+    "it": "I titolari di clinica che attivano un nuovo abbonamento devono completare la configurazione del pagamento prima del primo accesso.",
+    "el": "Οι ιδιοκτήτες κλινικής που ενεργοποιούν νέα συνδρομή πρέπει να ολοκληρώσουν τη ρύθμιση πληρωμής πριν από την πρώτη σύνδεση.",
+    "ar": "يجب على مالكي العيادات الذين يشتركون حديثًا إكمال إعداد الدفع قبل تسجيل الدخول لأول مرة.",
+    "pt": "Os responsáveis pela clínica que iniciarem uma nova assinatura precisam concluir a configuração do pagamento antes do primeiro acesso."
+  },
+  "New to Clinivexa?": {
+    "es": "¿Aún no tienes Clinivexa?",
+    "fr": "Vous découvrez Clinivexa ?",
+    "it": "È la tua prima volta su Clinivexa?",
+    "el": "Νέοι στο Clinivexa;",
+    "ar": "هل أنت جديد على Clinivexa؟",
+    "pt": "É novo na Clinivexa?"
+  },
+  "Create your clinic and start a 30-day trial": {
+    "es": "Crea tu clínica y empieza una prueba de 30 días",
+    "fr": "Créez votre clinique et démarrez un essai de 30 jours",
+    "it": "Crea la tua clinica e inizia una prova di 30 giorni",
+    "el": "Δημιουργήστε την κλινική σας και ξεκινήστε δωρεάν δοκιμή 30 ημερών",
+    "ar": "أنشئ عيادتك وابدأ فترة تجريبية لمدة 30 يومًا",
+    "pt": "Crie sua clínica e comece um teste de 30 dias"
+  },
+  "Menu": {
+    "es": "Menú",
+    "fr": "Menu",
+    "it": "Menu",
+    "el": "Μενού",
+    "ar": "القائمة",
+    "pt": "Menu"
+  }
+}

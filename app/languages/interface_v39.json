@@ -1,0 +1,202 @@
+{
+  "Add the clinic tax registration in Clinic Settings.": {
+    "es": "Agrega el registro fiscal de la clínica en Configuración de la clínica.",
+    "fr": "Ajoutez l’immatriculation fiscale dans les paramètres de la clinique.",
+    "it": "Aggiungi i dati fiscali nelle impostazioni della clinica.",
+    "el": "Προσθέστε τον φορολογικό αριθμό στις ρυθμίσεις της κλινικής.",
+    "ar": "أضف التسجيل الضريبي للعيادة في إعدادات العيادة.",
+    "pt": "Adicione o registro fiscal nas configurações da clínica."
+  },
+  "Checked": {
+    "es": "Verificado",
+    "fr": "Vérifié",
+    "it": "Verificato",
+    "el": "Ελέγχθηκε",
+    "ar": "تم التحقق",
+    "pt": "Verificado"
+  },
+  "Clinivexa can prepare and validate a local country fiscal profile, but it still does not sign, certify, clear, transmit or report invoices to": {
+    "es": "Clinivexa puede preparar y validar un perfil fiscal local del país, pero todavía no firma, certifica, autoriza, transmite ni declara facturas ante",
+    "fr": "Clinivexa peut préparer et valider un profil fiscal local, mais ne signe, ne certifie, n’autorise, ne transmet et ne déclare pas encore de factures auprès de",
+    "it": "Clinivexa può preparare e convalidare un profilo fiscale locale, ma non firma, certifica, autorizza, trasmette o comunica ancora fatture a",
+    "el": "Το Clinivexa μπορεί να προετοιμάσει και να ελέγξει ένα τοπικό φορολογικό προφίλ, αλλά δεν υπογράφει, πιστοποιεί, εγκρίνει, διαβιβάζει ή δηλώνει ακόμη τιμολόγια στην αρχή",
+    "ar": "يمكن لـ Clinivexa إعداد ملف ضريبي محلي والتحقق منه، لكنه لا يوقّع الفواتير أو يصادق عليها أو يجيزها أو يرسلها أو يبلّغ عنها إلى",
+    "pt": "O Clinivexa pode preparar e validar um perfil fiscal local, mas ainda não assina, certifica, autoriza, transmite ou declara faturas à autoridade"
+  },
+  "Enable Preparation mode in Clinic Settings first.": {
+    "es": "Primero activa el modo de preparación en Configuración de la clínica.",
+    "fr": "Activez d’abord le mode préparation dans les paramètres de la clinique.",
+    "it": "Attiva prima la modalità preparazione nelle impostazioni della clinica.",
+    "el": "Ενεργοποιήστε πρώτα τη λειτουργία προετοιμασίας στις ρυθμίσεις της κλινικής.",
+    "ar": "فعّل وضع الإعداد أولاً في إعدادات العيادة.",
+    "pt": "Ative primeiro o modo de preparação nas configurações da clínica."
+  },
+  "Last:": {
+    "es": "Último:",
+    "fr": "Dernier :",
+    "it": "Ultimo:",
+    "el": "Τελευταίο:",
+    "ar": "الأخير:",
+    "pt": "Último:"
+  },
+  "Needs information": {
+    "es": "Falta información",
+    "fr": "Informations manquantes",
+    "it": "Informazioni mancanti",
+    "el": "Λείπουν πληροφορίες",
+    "ar": "معلومات ناقصة",
+    "pt": "Faltam informações"
+  },
+  "No local fiscal snapshots yet": {
+    "es": "Aún no hay registros fiscales locales",
+    "fr": "Aucun enregistrement fiscal local pour le moment",
+    "it": "Nessun registro fiscale locale ancora",
+    "el": "Δεν υπάρχουν ακόμη τοπικά φορολογικά αρχεία",
+    "ar": "لا توجد سجلات ضريبية محلية بعد",
+    "pt": "Ainda não há registros fiscais locais"
+  },
+  "Not started": {
+    "es": "Sin iniciar",
+    "fr": "Non commencé",
+    "it": "Non iniziato",
+    "el": "Δεν ξεκίνησε",
+    "ar": "لم يبدأ",
+    "pt": "Não iniciado"
+  },
+  "Not yet": {
+    "es": "Aún no",
+    "fr": "Pas encore",
+    "it": "Non ancora",
+    "el": "Όχι ακόμη",
+    "ar": "ليس بعد",
+    "pt": "Ainda não"
+  },
+  "Open an invoice and choose Prepare country fiscal snapshot.": {
+    "es": "Abre una factura y elige Preparar registro fiscal del país.",
+    "fr": "Ouvrez une facture et choisissez Préparer l’enregistrement fiscal du pays.",
+    "it": "Apri una fattura e scegli Prepara registro fiscale del paese.",
+    "el": "Ανοίξτε ένα τιμολόγιο και επιλέξτε Προετοιμασία φορολογικού αρχείου χώρας.",
+    "ar": "افتح فاتورة واختر إعداد سجل ضريبي للبلد.",
+    "pt": "Abra uma fatura e escolha Preparar registro fiscal do país."
+  },
+  "Production profile": {
+    "es": "Perfil de producción",
+    "fr": "Profil de production",
+    "it": "Profilo di produzione",
+    "el": "Προφίλ παραγωγής",
+    "ar": "ملف الإنتاج",
+    "pt": "Perfil de produção"
+  },
+  "Sandbox / test profile": {
+    "es": "Perfil de pruebas",
+    "fr": "Profil de test",
+    "it": "Profilo di prova",
+    "el": "Δοκιμαστικό προφίλ",
+    "ar": "ملف الاختبار",
+    "pt": "Perfil de teste"
+  },
+  "Sandbox / test": {
+    "es": "Entorno de pruebas",
+    "fr": "Environnement de test",
+    "it": "Ambiente di prova",
+    "el": "Δοκιμαστικό περιβάλλον",
+    "ar": "بيئة الاختبار",
+    "pt": "Ambiente de teste"
+  },
+  "Save the provider profile to begin.": {
+    "es": "Guarda el perfil del proveedor para comenzar.",
+    "fr": "Enregistrez le profil du fournisseur pour commencer.",
+    "it": "Salva il profilo del fornitore per iniziare.",
+    "el": "Αποθηκεύστε το προφίλ του παρόχου για να ξεκινήσετε.",
+    "ar": "احفظ ملف مزوّد الخدمة للبدء.",
+    "pt": "Salve o perfil do provedor para começar."
+  },
+  "Saved": {
+    "es": "Guardado",
+    "fr": "Enregistré",
+    "it": "Salvato",
+    "el": "Αποθηκεύτηκε",
+    "ar": "تم الحفظ",
+    "pt": "Salvo"
+  },
+  "Saved · ready to test": {
+    "es": "Guardado · listo para probar",
+    "fr": "Enregistré · prêt à tester",
+    "it": "Salvato · pronto per il test",
+    "el": "Αποθηκεύτηκε · έτοιμο για έλεγχο",
+    "ar": "محفوظ · جاهز للاختبار",
+    "pt": "Salvo · pronto para testar"
+  },
+  "Saved. Leave blank to keep current value": {
+    "es": "Guardado. Déjalo vacío para conservar el valor actual",
+    "fr": "Enregistré. Laissez vide pour conserver la valeur actuelle",
+    "it": "Salvato. Lascia vuoto per mantenere il valore attuale",
+    "el": "Αποθηκεύτηκε. Αφήστε κενό για να διατηρήσετε την τρέχουσα τιμή",
+    "ar": "محفوظ. اتركه فارغاً للاحتفاظ بالقيمة الحالية",
+    "pt": "Salvo. Deixe em branco para manter o valor atual"
+  },
+  "The clinic keeps its RFC and tax certificates with SAT, then contracts its own PAC or invoicing provider. The PAC gives the clinic the API/account credentials required for its integration. Clinivexa should only ask for fields that the selected provider actually supplies.": {
+    "es": "La clínica mantiene su RFC y certificados fiscales ante el SAT y contrata su propio PAC o proveedor de facturación. El PAC entrega las credenciales de API o cuenta necesarias para la integración. Clinivexa solo debe solicitar los datos que realmente proporciona el proveedor elegido.",
+    "fr": "La clinique conserve son RFC et ses certificats fiscaux auprès du SAT, puis choisit son propre PAC ou fournisseur de facturation. Le PAC fournit les identifiants d’API ou de compte nécessaires à l’intégration. Clinivexa ne doit demander que les données réellement fournies par le prestataire choisi.",
+    "it": "La clinica mantiene il proprio RFC e i certificati fiscali presso il SAT, quindi sceglie il proprio PAC o fornitore di fatturazione. Il PAC fornisce le credenziali API o dell’account necessarie per l’integrazione. Clinivexa deve richiedere solo i dati effettivamente forniti dal gestore scelto.",
+    "el": "Η κλινική διατηρεί το RFC και τα φορολογικά πιστοποιητικά της στο SAT και επιλέγει τον δικό της PAC ή πάροχο τιμολόγησης. Ο PAC παρέχει τα στοιχεία πρόσβασης API ή λογαριασμού που απαιτούνται για τη διασύνδεση. Το Clinivexa ζητά μόνο τα στοιχεία που παρέχει ο επιλεγμένος πάροχος.",
+    "ar": "تحتفظ العيادة برقم RFC وشهاداتها الضريبية لدى SAT، ثم تتعاقد مع PAC أو مزوّد فوترة تختاره. يزوّد PAC العيادة ببيانات الوصول إلى API أو الحساب اللازمة للتكامل. يجب أن يطلب Clinivexa فقط البيانات التي يوفّرها المزوّد المختار فعلياً.",
+    "pt": "A clínica mantém seu RFC e seus certificados fiscais junto ao SAT e contrata seu próprio PAC ou provedor de faturamento. O PAC fornece as credenciais de API ou conta necessárias à integração. O Clinivexa deve solicitar apenas os dados que o provedor escolhido realmente fornece."
+  },
+  "Validated locally": {
+    "es": "Validado localmente",
+    "fr": "Validé localement",
+    "it": "Convalidato localmente",
+    "el": "Ελέγχθηκε τοπικά",
+    "ar": "تم التحقق محلياً",
+    "pt": "Validado localmente"
+  },
+  "add the clinic": {
+    "es": "agrega el identificador fiscal de la clínica",
+    "fr": "ajoutez l’identifiant fiscal de la clinique",
+    "it": "aggiungi l’identificativo fiscale della clinica",
+    "el": "προσθέστε τον φορολογικό αριθμό της κλινικής",
+    "ar": "أضف المعرّف الضريبي للعيادة",
+    "pt": "adicione o identificador fiscal da clínica"
+  },
+  "in Clinic Settings so the provider profile matches the clinic legal identity.": {
+    "es": "en Configuración de la clínica para que el perfil del proveedor coincida con la identidad legal de la clínica.",
+    "fr": "dans les paramètres de la clinique pour que le profil du fournisseur corresponde à l’identité juridique de la clinique.",
+    "it": "nelle impostazioni della clinica affinché il profilo del fornitore corrisponda all’identità legale della clinica.",
+    "el": "στις ρυθμίσεις της κλινικής ώστε το προφίλ του παρόχου να συμφωνεί με τη νομική ταυτότητα της κλινικής.",
+    "ar": "في إعدادات العيادة ليتطابق ملف المزوّد مع الهوية القانونية للعيادة.",
+    "pt": "nas configurações da clínica para que o perfil do provedor corresponda à identidade legal da clínica."
+  },
+  "or to a clinic provider. Real country connectors can be added later on top of this clinic-owned setup.": {
+    "es": "ni a un proveedor de la clínica. Las conexiones reales de cada país podrán añadirse más adelante sobre esta configuración de la clínica.",
+    "fr": "ni auprès d’un fournisseur de la clinique. Les connexions réelles propres à chaque pays pourront être ajoutées plus tard à cette configuration gérée par la clinique.",
+    "it": "né a un fornitore della clinica. Le connessioni effettive per ogni paese potranno essere aggiunte in seguito a questa configurazione della clinica.",
+    "el": "ή σε πάροχο της κλινικής. Οι πραγματικές συνδέσεις κάθε χώρας μπορούν να προστεθούν αργότερα σε αυτή τη διαμόρφωση της κλινικής.",
+    "ar": "أو إلى مزوّد العيادة. يمكن إضافة الربط الفعلي لكل بلد لاحقاً إلى هذا الإعداد الخاص بالعيادة.",
+    "pt": "nem a um provedor da clínica. As conexões reais de cada país poderão ser adicionadas posteriormente a esta configuração da clínica."
+  },
+  "Forms & Consents": {
+    "es": "Formularios y consentimientos",
+    "fr": "Formulaires et consentements",
+    "it": "Moduli e consensi",
+    "el": "Έντυπα και συναινέσεις",
+    "ar": "النماذج والموافقات",
+    "pt": "Formulários e consentimentos"
+  },
+  "Sales & Invoices": {
+    "es": "Ventas y facturas",
+    "fr": "Ventes et factures",
+    "it": "Vendite e fatture",
+    "el": "Πωλήσεις και τιμολόγια",
+    "ar": "المبيعات والفواتير",
+    "pt": "Vendas e faturas"
+  },
+  "Local validation confirms the clinic profile is complete. It does not send invoices to the tax authority.": {
+    "es": "La validación local comprueba que el perfil de la clínica esté completo. No envía facturas a la autoridad fiscal.",
+    "fr": "La validation locale vérifie que le profil de la clinique est complet. Elle n’envoie aucune facture à l’administration fiscale.",
+    "it": "La convalida locale verifica che il profilo della clinica sia completo. Non invia fatture all’autorità fiscale.",
+    "el": "Ο τοπικός έλεγχος επιβεβαιώνει ότι το προφίλ της κλινικής είναι πλήρες. Δεν αποστέλλει τιμολόγια στη φορολογική αρχή.",
+    "ar": "يتحقق الفحص المحلي من اكتمال ملف العيادة. ولا يرسل الفواتير إلى الجهة الضريبية.",
+    "pt": "A validação local verifica se o perfil da clínica está completo. Não envia faturas à autoridade fiscal."
+  }
+}

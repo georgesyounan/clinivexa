@@ -1,0 +1,960 @@
+/*
+ * Clinivexa Dashboard 2026
+ * Authenticated application visual system only.
+ * Loaded after style.css, brand.css and premium.css.
+ */
+
+body.app-body{
+  --cx26-bg:#f4f7fb;
+  --cx26-surface:#ffffff;
+  --cx26-surface-2:#f8faff;
+  --cx26-ink:#14213a;
+  --cx26-copy:#46536a;
+  --cx26-muted:#7b879d;
+  --cx26-border:#e3e9f2;
+  --cx26-border-strong:#d5deeb;
+  --cx26-blue:#3d73f2;
+  --cx26-blue-2:#2e65e7;
+  --cx26-violet:#7058ea;
+  --cx26-navy:#11192d;
+  --cx26-success:#16815d;
+  --cx26-success-soft:#eaf8f2;
+  --cx26-warn:#a86f13;
+  --cx26-warn-soft:#fff6df;
+  --cx26-danger:#b93b4c;
+  --cx26-danger-soft:#fff0f2;
+  --cx26-info:#326fda;
+  --cx26-info-soft:#edf5ff;
+  --cx26-shadow-xs:0 1px 2px rgba(18,31,57,.035);
+  --cx26-shadow-sm:0 8px 24px rgba(24,39,70,.045);
+  --cx26-shadow-md:0 16px 42px rgba(24,39,70,.065);
+  --cx26-shadow-lg:0 28px 80px rgba(24,39,70,.10);
+  --cx26-radius:20px;
+  --cx26-radius-sm:14px;
+  background:
+    radial-gradient(circle at 86% -8%,rgba(88,111,244,.08),transparent 29%),
+    radial-gradient(circle at 40% -12%,rgba(72,137,249,.055),transparent 23%),
+    linear-gradient(180deg,#f8faff 0,#f4f7fb 280px,#f4f7fb 100%);
+  color:var(--cx26-ink);
+  font-size:14px;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+
+/* ---------- App shell ---------- */
+body.app-body .app-shell{grid-template-columns:278px minmax(0,1fr)}
+body.app-body .sidebar{
+  width:278px;
+  padding:18px 13px 14px;
+  background:
+    radial-gradient(circle at 0 0,rgba(64,102,219,.18),transparent 28%),
+    linear-gradient(180deg,#10182d 0%,#11192e 54%,#0e1629 100%);
+  border-right:1px solid rgba(255,255,255,.035);
+  box-shadow:18px 0 55px rgba(11,21,43,.075);
+}
+body.app-body .sidebar .brand{
+  min-height:70px;
+  padding:8px 10px 18px;
+  margin:0 0 10px;
+  border-bottom:1px solid rgba(255,255,255,.07);
+  gap:12px;
+}
+body.app-body .dashboard-brand-mark{
+  display:grid;
+  place-items:center;
+  width:42px;
+  height:42px;
+  border-radius:14px;
+  background:linear-gradient(135deg,rgba(62,116,243,.15),rgba(116,87,237,.18));
+  border:1px solid rgba(139,162,255,.12);
+}
+body.app-body .dashboard-brand-icon{width:34px;height:34px}
+body.app-body .brand-copy b{font-size:18px;letter-spacing:-.035em;font-weight:850}
+body.app-body .brand-copy small{font-size:8.5px;letter-spacing:.13em;color:#8391ad}
+body.app-body .sidebar nav{gap:2px;padding:0 2px 12px;scrollbar-width:thin;scrollbar-color:#34405b transparent}
+body.app-body .sidebar nav::-webkit-scrollbar{width:5px}
+body.app-body .sidebar nav::-webkit-scrollbar-thumb{background:#34405b;border-radius:999px}
+body.app-body .nav-group-label{
+  margin:15px 10px 6px;
+  padding:0;
+  font-size:8px;
+  line-height:1;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  font-weight:900;
+  color:#697690;
+}
+body.app-body .sidebar nav a{
+  position:relative;
+  min-height:42px;
+  padding:9px 10px;
+  border-radius:12px;
+  gap:10px;
+  font-size:12.5px;
+  line-height:1.2;
+  font-weight:720;
+  color:#a8b3c8;
+  transform:none;
+  transition:background .16s,color .16s,box-shadow .16s,transform .16s;
+}
+body.app-body .sidebar nav a>span{
+  width:28px;height:28px;border-radius:9px;
+  background:rgba(255,255,255,.025);
+  color:#8390a9;
+}
+body.app-body .sidebar nav a .ui-icon{width:16px;height:16px}
+body.app-body .sidebar nav a:hover{
+  background:rgba(255,255,255,.055);
+  color:#f5f7ff;
+  transform:translateX(1px);
+}
+body.app-body .sidebar nav a:hover>span{background:rgba(255,255,255,.055);color:#aebcff}
+body.app-body .sidebar nav a.active{
+  background:linear-gradient(135deg,rgba(61,115,242,.20),rgba(112,88,234,.18));
+  color:#fff;
+  box-shadow:inset 0 0 0 1px rgba(138,159,255,.15),0 8px 20px rgba(28,44,100,.10);
+}
+body.app-body .sidebar nav a.active:before{
+  content:"";
+  position:absolute;
+  left:-2px;
+  top:11px;
+  width:3px;
+  height:20px;
+  border-radius:99px;
+  background:linear-gradient(180deg,#66a0ff,#8067f3);
+  box-shadow:0 0 16px rgba(82,125,255,.6);
+}
+body.app-body .sidebar nav a.active>span{
+  background:linear-gradient(135deg,rgba(71,129,255,.20),rgba(129,96,244,.22));
+  color:#dce5ff;
+}
+body.app-body .sidebar-foot{
+  padding:12px 4px 0;
+  gap:9px;
+  border-top:1px solid rgba(255,255,255,.075);
+  background:linear-gradient(180deg,rgba(16,24,45,.86),#0f172b 24%);
+}
+body.app-body .sidebar-user{padding:3px 5px}
+body.app-body .sidebar-user b{font-size:11.5px}
+body.app-body .sidebar-user small{font-size:8.5px;color:#7f8ba3}
+body.app-body .sidebar-signout{
+  min-height:37px;
+  border:1px solid rgba(255,255,255,.07)!important;
+  border-radius:11px!important;
+  background:rgba(255,255,255,.035)!important;
+  font-size:10.5px!important;
+  color:#c6cedd!important;
+}
+body.app-body .sidebar-signout:hover{background:rgba(255,255,255,.075)!important;color:#fff!important}
+body.app-body .sidebar-signout-form{margin:0}
+body.app-body button.sidebar-signout{width:100%;text-align:left;cursor:pointer}
+
+body.app-body main{grid-column:2}
+body.app-body .topbar{
+  height:78px;
+  padding:0 34px;
+  border-bottom:1px solid rgba(218,226,238,.82);
+  background:rgba(249,251,254,.88);
+  backdrop-filter:blur(22px) saturate(150%);
+  box-shadow:0 5px 22px rgba(23,37,66,.025);
+}
+body.app-body .topbar-context{gap:2px}
+body.app-body .topbar-context strong{
+  color:#26344e;
+  font-size:12.5px;
+  font-weight:820;
+  letter-spacing:-.015em;
+}
+body.app-body .topbar-context span{font-size:9.5px;color:#8792a5}
+body.app-body .topbar-actions{gap:9px}
+body.app-body .topbar .icon-btn{width:40px;height:40px}
+body.app-body .topbar .btn.primary{min-height:40px;padding:9px 14px;font-size:11.5px}
+body.app-body .topbar-user{padding:5px 8px 5px 5px;border-radius:13px}
+body.app-body .topbar-user:hover{background:#f0f4f9}
+body.app-body .topbar-user b{font-size:10.5px;color:#32405a}
+body.app-body .topbar-user small{font-size:8px}
+body.app-body .topbar-avatar{
+  width:35px;height:35px;border-radius:11px;
+  background:linear-gradient(135deg,#edf4ff,#eeeaff);
+  border:1px solid #dce4f7;
+  color:#5369d5;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.7);
+}
+body.app-body .content{
+  width:100%;
+  max-width:1660px;
+  margin:0 auto;
+  padding:34px 34px 72px;
+}
+
+/* ---------- 2026 page headers ---------- */
+body.app-body .content>.page-title,
+body.app-body .content>.page-title.dashboard-heading,
+body.app-body .content>.page-title.appointments-heading,
+body.app-body .content>.page-title.saas-heading{
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:24px;
+  margin:0 0 20px;
+  padding:24px 26px;
+  border:1px solid rgba(218,226,239,.92);
+  border-radius:24px;
+  background:
+    radial-gradient(circle at 96% 0,rgba(95,112,247,.08),transparent 31%),
+    linear-gradient(135deg,rgba(255,255,255,.99),rgba(248,250,255,.96));
+  box-shadow:var(--cx26-shadow-sm);
+}
+body.app-body .content>.page-title:after{
+  content:"";
+  position:absolute;
+  right:-72px;
+  top:-112px;
+  width:235px;
+  height:235px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(61,115,242,.09),rgba(112,88,234,.035) 58%,transparent 70%);
+  pointer-events:none;
+}
+body.app-body .content>.page-title>div,
+body.app-body .content>.page-title>.page-actions,
+body.app-body .content>.page-title>.page-title-actions,
+body.app-body .content>.page-title>.btn{position:relative;z-index:1}
+body.app-body .page-title .eyebrow{
+  display:block;
+  margin-bottom:7px;
+  color:#5572d8;
+  font-size:8px;
+  font-weight:900;
+  letter-spacing:.15em;
+}
+body.app-body .page-title h1{
+  margin:0;
+  color:#14213a;
+  font-size:clamp(29px,2.2vw,37px);
+  font-weight:840;
+  line-height:1.04;
+  letter-spacing:-.047em;
+}
+body.app-body .page-title p{
+  max-width:760px;
+  margin:8px 0 0;
+  color:#748197;
+  font-size:12.5px;
+  line-height:1.58;
+}
+body.app-body .page-title-actions,body.app-body .page-actions{gap:8px}
+
+/* ---------- Buttons / inputs ---------- */
+body.app-body .btn{
+  min-height:40px;
+  padding:9px 14px;
+  border:1px solid #dce4ef;
+  border-radius:11px;
+  background:#fff;
+  color:#35445e;
+  font-size:11.5px;
+  font-weight:800;
+  letter-spacing:-.005em;
+  box-shadow:var(--cx26-shadow-xs);
+  transition:transform .15s,border-color .15s,box-shadow .15s,background .15s,color .15s;
+}
+body.app-body .btn:hover{
+  transform:translateY(-1px);
+  border-color:#cbd7e8;
+  background:#fff;
+  box-shadow:0 10px 24px rgba(26,42,75,.08);
+}
+body.app-body .btn.primary{
+  border-color:transparent;
+  background:linear-gradient(135deg,#3c78f2 0%,#665ee8 58%,#7756e7 100%);
+  color:#fff;
+  box-shadow:0 10px 24px rgba(76,92,225,.20),inset 0 1px 0 rgba(255,255,255,.16);
+}
+body.app-body .btn.primary:hover{
+  background:linear-gradient(135deg,#3470e7,#6156df 58%,#704fdc);
+  box-shadow:0 14px 30px rgba(76,92,225,.25);
+}
+body.app-body .btn.small{min-height:34px;padding:7px 10px;border-radius:9px;font-size:10px}
+body.app-body .btn.danger{background:#fff;color:#ad3444;border-color:#f1ced3}
+body.app-body .btn.danger:hover{background:#fff5f6;border-color:#eebbc3}
+body.app-body .icon-btn{
+  border:1px solid #dfe6f0;
+  border-radius:11px;
+  background:#fff;
+  color:#64738c;
+  box-shadow:var(--cx26-shadow-xs);
+}
+body.app-body .icon-btn:hover{color:#4f65ca;border-color:#ccd8e9;background:#fbfcff}
+body.app-body input,body.app-body select,body.app-body textarea{
+  min-height:45px;
+  padding:11px 13px;
+  border:1px solid #d9e2ee;
+  border-radius:11px;
+  background:#fff;
+  color:#26344e;
+  font-size:12.5px;
+  box-shadow:inset 0 1px 0 rgba(18,31,57,.015);
+}
+body.app-body textarea{min-height:112px;line-height:1.5}
+body.app-body input::placeholder,body.app-body textarea::placeholder{color:#a3adbc}
+body.app-body input:focus,body.app-body select:focus,body.app-body textarea:focus{
+  border-color:#84a5f4;
+  box-shadow:0 0 0 4px rgba(71,113,230,.09),0 7px 18px rgba(36,57,103,.04);
+  outline:none;
+}
+body.app-body .form-grid label{
+  gap:7px;
+  color:#45536a;
+  font-size:10.5px;
+  font-weight:820;
+  letter-spacing:.005em;
+}
+body.app-body .form-grid label small{color:#8b96a7;font-size:9px;font-weight:620;line-height:1.45}
+
+/* ---------- Cards ---------- */
+body.app-body .card{
+  border:1px solid var(--cx26-border);
+  border-radius:20px;
+  background:rgba(255,255,255,.98);
+  box-shadow:var(--cx26-shadow-sm);
+}
+body.app-body .card-head{
+  min-height:70px;
+  padding:18px 21px;
+  border-bottom:1px solid #e9eef5;
+  background:linear-gradient(180deg,rgba(255,255,255,.99),rgba(252,253,255,.96));
+}
+body.app-body .card-head h2{
+  margin:0;
+  color:#1b2942;
+  font-size:16px;
+  line-height:1.2;
+  font-weight:820;
+  letter-spacing:-.026em;
+}
+body.app-body .card-head p{
+  margin:5px 0 0;
+  color:#7c899d;
+  font-size:10.5px;
+  line-height:1.48;
+}
+body.app-body .card-kicker{
+  margin-bottom:5px;
+  color:#6578c8;
+  font-size:7.5px;
+  letter-spacing:.14em;
+}
+body.app-body .clinical-section,body.app-body .form-card,body.app-body .action-stack{margin-top:18px}
+body.app-body .form-card{
+  padding:24px 25px;
+  background:linear-gradient(180deg,#fff,#fdfefe);
+}
+body.app-body .form-card>.card-head{margin:-24px -25px 24px;padding:18px 22px}
+body.app-body .form-grid{gap:17px 18px}
+body.app-body .form-actions{
+  margin-top:26px;
+  padding-top:19px;
+  border-top:1px solid #ebeff5;
+}
+body.app-body .danger-zone{
+  margin-top:16px;
+  padding:15px 17px;
+  border:1px solid #f2d7da;
+  border-radius:15px;
+  background:#fffafb;
+}
+
+/* ---------- Generic metrics / KPI ---------- */
+body.app-body .dashboard-kpi-grid{gap:12px;margin-bottom:18px}
+body.app-body .dashboard-kpi{
+  position:relative;
+  min-height:110px;
+  padding:17px 16px 16px;
+  border:1px solid #e1e8f1;
+  border-radius:18px;
+  background:linear-gradient(145deg,#fff,#fafcff);
+  box-shadow:0 10px 28px rgba(24,39,70,.04);
+  overflow:hidden;
+}
+body.app-body .dashboard-kpi:after{
+  content:"";
+  position:absolute;
+  right:-22px;
+  bottom:-32px;
+  width:76px;
+  height:76px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(88,109,238,.07),transparent 70%);
+}
+body.app-body .dashboard-kpi .kpi-icon{
+  width:39px;height:39px;border-radius:12px;
+  background:linear-gradient(135deg,#edf4ff,#f0edff);
+  color:#6071dc;
+}
+body.app-body .dashboard-kpi small{font-size:8.5px;letter-spacing:.065em;color:#7f8b9e}
+body.app-body .dashboard-kpi strong{margin-top:6px;font-size:24px;color:#18243b}
+body.app-body .dashboard-kpi em{margin-top:4px;font-size:8.5px;color:#8a95a7}
+body.app-body .stats-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:11px;
+  margin:0 0 18px;
+}
+body.app-body .stats-grid .stat{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:3px;
+  min-height:102px;
+  padding:16px 17px;
+  border:1px solid #e2e8f1;
+  border-radius:17px;
+  background:linear-gradient(145deg,#fff,#fafcff);
+  box-shadow:0 8px 22px rgba(25,40,73,.035);
+  overflow:hidden;
+}
+body.app-body .stats-grid .stat:before{
+  content:"";position:absolute;right:-18px;top:-23px;width:72px;height:72px;border-radius:50%;background:rgba(76,112,232,.045)
+}
+body.app-body .stats-grid .stat span{width:auto;height:auto;background:none;color:#7d899d;font-size:8.5px;letter-spacing:.07em;text-transform:uppercase;font-weight:900}
+body.app-body .stats-grid .stat strong{order:2;font-size:24px;line-height:1.15;letter-spacing:-.045em;color:#1a2740}
+body.app-body .stats-grid .stat small{order:3;font-size:8.5px;color:#929bad}
+
+/* ---------- Appointments ---------- */
+body.app-body .appointment-overview-strip.appointment-metric-grid{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:10px;
+  margin:0 0 14px;
+}
+body.app-body .appointment-metric{
+  position:relative;
+  display:grid;
+  grid-template-columns:42px minmax(0,1fr);
+  align-items:center;
+  gap:11px;
+  min-height:82px;
+  padding:13px 14px;
+  border:1px solid #e1e8f1;
+  border-radius:17px;
+  background:linear-gradient(145deg,#fff,#fafcff);
+  box-shadow:0 8px 22px rgba(25,40,73,.035);
+  overflow:hidden;
+}
+body.app-body .appointment-metric:after{
+  content:"";
+  position:absolute;
+  width:58px;height:58px;border-radius:50%;right:-20px;bottom:-26px;
+  background:rgba(88,105,220,.045)
+}
+body.app-body .appointment-metric-icon{
+  display:grid;
+  place-items:center;
+  width:42px;height:42px;
+  border-radius:13px;
+  background:#f1f4f9;
+  color:#718099;
+}
+body.app-body .appointment-metric-icon .ui-icon{width:18px;height:18px}
+body.app-body .appointment-metric>div{display:flex;flex-direction:column;min-width:0}
+body.app-body .appointment-metric small{
+  order:1;
+  color:#7e899c;
+  font-size:8.5px;
+  font-weight:900;
+  text-transform:uppercase;
+  letter-spacing:.065em;
+}
+body.app-body .appointment-metric strong{
+  order:2;
+  margin-top:4px;
+  color:#1b2840;
+  font-size:23px;
+  line-height:1;
+  font-weight:850;
+  letter-spacing:-.045em;
+}
+body.app-body .appointment-metric.metric-pending .appointment-metric-icon{background:var(--cx26-warn-soft);color:#b47918}
+body.app-body .appointment-metric.metric-confirmed .appointment-metric-icon{background:var(--cx26-success-soft);color:#1b865f}
+body.app-body .appointment-metric.metric-care .appointment-metric-icon{background:#f0edff;color:#6954db}
+body.app-body .appointment-metric.metric-completed .appointment-metric-icon{background:#eaf7f8;color:#25818a}
+body.app-body .appointment-metric.metric-total .appointment-metric-icon{background:#edf5ff;color:#3971d9}
+body.app-body .schedule-control{
+  min-height:64px;
+  margin-bottom:13px;
+  padding:9px 11px;
+  border:1px solid #e1e8f1;
+  border-radius:17px;
+  background:rgba(255,255,255,.96);
+  box-shadow:var(--cx26-shadow-sm);
+}
+body.app-body .view-tabs{padding:4px;border-radius:11px;background:#f0f3f8}
+body.app-body .view-tabs a{min-width:55px;padding:8px 12px;border-radius:8px;color:#788498;font-size:9.5px}
+body.app-body .view-tabs a.active{background:#fff;color:#3f59ba;box-shadow:0 4px 13px rgba(31,46,84,.08)}
+body.app-body .date-navigation{gap:8px}
+body.app-body .date-navigation strong{min-width:210px;color:#26344e;font-size:11.5px;text-align:center}
+body.app-body .schedule-date-picker input{min-height:38px;max-width:145px;font-size:10px}
+body.app-body .premium-schedule{
+  overflow:hidden;
+  border-radius:20px;
+  box-shadow:var(--cx26-shadow-md);
+}
+body.app-body .premium-schedule-row{
+  position:relative;
+  min-height:76px;
+  padding:14px 17px 14px 20px;
+  border-bottom:1px solid #edf1f6;
+  background:#fff;
+  transition:background .14s,transform .14s;
+}
+body.app-body .premium-schedule-row:before{
+  content:"";
+  position:absolute;
+  left:0;top:12px;bottom:12px;
+  width:3px;border-radius:99px;background:#a1aabb;
+}
+body.app-body .premium-schedule-row.status-pending:before{background:#d69a2e}
+body.app-body .premium-schedule-row.status-confirmed:before{background:#24966c}
+body.app-body .premium-schedule-row.status-arrived:before,
+body.app-body .premium-schedule-row.status-in_consultation:before{background:#765cdd}
+body.app-body .premium-schedule-row.status-completed:before{background:#2b8d96}
+body.app-body .premium-schedule-row.status-cancelled:before,
+body.app-body .premium-schedule-row.status-no_show:before{background:#c54a58}
+body.app-body .premium-schedule-row:hover{background:#fbfcff}
+body.app-body .premium-schedule-row time{font-size:12px;color:#23314a}
+body.app-body .premium-schedule-row time small{font-size:8.5px;color:#909aab}
+body.app-body .premium-schedule-row>div strong{font-size:12px;color:#253149}
+body.app-body .premium-schedule-row>div span{font-size:9.5px;color:#8490a3;margin-top:4px}
+body.app-body .premium-schedule-row .status-form select{min-height:34px;padding:6px 9px;font-size:9.5px}
+body.app-body .schedule-day-divider{
+  padding:12px 18px;
+  background:linear-gradient(90deg,#f5f8fd,#fbfcff);
+  border-bottom:1px solid #e7ecf3;
+}
+body.app-body .schedule-day-divider span{color:#5570d2}
+body.app-body .schedule-day-divider strong{font-size:11px;color:#2d3a51}
+body.app-body .schedule-day-divider em{font-size:8.5px;color:#8d97a7}
+
+/* ---------- Dashboard home ---------- */
+body.app-body .dashboard-main-grid{gap:17px}
+body.app-body .schedule-card,body.app-body .attention-card,body.app-body .quick-card{overflow:hidden}
+body.app-body .premium-timeline{
+  min-height:70px;
+  padding:13px 19px;
+  border-bottom:1px solid #edf1f6;
+}
+body.app-body .premium-timeline time{font-size:11px;color:#26344e}
+body.app-body .premium-timeline time small{font-size:8px}
+body.app-body .premium-timeline>div strong{font-size:11px;color:#28364f}
+body.app-body .premium-timeline>div span{font-size:9px;color:#8792a5}
+body.app-body .attention-list{padding:7px 15px 13px}
+body.app-body .attention-list>a{padding:12px 4px;gap:10px}
+body.app-body .attention-list strong{font-size:10.5px}
+body.app-body .attention-list small{font-size:8.5px}
+body.app-body .quick-action-grid{padding:13px;gap:8px}
+body.app-body .quick-action-grid>a{
+  min-height:58px;
+  padding:10px 11px;
+  border-radius:13px;
+  background:linear-gradient(180deg,#fff,#fbfcff);
+}
+body.app-body .quick-action-grid>a:hover{border-color:#ccd9ec;background:#f8faff;transform:translateY(-1px)}
+body.app-body .setup-guide-card{
+  margin-bottom:18px;
+  padding:20px;
+  border:1px solid #dde5f1;
+  border-radius:20px;
+  background:linear-gradient(135deg,#fff,#f8faff);
+  box-shadow:var(--cx26-shadow-sm);
+}
+body.app-body .setup-guide-steps>a{border-radius:12px;background:#fff;box-shadow:0 4px 14px rgba(25,40,73,.025)}
+
+/* ---------- Directory, cards and lists ---------- */
+body.app-body .directory-summary{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin:-4px 0 12px;
+  color:#818c9e;
+  font-size:9px;
+}
+body.app-body .directory-summary span{
+  display:inline-flex;align-items:center;gap:6px;
+  min-height:29px;padding:5px 9px;
+  border:1px solid #e3e8f0;border-radius:999px;background:#fbfcff
+}
+body.app-body .directory-summary strong{font-size:11px;color:#34425c}
+body.app-body .toolbar{
+  min-height:68px;
+  padding:12px 14px;
+  gap:8px;
+  border-bottom:1px solid #e8edf4;
+  background:linear-gradient(180deg,#fff,#fcfdff);
+}
+body.app-body .search-field{position:relative;min-width:min(390px,100%)}
+body.app-body .search-field .ui-icon{position:absolute;left:13px;top:50%;width:16px;height:16px;transform:translateY(-50%);color:#94a0b3;pointer-events:none}
+body.app-body .search-field input{padding-left:39px;max-width:none}
+body.app-body .patient-directory-card,body.app-body .cards-grid,body.app-body .contract-grid,body.app-body .booking-link-grid{margin-top:0}
+body.app-body .cards-grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+body.app-body .person-card{
+  min-height:92px;
+  padding:16px;
+  border:1px solid #e2e8f1;
+  border-radius:17px;
+  background:linear-gradient(145deg,#fff,#fafcff);
+  box-shadow:0 7px 20px rgba(25,40,73,.03);
+  transition:transform .15s,border-color .15s,box-shadow .15s;
+}
+body.app-body .person-card:hover{transform:translateY(-2px);border-color:#ccd9ea;box-shadow:0 15px 34px rgba(25,40,73,.075)}
+body.app-body .person-card .avatar{width:45px;height:45px;border-radius:13px;font-size:11px}
+body.app-body .person-card strong{font-size:12px;color:#26344e}
+body.app-body .person-card span{font-size:9.5px;color:#6f7c91;margin-top:2px}
+body.app-body .person-card small{font-size:8.5px;color:#9099aa;margin-top:2px}
+body.app-body .contract-grid,body.app-body .booking-link-grid,body.app-body .location-grid{gap:13px}
+body.app-body .contract-card,body.app-body .booking-link-card,body.app-body .location-card,body.app-body .resource-card{
+  border-radius:18px;
+  border-color:#e2e8f1;
+  background:linear-gradient(145deg,#fff,#fbfcff);
+  box-shadow:0 8px 24px rgba(25,40,73,.04);
+}
+body.app-body .contract-card:hover,body.app-body .booking-link-card:hover,body.app-body .location-card:hover,body.app-body .resource-card:hover{border-color:#ccd8ea;box-shadow:0 15px 36px rgba(25,40,73,.075)}
+
+/* ---------- Tables ---------- */
+body.app-body .table-wrap{
+  overflow:auto;
+  border-radius:0 0 20px 20px;
+  scrollbar-width:thin;
+  scrollbar-color:#d5deea transparent;
+}
+body.app-body .card>.table-wrap:first-child{border-radius:20px}
+body.app-body .table-wrap table{min-width:760px}
+body.app-body .table-wrap th{
+  position:sticky;
+  top:0;
+  z-index:2;
+  padding:12px 16px;
+  border-bottom:1px solid #e3e9f2;
+  background:#f7f9fc;
+  color:#78869b;
+  font-size:8.5px;
+  font-weight:900;
+  letter-spacing:.09em;
+}
+body.app-body .table-wrap td{
+  padding:14px 16px;
+  border-bottom:1px solid #edf1f6;
+  color:#3b4961;
+  font-size:11.5px;
+  line-height:1.45;
+}
+body.app-body .table-wrap td small{margin-top:3px;color:#8c97a8;font-size:9px}
+body.app-body .table-wrap td strong{color:#25334c;font-weight:790}
+body.app-body .table-wrap tbody tr{transition:background .14s}
+body.app-body .table-wrap tbody tr:hover{background:#f9fbff}
+body.app-body .patient-cell{gap:10px}
+body.app-body .patient-avatar{width:36px;height:36px;border-radius:11px;font-size:9px}
+body.app-body .patient-cell strong{font-size:11px}
+body.app-body .patient-cell small{font-size:8.5px}
+body.app-body .medical-alert-chip,body.app-body .all-clear-chip{padding:6px 8px;border-radius:9px;font-size:8.5px}
+body.app-body .table-actions{gap:5px!important}
+
+/* ---------- Patient record ---------- */
+body.app-body .patient-record-hero{
+  position:relative;
+  overflow:hidden;
+  display:grid;
+  grid-template-columns:minmax(0,1.1fr) auto;
+  gap:20px;
+  align-items:center;
+  padding:23px 24px;
+  border:1px solid #dfe6f0;
+  border-radius:23px;
+  background:
+    radial-gradient(circle at 96% 0,rgba(92,106,241,.10),transparent 33%),
+    linear-gradient(135deg,#fff,#f8faff);
+  box-shadow:var(--cx26-shadow-md);
+}
+body.app-body .patient-record-main{gap:14px}
+body.app-body .patient-avatar.xl{width:58px;height:58px;border-radius:17px;font-size:14px;box-shadow:0 10px 24px rgba(69,88,190,.10)}
+body.app-body .patient-record-main h1{font-size:29px;letter-spacing:-.045em;color:#17243b}
+body.app-body .patient-record-main p{font-size:10.5px;color:#7c889a}
+body.app-body .patient-record-facts{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+body.app-body .patient-record-facts>span{
+  min-height:68px;
+  padding:11px 13px;
+  border:1px solid #e4eaf2;
+  border-radius:14px;
+  background:rgba(255,255,255,.75)
+}
+body.app-body .patient-record-facts small{font-size:7.5px;color:#8a95a7;text-transform:uppercase;letter-spacing:.07em;font-weight:900}
+body.app-body .patient-record-facts strong{margin-top:4px;font-size:12px;color:#27354e}
+body.app-body .patient-record-actions{display:flex;justify-content:flex-end;gap:7px;flex-wrap:wrap}
+body.app-body .clinical-alert-banner{
+  margin-top:13px;
+  padding:13px 15px;
+  border:1px solid #f0cbd1;
+  border-left:4px solid #c44958;
+  border-radius:14px;
+  background:linear-gradient(90deg,#fff5f6,#fffafa);
+  box-shadow:0 6px 18px rgba(126,44,55,.035)
+}
+body.app-body .clinical-alert-banner strong{font-size:10px;color:#9d3140}
+body.app-body .clinical-alert-banner p{font-size:9.5px;line-height:1.45;color:#6a4750}
+body.app-body .patient-record-nav{
+  top:88px;
+  margin:13px 0 17px;
+  padding:5px;
+  border-radius:13px;
+  background:rgba(255,255,255,.92);
+  box-shadow:0 8px 22px rgba(24,39,70,.05)
+}
+body.app-body .patient-record-nav a{padding:8px 11px;font-size:8.7px}
+body.app-body .clinical-action-link{min-height:62px;padding:12px;border-radius:13px}
+body.app-body .photo-grid{gap:10px;padding:15px}
+body.app-body .photo-grid img{border-radius:13px;box-shadow:0 6px 18px rgba(23,37,66,.05)}
+
+/* ---------- Forms & Intake ---------- */
+body.app-body .form-template-grid{gap:12px}
+body.app-body .form-template-card{
+  border:1px solid #e1e8f1;
+  border-radius:18px;
+  background:linear-gradient(145deg,#fff,#fbfcff);
+  box-shadow:0 8px 22px rgba(25,40,73,.035);
+}
+body.app-body .form-template-card:hover{border-color:#ccd8ea;box-shadow:0 15px 34px rgba(25,40,73,.07)}
+body.app-body .form-template-icon{border-radius:13px}
+body.app-body .form-builder-layout{gap:16px}
+body.app-body .form-builder-field{
+  border-radius:16px!important;
+  box-shadow:0 7px 20px rgba(25,40,73,.03)!important;
+}
+body.app-body .field-drag{width:30px!important;background:#f4f7fb!important}
+body.app-body .settings-checks>label{padding:12px 13px!important;border-radius:13px!important}
+body.app-body .settings-checks span strong{font-size:10.5px}
+body.app-body .settings-checks span small{font-size:8.5px}
+
+/* ---------- Online booking admin ---------- */
+body.app-body .online-booking-info-grid,body.app-body .booking-location-admin-grid{gap:11px}
+body.app-body .online-booking-command,body.app-body .booking-clinic-info-card,body.app-body .booking-rules-card,body.app-body .online-booking-locations-card{
+  border-radius:20px;
+  box-shadow:var(--cx26-shadow-sm);
+}
+body.app-body .booking-availability-stats{
+  gap:8px;
+  padding:14px 17px;
+}
+body.app-body .booking-availability-stats>div{
+  min-height:75px;
+  padding:12px;
+  border:1px solid #e4eaf2;
+  border-radius:14px;
+  background:#fbfcff;
+}
+body.app-body .booking-availability-stats strong{font-size:20px;color:#223049}
+body.app-body .booking-availability-stats span{font-size:8.5px;color:#8994a6}
+body.app-body .booking-window-callout,body.app-body .booking-rule-preview,body.app-body .settings-note{
+  border-radius:14px;
+  border-color:#dce6f3;
+  background:linear-gradient(90deg,#f3f7ff,#faf9ff)
+}
+body.app-body .booking-location-admin{border-radius:16px;border-color:#e2e8f1;background:#fff}
+
+/* ---------- Sales / invoices / financial ---------- */
+body.app-body .checkout-shell,body.app-body .invoice-layout,body.app-body .subscription-edit-layout{gap:17px}
+body.app-body .checkout-card,body.app-body .invoice-items-card,body.app-body .invoice-payment-card{overflow:hidden}
+body.app-body .service-line{
+  padding:12px;
+  border:1px solid #e4eaf2;
+  border-radius:13px;
+  background:#fbfcff
+}
+body.app-body .invoice-summary{
+  margin:12px 16px 16px;
+  padding:14px 15px;
+  border:1px solid #e4eaf2;
+  border-radius:14px;
+  background:#f9fbfe
+}
+body.app-body .invoice-summary p{font-size:10px}
+body.app-body .invoice-summary .total{padding-top:9px;border-top:1px solid #e4eaf2}
+body.app-body .invoice-summary .total strong{font-size:15px;color:#1e2d46}
+body.app-body .multi-currency-total,body.app-body .currency-total{
+  border-radius:16px;
+  border-color:#e2e8f1;
+  box-shadow:0 7px 20px rgba(25,40,73,.03)
+}
+
+/* ---------- Settings / subscription / SaaS ---------- */
+body.app-body .settings-sections{gap:17px}
+body.app-body .account-profile,body.app-body .subscription-card,body.app-body .subscription-onboarding-card,body.app-body .stripe-platform-card,body.app-body .subscription-separation-card{
+  border-radius:20px;
+  box-shadow:var(--cx26-shadow-sm)
+}
+body.app-body .account-avatar,body.app-body .subscription-avatar{box-shadow:0 10px 26px rgba(71,91,199,.10)}
+body.app-body .saas-kpis{gap:12px}
+body.app-body .platform-summary,body.app-body .plan-card,body.app-body .subscription-summary{
+  border-radius:18px;
+  border-color:#e2e8f1;
+  box-shadow:0 8px 22px rgba(25,40,73,.035)
+}
+body.app-body .plan-card:hover,body.app-body .subscription-summary:hover{border-color:#ccd8ea;box-shadow:0 15px 34px rgba(25,40,73,.07)}
+
+/* ---------- Schedules / rooms / services ---------- */
+body.app-body .schedule-filter-card,body.app-body .schedule-grid,body.app-body .schedule-week-summary{border-radius:19px;box-shadow:var(--cx26-shadow-sm)}
+body.app-body .modern-day-row{border-radius:13px;background:#fbfcff;border-color:#e4eaf2}
+body.app-body .resource-card,body.app-body .service-catalog-card{transition:transform .15s,border-color .15s,box-shadow .15s}
+body.app-body .resource-card:hover,body.app-body .service-catalog-card:hover{transform:translateY(-2px)}
+body.app-body .service-catalog-card{border-radius:19px;box-shadow:0 8px 22px rgba(25,40,73,.035)}
+body.app-body .service-symbol,body.app-body .resource-icon,body.app-body .location-icon{box-shadow:inset 0 1px 0 rgba(255,255,255,.65)}
+
+/* ---------- Badges / alerts / notifications ---------- */
+body.app-body .badge{
+  min-height:25px;
+  padding:5px 8px;
+  border-radius:999px;
+  font-size:8.5px;
+  font-weight:850;
+  letter-spacing:.015em;
+}
+body.app-body .alert{
+  padding:12px 14px;
+  border-radius:13px;
+  font-size:10.5px;
+  line-height:1.48;
+  box-shadow:0 5px 15px rgba(25,40,73,.025)
+}
+body.app-body .notification-list{gap:9px}
+body.app-body .notification-card{
+  min-height:70px;
+  border-radius:15px;
+  border-color:#e2e8f1;
+  background:#fff;
+  box-shadow:0 6px 18px rgba(25,40,73,.03)
+}
+body.app-body .notification-card:hover{border-color:#ccd8ea;background:#fbfcff}
+
+/* ---------- Empty states ---------- */
+body.app-body .premium-empty,body.app-body .empty-state{
+  padding:54px 28px;
+}
+body.app-body .premium-empty>span,body.app-body .empty-state>span{
+  width:54px;height:54px;border-radius:17px;
+  background:linear-gradient(135deg,#edf5ff,#f0edff);
+  color:#6475dc;
+  box-shadow:0 8px 22px rgba(70,88,189,.08)
+}
+body.app-body .premium-empty strong,body.app-body .empty-state strong{margin-top:3px;font-size:13px;color:#26344e}
+body.app-body .premium-empty p,body.app-body .empty-state p{max-width:390px;font-size:9.5px;line-height:1.55;color:#8994a6}
+
+/* ---------- Subtle motion ---------- */
+@media (prefers-reduced-motion:no-preference){
+  body.app-body .content>.page-title,
+  body.app-body .dashboard-kpi,
+  body.app-body .appointment-metric,
+  body.app-body .card{animation:cx26-rise .28s ease both}
+  body.app-body .dashboard-kpi:nth-child(2),body.app-body .appointment-metric:nth-child(2){animation-delay:.025s}
+  body.app-body .dashboard-kpi:nth-child(3),body.app-body .appointment-metric:nth-child(3){animation-delay:.05s}
+  body.app-body .dashboard-kpi:nth-child(4),body.app-body .appointment-metric:nth-child(4){animation-delay:.075s}
+  body.app-body .dashboard-kpi:nth-child(5),body.app-body .appointment-metric:nth-child(5){animation-delay:.10s}
+  @keyframes cx26-rise{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:none}}
+}
+
+/* ---------- Responsive ---------- */
+@media(max-width:1280px){
+  body.app-body .app-shell{grid-template-columns:258px minmax(0,1fr)}
+  body.app-body .sidebar{width:258px}
+  body.app-body .content{padding:28px 25px 62px}
+  body.app-body .appointment-overview-strip.appointment-metric-grid{grid-template-columns:repeat(5,minmax(125px,1fr));overflow-x:auto;padding-bottom:3px}
+  body.app-body .appointment-metric{min-width:125px}
+  body.app-body .dashboard-kpi-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+@media(max-width:1000px){
+  body.app-body .content{padding:24px 20px 56px}
+  body.app-body .content>.page-title{padding:21px 22px;border-radius:21px}
+  body.app-body .patient-record-hero{grid-template-columns:1fr}
+  body.app-body .patient-record-actions{justify-content:flex-start}
+  body.app-body .patient-record-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.app-body .appointment-overview-strip.appointment-metric-grid{grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible}
+  body.app-body .appointment-metric:nth-child(4),body.app-body .appointment-metric:nth-child(5){grid-column:auto}
+}
+
+@media(max-width:760px){
+  body.app-body .app-shell{display:block}
+  body.app-body .sidebar{width:min(86vw,292px);padding-top:max(14px,env(safe-area-inset-top))}
+  body.app-body .topbar{height:66px;padding:0 13px;gap:8px}
+  body.app-body .mobile-dashboard-logo img{width:29px;height:29px}
+  body.app-body .topbar-context{display:none}
+  body.app-body .topbar-actions{margin-left:auto;gap:6px}
+  body.app-body .topbar-user>span:last-child{display:none}
+  body.app-body .topbar-user{padding:3px}
+  body.app-body .topbar .icon-btn{width:36px;height:36px}
+  body.app-body .topbar .btn.primary{min-height:36px;max-width:138px;padding:7px 10px;font-size:9.5px}
+  body.app-body .content{padding:17px 11px 48px}
+  body.app-body .content>.page-title{
+    flex-direction:column;
+    align-items:stretch;
+    gap:14px;
+    padding:18px;
+    border-radius:18px;
+    margin-bottom:13px;
+  }
+  body.app-body .page-title h1{font-size:27px}
+  body.app-body .page-title p{font-size:10.5px;margin-top:6px}
+  body.app-body .page-title-actions,body.app-body .page-actions{justify-content:flex-start;width:100%}
+  body.app-body .page-title-actions .btn,body.app-body .page-actions .btn,body.app-body .page-title>.btn{flex:1 1 auto}
+  body.app-body .appointment-overview-strip.appointment-metric-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  body.app-body .appointment-metric{min-width:0;min-height:70px;grid-template-columns:35px 1fr;padding:10px}
+  body.app-body .appointment-metric:last-child{grid-column:1/-1}
+  body.app-body .appointment-metric-icon{width:35px;height:35px;border-radius:11px}
+  body.app-body .appointment-metric strong{font-size:19px}
+  body.app-body .schedule-control{grid-template-columns:1fr;gap:8px;padding:9px}
+  body.app-body .date-navigation strong{min-width:135px;font-size:9.5px}
+  body.app-body .schedule-date-picker input{max-width:175px}
+  body.app-body .dashboard-kpi-grid{grid-template-columns:1fr 1fr;gap:8px}
+  body.app-body .dashboard-kpi{min-height:88px;padding:12px 11px}
+  body.app-body .dashboard-kpi .kpi-icon{width:34px;height:34px}
+  body.app-body .dashboard-kpi strong{font-size:19px}
+  body.app-body .dashboard-kpi em{display:none}
+  body.app-body .card{border-radius:17px}
+  body.app-body .card-head{min-height:62px;padding:15px 16px}
+  body.app-body .card-head h2{font-size:14px}
+  body.app-body .form-card{padding:17px 15px}
+  body.app-body .form-card>.card-head{margin:-17px -15px 17px;padding:15px}
+  body.app-body .form-grid{grid-template-columns:1fr;gap:13px}
+  body.app-body .form-grid label.wide{grid-column:auto}
+  body.app-body input,body.app-body select,body.app-body textarea{font-size:16px;min-height:47px}
+  body.app-body .toolbar{padding:10px;flex-wrap:wrap}
+  body.app-body .search-field{min-width:100%;width:100%}
+  body.app-body .toolbar .btn{flex:1 1 auto}
+  body.app-body .table-wrap th{padding:10px 12px}
+  body.app-body .table-wrap td{padding:12px;font-size:10.5px}
+  body.app-body .patient-record-hero{padding:18px 16px;border-radius:18px}
+  body.app-body .patient-record-main h1{font-size:24px}
+  body.app-body .patient-record-facts{grid-template-columns:1fr 1fr}
+  body.app-body .patient-record-actions .btn{flex:1 1 auto}
+  body.app-body .patient-record-nav{top:72px}
+  body.app-body .cards-grid{grid-template-columns:1fr}
+  body.app-body .stats-grid{grid-template-columns:1fr 1fr}
+}
+
+@media(max-width:430px){
+  body.app-body .content{padding-left:9px;padding-right:9px}
+  body.app-body .appointment-overview-strip.appointment-metric-grid{grid-template-columns:1fr 1fr}
+  body.app-body .appointment-metric{grid-template-columns:32px 1fr}
+  body.app-body .appointment-metric-icon{width:32px;height:32px}
+  body.app-body .dashboard-kpi-grid{grid-template-columns:1fr 1fr}
+  body.app-body .stats-grid{grid-template-columns:1fr}
+  body.app-body .patient-record-facts{grid-template-columns:1fr 1fr}
+}
+
+/* RTL safeguards */
+html[dir="rtl"] body.app-body .sidebar nav a.active:before{left:auto;right:-2px}
+html[dir="rtl"] body.app-body .search-field .ui-icon{left:auto;right:13px}
+html[dir="rtl"] body.app-body .search-field input{padding-left:13px;padding-right:39px}
+html[dir="rtl"] body.app-body .premium-schedule-row:before{left:auto;right:0}

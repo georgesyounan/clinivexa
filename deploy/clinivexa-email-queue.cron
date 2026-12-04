@@ -1,0 +1,1 @@
+* * * * * www-data /usr/bin/php /var/www/clinivexa/tools/process_email_queue.php 25 >/dev/null 2>>/var/www/clinivexa/app/storage/email-queue-cron-error.log

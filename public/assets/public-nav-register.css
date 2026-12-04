@@ -1,0 +1,22 @@
+/* Clinivexa 5.7 — public header Register CTA only. Dashboard is intentionally unaffected. */
+body.marketing-body .marketing-nav .marketing-actions > a.btn.marketing-register{
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  background:#6f52e5 !important;
+  background-image:linear-gradient(135deg,#7b5cf2 0%,#5b3fd2 100%) !important;
+  color:#fff !important;
+  border:1px solid #6f52e5 !important;
+  box-shadow:0 10px 24px rgba(91,63,210,.22) !important;
+  text-decoration:none !important;
+}
+body.marketing-body .marketing-nav .marketing-actions > a.btn.marketing-register:visited{
+  color:#fff !important;
+}
+body.marketing-body .marketing-nav .marketing-actions > a.btn.marketing-register:hover,
+body.marketing-body .marketing-nav .marketing-actions > a.btn.marketing-register:focus-visible{
+  background:#6042d5 !important;
+  background-image:linear-gradient(135deg,#6e4fea 0%,#4f35bd 100%) !important;
+  color:#fff !important;
+  border-color:#6042d5 !important;
+}

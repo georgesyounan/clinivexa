@@ -1,0 +1,261 @@
+/* Keep the existing public Login link visible in the responsive header. */
+body.marketing-body .marketing-nav .marketing-actions .marketing-login{display:inline-flex!important;align-items:center;justify-content:center;visibility:visible!important;opacity:1!important}
+@media(max-width:1280px){body.marketing-body .marketing-nav .marketing-actions .marketing-login{display:inline-flex!important;min-height:40px;padding:8px 10px;font-size:11px;white-space:nowrap}}
+@media(max-width:560px){body.marketing-body .marketing-nav .marketing-actions .marketing-login{min-height:37px;padding:7px 9px;font-size:10px}body.marketing-body .marketing-nav .marketing-actions .marketing-register{display:none!important}}
+
+/* Clinivexa editorial refresh — scoped to the public home page */
+.marketing-body .marketing-main.cx-v5 {
+  --cx-paper: #f5f3ec;
+  --cx-paper-deep: #eeede4;
+  --cx-ink: #242c29;
+  --cx-muted: #626c66;
+  --cx-green: #426a59;
+  --cx-line: #dcded5;
+  color: var(--cx-ink);
+  background: #fff;
+  font-family: "Aptos", "Segoe UI", sans-serif;
+}
+
+.marketing-body .marketing-nav {
+  background: rgba(255, 255, 255, .97) !important;
+  border-bottom: 1px solid var(--cx-line) !important;
+  box-shadow: none !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-hero {
+  color: var(--cx-ink) !important;
+  background: var(--cx-paper) !important;
+  padding-block: clamp(3.5rem, 7vw, 6.5rem) !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-hero::before,
+.marketing-body .marketing-main.cx-v5 .saas-hero::after {
+  content: none !important;
+  display: none !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-hero-grid {
+  width: min(100% - 48px, 1280px);
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(2.5rem, 5vw, 5.5rem);
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-copy {
+  max-width: 590px;
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-eyebrow,
+.marketing-body .marketing-main.cx-v5 .v5-label,
+.marketing-body .marketing-main.cx-v5 .v5-index {
+  color: var(--cx-green) !important;
+  letter-spacing: .12em !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-copy h1,
+.marketing-body .marketing-main.cx-v5 .v5-section h2,
+.marketing-body .marketing-main.cx-v5 .v5-close h2 {
+  color: var(--cx-ink) !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-weight: 500 !important;
+  letter-spacing: -.045em !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-copy h1 {
+  max-width: 11ch;
+  font-size: clamp(3.2rem, 5.6vw, 5.5rem) !important;
+  line-height: 1.01 !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-copy h1 em {
+  color: var(--cx-green) !important;
+  background: none !important;
+  -webkit-text-fill-color: currentColor !important;
+  font-style: italic;
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-copy > p {
+  max-width: 49ch;
+  color: var(--cx-muted) !important;
+  font-size: 1.08rem !important;
+  line-height: 1.75 !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-btn-primary {
+  color: #fff !important;
+  background: var(--cx-green) !important;
+  border: 1px solid var(--cx-green) !important;
+  border-radius: 7px !important;
+  box-shadow: none !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-btn-primary:hover {
+  background: #315445 !important;
+  border-color: #315445 !important;
+  transform: translateY(-1px);
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-demo-link {
+  color: var(--cx-ink) !important;
+  text-decoration: underline;
+  text-decoration-color: #aeb8ad;
+  text-underline-offset: 4px;
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-assurance {
+  border-top: 1px solid var(--cx-line) !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-product-stage {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-product-label {
+  color: var(--cx-muted) !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-app-window {
+  overflow: hidden;
+  color: var(--cx-ink) !important;
+  background: #fff !important;
+  border: 1px solid #d8ddd5 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 18px 48px rgba(36, 44, 41, .12) !important;
+  transform: none !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-app-sidebar {
+  background: #f8f7f2 !important;
+  border-right: 1px solid var(--cx-line) !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .saas-app-sidebar nav a.selected {
+  color: var(--cx-green) !important;
+  background: #e9eee8 !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .v5-capability-strip {
+  color: var(--cx-muted) !important;
+  background: #fff !important;
+  border-block: 1px solid var(--cx-line) !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .v5-section {
+  padding-block: clamp(4rem, 7vw, 6.5rem) !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .v5-tour,
+.marketing-body .marketing-main.cx-v5 .v5-regions,
+.marketing-body .marketing-main.cx-v5 .v5-faq {
+  background: var(--cx-paper) !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .v5-people,
+.marketing-body .marketing-main.cx-v5 .v5-pricing {
+  background: #fff !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .v5-section h2 {
+  font-size: clamp(2.3rem, 4vw, 3.8rem) !important;
+  line-height: 1.08 !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .v5-section p {
+  color: var(--cx-muted);
+  line-height: 1.7;
+}
+
+.marketing-body .marketing-main.cx-v5 .v5-tour-shell,
+.marketing-body .marketing-main.cx-v5 .v5-people-grid > *,
+.marketing-body .marketing-main.cx-v5 .v5-region-cards > *,
+.marketing-body .marketing-main.cx-v5 .ce-plan {
+  background: #fff !important;
+  border: 1px solid var(--cx-line) !important;
+  border-radius: 9px !important;
+  box-shadow: none !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .ce-plan.featured {
+  border: 2px solid var(--cx-green) !important;
+  box-shadow: 0 10px 28px rgba(36, 44, 41, .07) !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .v5-btn,
+.marketing-body .marketing-main.cx-v5 .ce-plan .cx-plan-cta {
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .v5-close {
+  color: #fff !important;
+  background: #263b34 !important;
+}
+
+.marketing-body .marketing-main.cx-v5 .v5-close h2,
+.marketing-body .marketing-main.cx-v5 .v5-close p {
+  color: #fff !important;
+}
+
+.marketing-body .marketing-main.cx-v5 :focus-visible {
+  outline: 3px solid #8aa997 !important;
+  outline-offset: 3px !important;
+}
+
+@media (max-width: 900px) {
+  .marketing-body .marketing-main.cx-v5 .saas-hero-grid {
+    width: min(100% - 32px, 680px);
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .marketing-body .marketing-main.cx-v5 .saas-copy h1 {
+    max-width: 13ch;
+    font-size: clamp(2.8rem, 12vw, 4.4rem) !important;
+  }
+
+  .marketing-body .marketing-main.cx-v5 .saas-product-stage {
+    width: 100%;
+    overflow: hidden;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marketing-body .marketing-main.cx-v5 *,
+  .marketing-body .marketing-main.cx-v5 *::before,
+  .marketing-body .marketing-main.cx-v5 *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* Larger, readable text across the public marketing pages */
+body.marketing-body :where(
+  small,
+  .saas-eyebrow,
+  .v5-label,
+  .v5-index,
+  .saas-product-label,
+  .saas-clinic-label,
+  .v5-plan-demo,
+  .v5-trial-note,
+  .ce-region-note,
+  footer a,
+  footer p
+) {
+  font-size: max(16px, 1em) !important;
+  line-height: 1.55 !important;
+}
+
+body.marketing-body .marketing-main.cx-v5 :where(p, li) {
+  font-size: max(17px, 1em) !important;
+  line-height: 1.7 !important;
+}
+
+body.marketing-body .marketing-main.cx-v5 :where(button, a) {
+  font-size: max(16px, 1em) !important;
+  line-height: 1.5 !important;
+}

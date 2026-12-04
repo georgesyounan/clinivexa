@@ -1,0 +1,626 @@
+{
+  "Create": {
+    "es": "Crear",
+    "fr": "Créer",
+    "it": "Crea",
+    "el": "Δημιουργία",
+    "ar": "إنشاء",
+    "pt": "Criar"
+  },
+  "New clinic": {
+    "es": "Nueva clínica",
+    "fr": "Nouvelle clinique",
+    "it": "Nuova clinica",
+    "el": "Νέα κλινική",
+    "ar": "عيادة جديدة",
+    "pt": "Nova clínica"
+  },
+  "New plan": {
+    "es": "Nuevo plan",
+    "fr": "Nouvelle offre",
+    "it": "Nuovo piano",
+    "el": "Νέο πλάνο",
+    "ar": "خطة جديدة",
+    "pt": "Novo plano"
+  },
+  "Send a form": {
+    "es": "Enviar formulario",
+    "fr": "Envoyer un formulaire",
+    "it": "Invia un modulo",
+    "el": "Αποστολή φόρμας",
+    "ar": "إرسال نموذج",
+    "pt": "Enviar formulário"
+  },
+  "Patient details": {
+    "es": "Datos del paciente",
+    "fr": "Informations du patient",
+    "it": "Dati del paziente",
+    "el": "Στοιχεία ασθενούς",
+    "ar": "بيانات المريض",
+    "pt": "Dados do paciente"
+  },
+  "Patient record": {
+    "es": "Expediente del paciente",
+    "fr": "Dossier patient",
+    "it": "Cartella del paziente",
+    "el": "Φάκελος ασθενούς",
+    "ar": "ملف المريض",
+    "pt": "Prontuário do paciente"
+  },
+  "Appointment details": {
+    "es": "Detalles de la cita",
+    "fr": "Détails du rendez-vous",
+    "it": "Dettagli appuntamento",
+    "el": "Στοιχεία ραντεβού",
+    "ar": "تفاصيل الموعد",
+    "pt": "Detalhes da consulta"
+  },
+  "Consultation details": {
+    "es": "Detalles de la consulta",
+    "fr": "Détails de la consultation",
+    "it": "Dettagli della visita",
+    "el": "Στοιχεία επίσκεψης",
+    "ar": "تفاصيل الاستشارة",
+    "pt": "Detalhes do atendimento"
+  },
+  "Patient consent": {
+    "es": "Consentimiento del paciente",
+    "fr": "Consentement du patient",
+    "it": "Consenso del paziente",
+    "el": "Συναίνεση ασθενούς",
+    "ar": "موافقة المريض",
+    "pt": "Consentimento do paciente"
+  },
+  "Booking link details": {
+    "es": "Detalles del enlace de reserva",
+    "fr": "Détails du lien de réservation",
+    "it": "Dettagli link di prenotazione",
+    "el": "Στοιχεία συνδέσμου κράτησης",
+    "ar": "تفاصيل رابط الحجز",
+    "pt": "Detalhes do link de agendamento"
+  },
+  "Contract details": {
+    "es": "Detalles del contrato",
+    "fr": "Détails du contrat",
+    "it": "Dettagli del contratto",
+    "el": "Στοιχεία σύμβασης",
+    "ar": "تفاصيل العقد",
+    "pt": "Detalhes do contrato"
+  },
+  "Contract activity": {
+    "es": "Actividad del contrato",
+    "fr": "Activité du contrat",
+    "it": "Attività del contratto",
+    "el": "Δραστηριότητα σύμβασης",
+    "ar": "نشاط العقد",
+    "pt": "Atividade do contrato"
+  },
+  "Form template": {
+    "es": "Plantilla de formulario",
+    "fr": "Modèle de formulaire",
+    "it": "Modello di modulo",
+    "el": "Πρότυπο φόρμας",
+    "ar": "قالب النموذج",
+    "pt": "Modelo de formulário"
+  },
+  "Form response": {
+    "es": "Respuesta del formulario",
+    "fr": "Réponse au formulaire",
+    "it": "Risposta al modulo",
+    "el": "Απάντηση φόρμας",
+    "ar": "إجابة النموذج",
+    "pt": "Resposta do formulário"
+  },
+  "Professional details": {
+    "es": "Datos del profesional",
+    "fr": "Informations du professionnel",
+    "it": "Dati del professionista",
+    "el": "Στοιχεία επαγγελματία",
+    "ar": "بيانات المختص",
+    "pt": "Dados do profissional"
+  },
+  "Service details": {
+    "es": "Detalles del servicio",
+    "fr": "Détails du service",
+    "it": "Dettagli del servizio",
+    "el": "Στοιχεία υπηρεσίας",
+    "ar": "تفاصيل الخدمة",
+    "pt": "Detalhes do serviço"
+  },
+  "Location details": {
+    "es": "Datos de la sede",
+    "fr": "Informations du site",
+    "it": "Dettagli della sede",
+    "el": "Στοιχεία τοποθεσίας",
+    "ar": "تفاصيل الفرع",
+    "pt": "Dados da unidade"
+  },
+  "Room details": {
+    "es": "Detalles de la sala",
+    "fr": "Détails de la salle",
+    "it": "Dettagli della sala",
+    "el": "Στοιχεία αίθουσας",
+    "ar": "تفاصيل الغرفة",
+    "pt": "Detalhes da sala"
+  },
+  "Invoice details": {
+    "es": "Detalles de la factura",
+    "fr": "Détails de la facture",
+    "it": "Dettagli della fattura",
+    "el": "Στοιχεία τιμολογίου",
+    "ar": "تفاصيل الفاتورة",
+    "pt": "Detalhes da fatura"
+  },
+  "User details": {
+    "es": "Datos del usuario",
+    "fr": "Informations de l’utilisateur",
+    "it": "Dati dell’utente",
+    "el": "Στοιχεία χρήστη",
+    "ar": "بيانات المستخدم",
+    "pt": "Dados do usuário"
+  },
+  "Clinic details": {
+    "es": "Datos de la clínica",
+    "fr": "Informations de la clinique",
+    "it": "Dati della clinica",
+    "el": "Στοιχεία κλινικής",
+    "ar": "بيانات العيادة",
+    "pt": "Dados da clínica"
+  },
+  "Plan details": {
+    "es": "Detalles del plan",
+    "fr": "Détails de l’offre",
+    "it": "Dettagli del piano",
+    "el": "Στοιχεία πλάνου",
+    "ar": "تفاصيل الخطة",
+    "pt": "Detalhes do plano"
+  },
+  "Subscription details": {
+    "es": "Detalles de la suscripción",
+    "fr": "Détails de l’abonnement",
+    "it": "Dettagli dell’abbonamento",
+    "el": "Στοιχεία συνδρομής",
+    "ar": "تفاصيل الاشتراك",
+    "pt": "Detalhes da assinatura"
+  },
+  "Page not found": {
+    "es": "Página no encontrada",
+    "fr": "Page introuvable",
+    "it": "Pagina non trovata",
+    "el": "Η σελίδα δεν βρέθηκε",
+    "ar": "الصفحة غير موجودة",
+    "pt": "Página não encontrada"
+  },
+  "Use the menu to continue, or return to your overview.": {
+    "es": "Usa el menú para continuar o vuelve al panel principal.",
+    "fr": "Utilisez le menu pour continuer ou revenez à votre aperçu.",
+    "it": "Usa il menu per continuare o torna alla panoramica.",
+    "el": "Χρησιμοποιήστε το μενού ή επιστρέψτε στην επισκόπηση.",
+    "ar": "استخدم القائمة للمتابعة أو عُد إلى النظرة العامة.",
+    "pt": "Use o menu para continuar ou volte à visão geral."
+  },
+  "Breadcrumb": {
+    "es": "Ruta de navegación",
+    "fr": "Fil d’Ariane",
+    "it": "Percorso di navigazione",
+    "el": "Διαδρομή πλοήγησης",
+    "ar": "مسار التنقل",
+    "pt": "Caminho de navegação"
+  },
+  "Your tools": {
+    "es": "Tus herramientas",
+    "fr": "Vos outils",
+    "it": "I tuoi strumenti",
+    "el": "Τα εργαλεία σας",
+    "ar": "أدواتك",
+    "pt": "Suas ferramentas"
+  },
+  "Open the part of the clinic you need to work on.": {
+    "es": "Abre la sección de la clínica en la que necesitas trabajar.",
+    "fr": "Ouvrez la section de la clinique dont vous avez besoin.",
+    "it": "Apri la sezione della clinica su cui devi lavorare.",
+    "el": "Ανοίξτε την ενότητα της κλινικής που χρειάζεστε.",
+    "ar": "افتح قسم العيادة الذي تحتاج إلى العمل عليه.",
+    "pt": "Abra a seção da clínica em que precisa trabalhar."
+  },
+  "Your team, your locations and every patient’s next step.": {
+    "es": "Tu equipo, tus sedes y el siguiente paso de cada paciente.",
+    "fr": "Votre équipe, vos sites et la prochaine étape de chaque patient.",
+    "it": "Il tuo team, le tue sedi e il prossimo passo di ogni paziente.",
+    "el": "Η ομάδα σας, οι τοποθεσίες σας και το επόμενο βήμα κάθε ασθενούς.",
+    "ar": "فريقك وفروعك والخطوة التالية لكل مريض.",
+    "pt": "Sua equipe, suas unidades e o próximo passo de cada paciente."
+  },
+  "Calendar view": {
+    "es": "Vista del calendario",
+    "fr": "Vue du calendrier",
+    "it": "Vista calendario",
+    "el": "Προβολή ημερολογίου",
+    "ar": "عرض التقويم",
+    "pt": "Visualização do calendário"
+  },
+  "Go": {
+    "es": "Ir",
+    "fr": "Afficher",
+    "it": "Vai",
+    "el": "Μετάβαση",
+    "ar": "انتقال",
+    "pt": "Ir"
+  },
+  "Filter appointments": {
+    "es": "Filtrar citas",
+    "fr": "Filtrer les rendez-vous",
+    "it": "Filtra appuntamenti",
+    "el": "Φιλτράρισμα ραντεβού",
+    "ar": "تصفية المواعيد",
+    "pt": "Filtrar agendamentos"
+  },
+  "Search appointments": {
+    "es": "Buscar citas",
+    "fr": "Rechercher des rendez-vous",
+    "it": "Cerca appuntamenti",
+    "el": "Αναζήτηση ραντεβού",
+    "ar": "البحث عن المواعيد",
+    "pt": "Buscar agendamentos"
+  },
+  "Patient, service or professional": {
+    "es": "Paciente, servicio o profesional",
+    "fr": "Patient, service ou professionnel",
+    "it": "Paziente, servizio o professionista",
+    "el": "Ασθενής, υπηρεσία ή επαγγελματίας",
+    "ar": "المريض أو الخدمة أو المختص",
+    "pt": "Paciente, serviço ou profissional"
+  },
+  "All professionals": {
+    "es": "Todos los profesionales",
+    "fr": "Tous les professionnels",
+    "it": "Tutti i professionisti",
+    "el": "Όλοι οι επαγγελματίες",
+    "ar": "جميع المختصين",
+    "pt": "Todos os profissionais"
+  },
+  "All locations": {
+    "es": "Todas las sedes",
+    "fr": "Tous les sites",
+    "it": "Tutte le sedi",
+    "el": "Όλες οι τοποθεσίες",
+    "ar": "جميع الفروع",
+    "pt": "Todas as unidades"
+  },
+  "All statuses": {
+    "es": "Todos los estados",
+    "fr": "Tous les statuts",
+    "it": "Tutti gli stati",
+    "el": "Όλες οι καταστάσεις",
+    "ar": "جميع الحالات",
+    "pt": "Todos os status"
+  },
+  "Apply filters": {
+    "es": "Aplicar filtros",
+    "fr": "Appliquer les filtres",
+    "it": "Applica filtri",
+    "el": "Εφαρμογή φίλτρων",
+    "ar": "تطبيق عوامل التصفية",
+    "pt": "Aplicar filtros"
+  },
+  "Clear filters": {
+    "es": "Borrar filtros",
+    "fr": "Effacer les filtres",
+    "it": "Cancella filtri",
+    "el": "Εκκαθάριση φίλτρων",
+    "ar": "مسح عوامل التصفية",
+    "pt": "Limpar filtros"
+  },
+  "matching appointments. Summary counts reflect these filters.": {
+    "es": "citas coincidentes. Los totales reflejan estos filtros.",
+    "fr": "rendez-vous correspondants. Les totaux tiennent compte de ces filtres.",
+    "it": "appuntamenti corrispondenti. I totali riflettono questi filtri.",
+    "el": "αντίστοιχα ραντεβού. Τα σύνολα λαμβάνουν υπόψη τα φίλτρα.",
+    "ar": "مواعيد مطابقة. تعكس الأعداد عوامل التصفية هذه.",
+    "pt": "agendamentos encontrados. Os totais refletem estes filtros."
+  },
+  "No appointments match your filters": {
+    "es": "Ninguna cita coincide con tus filtros",
+    "fr": "Aucun rendez-vous ne correspond à vos filtres",
+    "it": "Nessun appuntamento corrisponde ai filtri",
+    "el": "Κανένα ραντεβού δεν αντιστοιχεί στα φίλτρα",
+    "ar": "لا توجد مواعيد تطابق عوامل التصفية",
+    "pt": "Nenhum agendamento corresponde aos filtros"
+  },
+  "Try another professional, location or status.": {
+    "es": "Prueba con otro profesional, sede o estado.",
+    "fr": "Essayez un autre professionnel, site ou statut.",
+    "it": "Prova un altro professionista, sede o stato.",
+    "el": "Δοκιμάστε άλλον επαγγελματία, τοποθεσία ή κατάσταση.",
+    "ar": "جرّب مختصًا أو فرعًا أو حالة أخرى.",
+    "pt": "Tente outro profissional, unidade ou status."
+  },
+  "No appointments are booked for this date range.": {
+    "es": "No hay citas reservadas para este período.",
+    "fr": "Aucun rendez-vous n’est prévu sur cette période.",
+    "it": "Nessun appuntamento prenotato in questo intervallo.",
+    "el": "Δεν υπάρχουν ραντεβού για αυτό το διάστημα.",
+    "ar": "لا توجد مواعيد محجوزة خلال هذه الفترة.",
+    "pt": "Não há agendamentos para este período."
+  },
+  "Link copied": {
+    "es": "Enlace copiado",
+    "fr": "Lien copié",
+    "it": "Link copiato",
+    "el": "Ο σύνδεσμος αντιγράφηκε",
+    "ar": "تم نسخ الرابط",
+    "pt": "Link copiado"
+  },
+  "Select and copy the link from the field.": {
+    "es": "Selecciona y copia el enlace del campo.",
+    "fr": "Sélectionnez et copiez le lien dans le champ.",
+    "it": "Seleziona e copia il link dal campo.",
+    "el": "Επιλέξτε και αντιγράψτε τον σύνδεσμο από το πεδίο.",
+    "ar": "حدّد الرابط وانسخه من الحقل.",
+    "pt": "Selecione e copie o link do campo."
+  },
+  "Scrollable table": {
+    "es": "Tabla desplazable",
+    "fr": "Tableau défilant",
+    "it": "Tabella scorrevole",
+    "el": "Πίνακας με κύλιση",
+    "ar": "جدول قابل للتمرير",
+    "pt": "Tabela com rolagem"
+  },
+  "TODAY’S SCHEDULE": {
+    "es": "AGENDA DE HOY",
+    "fr": "PROGRAMME DU JOUR",
+    "it": "AGENDA DI OGGI",
+    "el": "ΣΗΜΕΡΙΝΟ ΠΡΟΓΡΑΜΜΑ",
+    "ar": "جدول اليوم",
+    "pt": "AGENDA DE HOJE"
+  },
+  "Built for the people behind better care": {
+    "es": "Para quienes hacen posible una mejor atención",
+    "fr": "Pour celles et ceux qui améliorent les soins",
+    "it": "Per chi rende possibile un’assistenza migliore",
+    "el": "Για τους ανθρώπους που προσφέρουν καλύτερη φροντίδα",
+    "ar": "مصمم لمن يقدمون رعاية أفضل",
+    "pt": "Para quem torna possível um cuidado melhor"
+  },
+  "More time for care.": {
+    "es": "Más tiempo para cuidar.",
+    "fr": "Plus de temps pour soigner.",
+    "it": "Più tempo per la cura.",
+    "el": "Περισσότερος χρόνος για φροντίδα.",
+    "ar": "وقت أكثر للرعاية.",
+    "pt": "Mais tempo para cuidar."
+  },
+  "Less work in the way.": {
+    "es": "Menos tareas en el camino.",
+    "fr": "Moins de tâches au quotidien.",
+    "it": "Meno ostacoli nel lavoro.",
+    "el": "Λιγότερα εμπόδια στην εργασία.",
+    "ar": "مهام أقل تعيق عملك.",
+    "pt": "Menos tarefas no caminho."
+  },
+  "Bring your appointments, patients, team and finances together.": {
+    "es": "Conecta tus citas, pacientes, equipo y finanzas.",
+    "fr": "Réunissez vos rendez-vous, patients, équipe et finances.",
+    "it": "Riunisci appuntamenti, pazienti, team e finanze.",
+    "el": "Συνδέστε ραντεβού, ασθενείς, ομάδα και οικονομικά.",
+    "ar": "اجمع المواعيد والمرضى والفريق والشؤون المالية.",
+    "pt": "Conecte agendamentos, pacientes, equipe e finanças."
+  },
+  "One connected workspace. A smoother day for everyone.": {
+    "es": "Un espacio conectado. Un día más sencillo para todos.",
+    "fr": "Un espace connecté. Une journée plus fluide pour tous.",
+    "it": "Uno spazio connesso. Una giornata più semplice per tutti.",
+    "el": "Ένας συνδεδεμένος χώρος. Μια πιο ομαλή μέρα για όλους.",
+    "ar": "مساحة عمل متصلة. يوم أكثر سلاسة للجميع.",
+    "pt": "Um espaço conectado. Um dia mais tranquilo para todos."
+  },
+  "Start your 30-day trial": {
+    "es": "Comienza tu prueba de 30 días",
+    "fr": "Commencez votre essai de 30 jours",
+    "it": "Inizia la prova di 30 giorni",
+    "el": "Ξεκινήστε τη δοκιμή 30 ημερών",
+    "ar": "ابدأ تجربتك لمدة 30 يومًا",
+    "pt": "Comece seu teste de 30 dias"
+  },
+  "Book a personal demo": {
+    "es": "Reserva una demo personalizada",
+    "fr": "Réservez une démo personnalisée",
+    "it": "Prenota una demo personalizzata",
+    "el": "Κλείστε μια προσωπική επίδειξη",
+    "ar": "احجز عرضًا توضيحيًا مخصصًا",
+    "pt": "Agende uma demonstração personalizada"
+  },
+  "Discover a better clinic day": {
+    "es": "Descubre un mejor día en tu clínica",
+    "fr": "Découvrez un meilleur quotidien en clinique",
+    "it": "Scopri una giornata migliore in clinica",
+    "el": "Ανακαλύψτε μια καλύτερη μέρα στην κλινική",
+    "ar": "اكتشف يومًا أفضل في العيادة",
+    "pt": "Descubra um dia melhor na sua clínica"
+  },
+  "Every detail connected. Every day easier.": {
+    "es": "Cada detalle conectado. Cada día más fácil.",
+    "fr": "Chaque détail connecté. Chaque journée simplifiée.",
+    "it": "Ogni dettaglio connesso. Ogni giorno più semplice.",
+    "el": "Κάθε λεπτομέρεια συνδεδεμένη. Κάθε μέρα πιο εύκολη.",
+    "ar": "كل التفاصيل متصلة. كل يوم أسهل.",
+    "pt": "Cada detalhe conectado. Cada dia mais fácil."
+  },
+  "Make room for a smoother day.": {
+    "es": "Haz espacio para un día más sencillo.",
+    "fr": "Faites place à une journée plus fluide.",
+    "it": "Fai spazio a una giornata più semplice.",
+    "el": "Δώστε χώρο σε μια πιο ομαλή μέρα.",
+    "ar": "افسح المجال ليوم أكثر سلاسة.",
+    "pt": "Abra espaço para um dia mais tranquilo."
+  },
+  "A better experience, before they arrive.": {
+    "es": "Una mejor experiencia, antes de llegar.",
+    "fr": "Une meilleure expérience, avant l’arrivée.",
+    "it": "Un’esperienza migliore, prima dell’arrivo.",
+    "el": "Καλύτερη εμπειρία, πριν από την άφιξη.",
+    "ar": "تجربة أفضل قبل الوصول.",
+    "pt": "Uma experiência melhor, antes da chegada."
+  },
+  "From sent to signed. Simply.": {
+    "es": "De enviado a firmado. Así de fácil.",
+    "fr": "De l’envoi à la signature. Simplement.",
+    "it": "Dall’invio alla firma. Con semplicità.",
+    "el": "Από την αποστολή στην υπογραφή. Απλά.",
+    "ar": "من الإرسال إلى التوقيع. ببساطة.",
+    "pt": "Do envio à assinatura. Simples assim."
+  },
+  "Keep the business in focus.": {
+    "es": "Mantén el negocio bajo control.",
+    "fr": "Gardez une vue claire sur votre activité.",
+    "it": "Mantieni il controllo dell’attività.",
+    "el": "Κρατήστε την επιχείρηση στο επίκεντρο.",
+    "ar": "أبقِ أعمالك في بؤرة الاهتمام.",
+    "pt": "Mantenha o negócio em foco."
+  },
+  "Start each visit informed.": {
+    "es": "Comienza cada consulta con la información necesaria.",
+    "fr": "Commencez chaque visite bien informé.",
+    "it": "Inizia ogni visita con le informazioni giuste.",
+    "el": "Ξεκινήστε κάθε επίσκεψη ενημερωμένοι.",
+    "ar": "ابدأ كل زيارة وأنت مطّلع.",
+    "pt": "Comece cada consulta com as informações certas."
+  },
+  "Every location. One team.": {
+    "es": "Todas las sedes. Un solo equipo.",
+    "fr": "Tous les sites. Une seule équipe.",
+    "it": "Tutte le sedi. Un solo team.",
+    "el": "Κάθε τοποθεσία. Μία ομάδα.",
+    "ar": "كل الفروع. فريق واحد.",
+    "pt": "Todas as unidades. Uma só equipe."
+  },
+  "Your specialty. Your way of working.": {
+    "es": "Tu especialidad. Tu forma de trabajar.",
+    "fr": "Votre spécialité. Votre façon de travailler.",
+    "it": "La tua specialità. Il tuo modo di lavorare.",
+    "el": "Η ειδικότητά σας. Ο τρόπος εργασίας σας.",
+    "ar": "تخصصك. طريقتك في العمل.",
+    "pt": "Sua especialidade. Seu jeito de trabalhar."
+  },
+  "Local to your team. Connected everywhere.": {
+    "es": "Cerca de tu equipo. Conectado en todas partes.",
+    "fr": "Adapté à votre équipe. Connecté partout.",
+    "it": "Vicino al tuo team. Connesso ovunque.",
+    "el": "Τοπικό για την ομάδα σας. Συνδεδεμένο παντού.",
+    "ar": "مناسب لفريقك محليًا. متصل في كل مكان.",
+    "pt": "Adaptado à sua equipe. Conectado em todo lugar."
+  },
+  "The right access. For the right people.": {
+    "es": "El acceso adecuado. Para cada persona.",
+    "fr": "Le bon accès. Pour les bonnes personnes.",
+    "it": "L’accesso giusto. Per le persone giuste.",
+    "el": "Η σωστή πρόσβαση. Για τους σωστούς ανθρώπους.",
+    "ar": "صلاحيات مناسبة. للأشخاص المناسبين.",
+    "pt": "O acesso certo. Para as pessoas certas."
+  },
+  "Your next chapter starts with a better clinic day.": {
+    "es": "Tu próxima etapa comienza con un mejor día en la clínica.",
+    "fr": "Votre prochain chapitre commence par un meilleur quotidien en clinique.",
+    "it": "Il tuo prossimo capitolo inizia con una giornata migliore in clinica.",
+    "el": "Το επόμενο κεφάλαιό σας ξεκινά με μια καλύτερη μέρα στην κλινική.",
+    "ar": "يبدأ فصلك القادم بيوم أفضل في العيادة.",
+    "pt": "Sua próxima etapa começa com um dia melhor na clínica."
+  },
+  "A more connected clinic.": {
+    "es": "Una clínica más conectada.",
+    "fr": "Une clinique mieux connectée.",
+    "it": "Una clinica più connessa.",
+    "el": "Μια πιο συνδεδεμένη κλινική.",
+    "ar": "عيادة أكثر ترابطًا.",
+    "pt": "Uma clínica mais conectada."
+  },
+  "A calmer working day.": {
+    "es": "Un día de trabajo más tranquilo.",
+    "fr": "Une journée de travail plus sereine.",
+    "it": "Una giornata di lavoro più serena.",
+    "el": "Μια πιο ήρεμη εργάσιμη μέρα.",
+    "ar": "يوم عمل أكثر هدوءًا.",
+    "pt": "Um dia de trabalho mais tranquilo."
+  },
+  "Your schedule, patients and team are ready when you are. Sign in to pick up where you left off.": {
+    "es": "Tu agenda, pacientes y equipo te esperan. Inicia sesión para continuar donde lo dejaste.",
+    "fr": "Votre agenda, vos patients et votre équipe vous attendent. Connectez-vous pour reprendre votre travail.",
+    "it": "Agenda, pazienti e team ti aspettano. Accedi per riprendere da dove eri rimasto.",
+    "el": "Το πρόγραμμά σας, οι ασθενείς και η ομάδα σας είναι έτοιμοι. Συνδεθείτε για να συνεχίσετε.",
+    "ar": "جدولك ومرضاك وفريقك بانتظارك. سجّل الدخول للمتابعة من حيث توقفت.",
+    "pt": "Sua agenda, pacientes e equipe estão esperando. Entre para continuar de onde parou."
+  },
+  "Illustrative previews · Sample data": {
+    "es": "Vistas ilustrativas · Datos de ejemplo",
+    "fr": "Aperçus illustratifs · Données fictives",
+    "it": "Anteprime illustrative · Dati di esempio",
+    "el": "Ενδεικτικές προεπισκοπήσεις · Δεδομένα δείγματος",
+    "ar": "معاينات توضيحية · بيانات تجريبية",
+    "pt": "Prévias ilustrativas · Dados de exemplo"
+  },
+  "Annual billing is not available for this plan.": {
+    "es": "La facturación anual no está disponible para este plan.",
+    "fr": "La facturation annuelle n’est pas disponible pour cette offre.",
+    "it": "La fatturazione annuale non è disponibile per questo piano.",
+    "el": "Η ετήσια χρέωση δεν είναι διαθέσιμη για αυτό το πλάνο.",
+    "ar": "الفوترة السنوية غير متاحة لهذه الخطة.",
+    "pt": "O faturamento anual não está disponível para este plano."
+  },
+  "Choose monthly billing": {
+    "es": "Elegir facturación mensual",
+    "fr": "Choisir la facturation mensuelle",
+    "it": "Scegli la fatturazione mensile",
+    "el": "Επιλογή μηνιαίας χρέωσης",
+    "ar": "اختيار الفوترة الشهرية",
+    "pt": "Escolher faturamento mensal"
+  },
+  "Unavailable": {
+    "es": "No disponible",
+    "fr": "Indisponible",
+    "it": "Non disponibile",
+    "el": "Μη διαθέσιμο",
+    "ar": "غير متاح",
+    "pt": "Indisponível"
+  },
+  "Your annual savings": {
+    "es": "Tu ahorro anual",
+    "fr": "Vos économies annuelles",
+    "it": "Il tuo risparmio annuale",
+    "el": "Η ετήσια εξοικονόμησή σας",
+    "ar": "توفيرك السنوي",
+    "pt": "A sua poupança anual"
+  },
+  "per year": {
+    "es": "al año",
+    "fr": "par an",
+    "it": "all’anno",
+    "el": "ανά έτος",
+    "ar": "سنويًا",
+    "pt": "por ano"
+  },
+  "2 months free": {
+    "es": "2 meses gratis",
+    "fr": "2 mois offerts",
+    "it": "2 mesi gratis",
+    "el": "2 μήνες δωρεάν",
+    "ar": "شهران مجانًا",
+    "pt": "2 meses grátis"
+  },
+  "less than monthly billing": {
+    "es": "menos que con la facturación mensual",
+    "fr": "de moins que la facturation mensuelle",
+    "it": "in meno rispetto alla fatturazione mensile",
+    "el": "λιγότερο από τη μηνιαία χρέωση",
+    "ar": "أقل من الفوترة الشهرية",
+    "pt": "menos do que a faturação mensal"
+  },
+  "Compared with 12 monthly payments": {
+    "es": "En comparación con 12 pagos mensuales",
+    "fr": "Par rapport à 12 paiements mensuels",
+    "it": "Rispetto a 12 pagamenti mensili",
+    "el": "Σε σύγκριση με 12 μηνιαίες πληρωμές",
+    "ar": "مقارنةً بـ 12 دفعة شهرية",
+    "pt": "Em comparação com 12 pagamentos mensais"
+  }
+}

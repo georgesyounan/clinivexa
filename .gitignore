@@ -1,0 +1,26 @@
+# CliniVexa — never commit secrets, uploads, logs or runtime backups
+# Private configuration (real secrets live on the server only)
+app/config.php
+app/config.local.php
+
+# Clinical uploads (contracts, patient files) — keep the folders, not the files
+app/uploads/*
+!app/uploads/.gitkeep
+app/uploads/contracts/*
+!app/uploads/contracts/.gitkeep
+app/uploads/patients/*
+!app/uploads/patients/.gitkeep
+
+# Runtime logs and storage
+app/storage/*.log
+
+# Runtime / backup data
+var/
+**/backups/
+
+# Backup / editor artefacts
+*.bak
+*.bak.*
+*.before-*
+*~
+.DS_Store
